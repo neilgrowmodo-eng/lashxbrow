@@ -1,0 +1,847 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_9VFhXt": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XBEgtn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Laser Hair Removal",
+            "heading_size": "h0"
+          }
+        },
+        "text_xLxz6R": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>What is Laser Hair Removal?</strong></p><p>Unlike traditional methods (waxing, shaving, bleaching or using depilatory creams), DiolazeXL laser hair removal impacts the root of the problem, rather than offering a temporary solution. Traditional methods will require treatment forever, while DiolazeXL only requires 6-10 sessions on average. Most patients notice an immediate reduction in hair growth and eventually smooth and hair-free skin. </p><p><strong>What machine do we use?</strong></p><p>Lash X Brow Studio is dedicated to using only the best - which is why we upgraded the Laser Technology we use to the InMode DiolazeXL. Health Canada views the Diolaze as the gold standard for hair removal. </p><p><em><strong>Faster Treatments + Less Treatments + More Hair Loss = Less Money Spent overall for our clients. </strong></em></p><p><strong>How does DiolazeXL work?</strong></p><p>The diode laser beam passes through the skin towards hair follicles. The penetrating energy then heats up the root of the hair, which in turn prevents from future growth. The laser emits a gentle beam of light energy which is transformed to heat and absorbed by the pigment (melanin) in the hair, which ultimately destroys the hair follicle, while leaving the skin unharmed. </p>"
+          }
+        },
+        "button_JbWq8j": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false,
+            "button_label_4": "",
+            "button_link_4": "",
+            "button_style_secondary_4": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_XBEgtn",
+        "text_xLxz6R",
+        "button_JbWq8j"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "dwn_sidebar_tab_wh9ELa": {
+      "type": "dwn-sidebar-tab",
+      "blocks": {
+        "sidebar_tab_gN3iKA": {
+          "type": "sidebar_tab",
+          "settings": {
+            "name": "Services"
+          }
+        },
+        "information_ABYN7m": {
+          "type": "information",
+          "disabled": true,
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "PROMO: FREE Session (1st Time Laser Client Only)",
+            "description": "<p>30 minutes</p>",
+            "information": "<p>New Laser Client Promo - You can pick one of the following areas for free: Upper Lip, Chin, Underarms, Bikini, Brazilian, Upper Back or Lower Back. This is only available for 1st time laser clients.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/70331631"
+          }
+        },
+        "information_yEiHHj": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Consultation",
+            "description": "<p>15 minutes</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845983"
+          }
+        },
+        "information_eNMwj8": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Full Body",
+            "description": "<p>1 hour 45 minutes @ $299.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845891"
+          }
+        },
+        "information_RCyfkU": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal - Beach Bum Package",
+            "description": "<p>1 hour @ $199.00</p>",
+            "information": "<p>Includes: Underarms, Brazilian and Full Legs.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38844108"
+          }
+        },
+        "information_yDafLr": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Underarms",
+            "description": "<p>15 minutes @ $60.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845698"
+          }
+        },
+        "information_8AgmLL": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Brazilian",
+            "description": "<p>30 minutes @ $99.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845754"
+          }
+        },
+        "information_X9zkfW": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Bikini Line",
+            "description": "<p>30 minutes @ $60.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845523"
+          }
+        },
+        "information_NaMNVr": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Full Face",
+            "description": "<p>30 minutes @ $85.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845916"
+          }
+        },
+        "information_Ninzdm": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Full Arms",
+            "description": "<p>30 minutes @ $110.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845858"
+          }
+        },
+        "information_zGkGRp": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Full Back",
+            "description": "<p>30 minutes @ $130.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845868"
+          }
+        },
+        "information_Ff8bdQ": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Full Leg",
+            "description": "<p>45 minutes @ $120.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845951"
+          }
+        },
+        "information_iHwMTc": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: 1/2 Back (Upper OR Lower)",
+            "description": "<p>30 minutes @ $85.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845805"
+          }
+        },
+        "information_RhKzkq": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: 1/2 Arms",
+            "description": "<p>30 minutes @ $75.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845724"
+          }
+        },
+        "information_p6rFna": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: 1/2 Legs",
+            "description": "<p>30 minutes @ $75.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845737"
+          }
+        },
+        "information_9MEjzm": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Upper Lip & Chin",
+            "description": "<p>15 minutes @ $65.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal"
+          }
+        },
+        "information_9bzFWd": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Chin & Neck",
+            "description": "<p>15 minutes @ $65.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal"
+          }
+        },
+        "information_mPmhBh": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Cheek & Side Burns",
+            "description": "<p>15 minutes @ $65.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal"
+          }
+        },
+        "information_aWmYM6": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Upper Lip, Chin & Neck",
+            "description": "<p>15 minutes @ $75.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal"
+          }
+        },
+        "information_BHVNHm": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Upper Lip",
+            "description": "<p>15 minutes @ $40.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845686"
+          }
+        },
+        "information_YrLrFc": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Chin",
+            "description": "<p>15 minutes @ $40.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845608"
+          }
+        },
+        "information_mQYynz": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Cheeks (Face)",
+            "description": "<p>15 minutes @ $40.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845572"
+          }
+        },
+        "information_yxkidD": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Side Burns",
+            "description": "<p>15 minutes @ $40.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845664"
+          }
+        },
+        "information_FeTGnD": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Neck (Front)",
+            "description": "<p>15 minutes @ $40.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845648"
+          }
+        },
+        "information_DqqUVc": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Back of Neck",
+            "description": "<p>15 minutes @ $40.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845485"
+          }
+        },
+        "information_Cj87di": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Shoulders",
+            "description": "<p>15 minutes @ $45.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845830"
+          }
+        },
+        "information_whd6FK": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Hands & Fingers",
+            "description": "<p>15 minutes @ $25.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845627"
+          }
+        },
+        "information_gJTNFD": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Feet & Toes",
+            "description": "<p>15 minutes @ $25.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/54601424"
+          }
+        },
+        "information_EjAxD9": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Areolas",
+            "description": "<p>20 minutes @ $30.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/54603833"
+          }
+        },
+        "information_czVt8e": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Chest",
+            "description": "<p>30 minutes @ $80.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845780"
+          }
+        },
+        "information_CEPQ9y": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Stomach (Full Stomach)",
+            "description": "<p>30 minutes @ $80.00</p>",
+            "information": "<p>Does not include chest.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/54602555"
+          }
+        },
+        "information_wKW7nD": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Chest & Stomach",
+            "description": "<p>40 minutes @ $130.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/54602688"
+          }
+        },
+        "information_8CQ8jj": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Navel Line",
+            "description": "<p>15 minutes @ $40.00</p>",
+            "information": "<p>Tummy Trail only - does not include full stomach</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845637"
+          }
+        },
+        "information_GAnrMA": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Laser Hair Removal: Buttocks",
+            "description": "<p>30 minutes @ $60.00</p>",
+            "information": "<p>Bum Cheeks</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Laser%2520Hair%2520Removal/appointment/38845768"
+          }
+        },
+        "custom_sidebar_tab_TK8eAf": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "Images",
+            "link": "#service-gallery"
+          }
+        },
+        "custom_sidebar_tab_rkhDN6": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "FAQ",
+            "link": "#shopify-section-template--20736843219195__rich_text_GiXbLi"
+          }
+        }
+      },
+      "block_order": [
+        "sidebar_tab_gN3iKA",
+        "information_ABYN7m",
+        "information_yEiHHj",
+        "information_eNMwj8",
+        "information_RCyfkU",
+        "information_yDafLr",
+        "information_8AgmLL",
+        "information_X9zkfW",
+        "information_NaMNVr",
+        "information_Ninzdm",
+        "information_zGkGRp",
+        "information_Ff8bdQ",
+        "information_iHwMTc",
+        "information_RhKzkq",
+        "information_p6rFna",
+        "information_9MEjzm",
+        "information_9bzFWd",
+        "information_mPmhBh",
+        "information_aWmYM6",
+        "information_BHVNHm",
+        "information_YrLrFc",
+        "information_mQYynz",
+        "information_yxkidD",
+        "information_FeTGnD",
+        "information_DqqUVc",
+        "information_Cj87di",
+        "information_whd6FK",
+        "information_gJTNFD",
+        "information_EjAxD9",
+        "information_czVt8e",
+        "information_CEPQ9y",
+        "information_wKW7nD",
+        "information_8CQ8jj",
+        "information_GAnrMA",
+        "custom_sidebar_tab_TK8eAf",
+        "custom_sidebar_tab_rkhDN6"
+      ],
+      "name": "Sidebar Tab",
+      "settings": {
+        "heading_text": "Laser Hair Removal",
+        "hide_sidebar": false,
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "dwn_image_gallery_nxKRqC": {
+      "type": "dwn-image-gallery",
+      "blocks": {
+        "image_jeKPAA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/7FFB532A-236E-4317-9F51-D2EAB7DABB6F.jpg"
+          }
+        },
+        "image_dTFRgr": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_4727.png"
+          }
+        },
+        "image_RqXPQi": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/4ACBE2C6-0A03-491E-8590-5C09102D1CED.jpg"
+          }
+        },
+        "image_kq6zeG": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2A5A5B28-C715-4650-BC86-C70F6219AEB5.jpg"
+          }
+        },
+        "image_QHTF3f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/32C7E0BD-189F-4FF7-9727-164A867686DE.jpg"
+          }
+        },
+        "image_677gY3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_4728.png"
+          }
+        },
+        "image_iTy9em": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/4C8D6B76-AD7C-43C0-94E6-AD2B70B93002_2.jpg"
+          }
+        },
+        "image_BpxfDm": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/diolazexl-lifestyle-instagram-post-preview-1.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_jeKPAA",
+        "image_dTFRgr",
+        "image_RqXPQi",
+        "image_kq6zeG",
+        "image_QHTF3f",
+        "image_677gY3",
+        "image_iTy9em",
+        "image_BpxfDm"
+      ],
+      "name": "Image Gallery",
+      "settings": {
+        "color_scheme": "",
+        "custom_class": "",
+        "custom_id": "service-gallery",
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_GiXbLi": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yw7Xja": {
+          "type": "heading",
+          "settings": {
+            "heading": "Frequently Asked Questions",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yw7Xja"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 48,
+        "padding_bottom": 0
+      }
+    },
+    "tabbed_collapsible_content_EyUXrT": {
+      "type": "tabbed-collapsible-content",
+      "blocks": {
+        "tab_AkBFbn": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "General Services"
+          }
+        },
+        "tab_PQFiGY": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Laser Hair Removal"
+          }
+        },
+        "tab_Fc6rBi": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Training & Education"
+          }
+        },
+        "tab_pKFAkU": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Supplies / Products"
+          }
+        },
+        "collapsible_item_VKkEBR": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "​Securing Your Appointment",
+            "icon": "none",
+            "content": "<ul><li>Some services require a $25 deposit to secure your appointment.</li><li>Other services do not require a deposit but do require a valid credit card on file at the time of booking.</li><li>Free consultations require a credit card on file to secure the appointment.</li><li>Deposits are applied toward your service total at your appointment.</li><li>Credit cards are not charged at the time of booking unless a cancellation fee applies.</li></ul>"
+          }
+        },
+        "collapsible_item_N4x4YW": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Cancellation & Rescheduling Policy",
+            "icon": "none",
+            "content": "<ul><li>Appointments may be canceled or rescheduled up to 48 hours in advance with no penalty.</li><li>Cancellations or reschedules made within 48 hours of the scheduled appointment will result in:</li><li>Forfeiture of the $25 deposit, or</li><li>A charge of 50% of the scheduled service cost for appointments booked with a credit card on file, or</li><li>A $15 fee for free consultations that are late-canceled or missed.</li></ul>"
+          }
+        },
+        "collapsible_item_NkDiBE": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "No-Shows & Late Arrivals",
+            "icon": "none",
+            "content": "<ul><li>Failure to attend your appointment without notice will be treated as a no-show and subject to the applicable fees outlined above.</li><li>Clients who arrive significantly late may have their appointment shortened, rescheduled, or canceled at the discretion of the studio, with applicable fees applied.</li></ul>"
+          }
+        },
+        "collapsible_item_RnEhKB": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Why This Policy Is in Place",
+            "icon": "none",
+            "content": "<p>Due to a recent increase in no-shows and last-minute cancellations, we are often left with gaps in our schedule that cannot be filled on short notice. These gaps directly impact our ability to cover essential costs such as staff wages and operational expenses, <strong>which are necessary to keep our team employed </strong>and our services running smoothly.</p><p>This policy helps us respect our artists’ time, maintain availability for committed clients, and continue delivering the level of service you expect.</p><p>We appreciate your understanding and thank you for supporting Lash X Brow Studio.</p>"
+          }
+        },
+        "collapsible_item_tHqk3a": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "For One-on-One or Group Training Sessions please note the following:",
+            "icon": "none",
+            "content": "<p>Deposits for training are non-refundable. Due to the upfront costs associated with training—including preparation, printed materials, and reserving dedicated educator time—training deposits cannot be refunded under any circumstances.</p><p>We appreciate your understanding, as this allows us to properly prepare and deliver high-quality training experiences.</p><p>Lash X Brow Studio</p>"
+          }
+        },
+        "collapsible_item_DJeaQt": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Payment Options",
+            "icon": "none",
+            "content": "<p>We accept Visa, Mastercard, Amex, Debit/Interac and Cash.​</p><p>WE DO NOT ACCEPT E-TRANSFERS</p>"
+          }
+        },
+        "collapsible_item_kGpiGn": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Refunds & Exchanges",
+            "icon": "none",
+            "content": "<p>Due to the nature of the services/products and courses being sold, there are no refunds or exchanges.  All sales are final. If you experience any concerns with the service or products you received, you must notify us within 24 hours.</p>"
+          }
+        },
+        "collapsible_item_cWkCiG": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you have parking?",
+            "icon": "none",
+            "content": "<p>Yes! We are located at the Dunsdon Plaza in Brantford and we have tons of free parking.</p>"
+          }
+        },
+        "collapsible_item_i8B9kK": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you sell gift cards?",
+            "icon": "none",
+            "content": "<p>Yes! In order to purchase a gift card simply come into the studio during retail hours. Gift Cards are non-refundable and must be paid for and picked up in person.</p>"
+          }
+        },
+        "collapsible_item_hteY9z": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Is your services available to everyone?",
+            "icon": "none",
+            "content": "<p>Absolutely!  Our services are available to everyone. Pease note, that some services (example: Laser Hair Removal or Permanent Makeup) does have minimum age requirements. You can reach us at 519-802-8679 if you have any questions about which services have a minimum age requirement.</p>"
+          }
+        },
+        "collapsible_item_7PY6Eh": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Laser Hair Removal",
+            "title": "Does Laser Hair Removal Hurt?",
+            "icon": "none",
+            "content": "<p>DiolazeXL features one of the largest built-in cooling surfaces available in laser hair removal technology, helping keep treatments comfortable for most clients.</p><p>On a <strong>pain scale of 1–10</strong>, our goal is for you to feel about a <strong>3</strong> during treatment. If the sensation feels stronger than that, simply let us know and we will lower the machine settings. If you feel little to nothing, we may increase the setting to ensure the treatment remains effective.</p><p>Clients typically feel a <strong>quick zap on the hair follicle</strong>. The sensation is very brief—once you feel it, it’s already gone.</p><p>The built-in cooling tip helps protect the skin and makes the treatment far more comfortable than many traditional laser hair removal devices.</p>"
+          }
+        },
+        "collapsible_item_mJL6RC": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Laser Hair Removal",
+            "title": "How Many Sessions Are Required?",
+            "icon": "none",
+            "content": "<p>Most clients require <strong>6–10 treatments</strong> to achieve optimal hair reduction, although some individuals may require additional sessions depending on their hair type, skin tone, and the treatment area.</p><p>Clients should begin to notice a reduction in hair <strong>after their very first session</strong>, typically seeing anywhere from <strong>10–30% reduction after each treatment</strong> as the hair follicles are progressively weakened.</p><p>Laser treatments are typically scheduled <strong>every 4–8 weeks</strong>. This allows the hair to cycle into the active growth phase so it can be effectively treated. Waiting longer than the recommended timeframe between sessions may reduce the effectiveness of your results.</p>"
+          }
+        },
+        "collapsible_item_zUAmfY": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Laser Hair Removal",
+            "title": "What Can I Expect During a Treatment?",
+            "icon": "none",
+            "content": "<p>Your treatment will begin with the application of a <strong>cooling gel</strong> to the area being treated. The laser is then gently moved across the skin, selectively heating the melanin in the hair follicle while protecting the surrounding skin.</p><p>Unlike many traditional laser hair removal systems that require multiple passes, <strong>our DiolazeXL technology typically only requires one pass</strong>, making treatments <strong>faster and more efficient</strong>.</p><p>Clients may feel a quick zap as the laser targets the hair follicle, but the sensation is very brief. Once the treatment is complete, the gel is removed and your session is finished.</p><p>Most treatments are <strong>quick, comfortable, and require little to no downtime</strong>, allowing you to return to your normal activities right away.</p>"
+          }
+        },
+        "collapsible_item_6BYF7i": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Laser Hair Removal",
+            "title": "Am I a Good Candidate for Laser Hair Removal?",
+            "icon": "none",
+            "content": "<p>You may be a suitable candidate if you meet the following criteria:</p><ul><li>Must be <strong>18 years of age or older </strong>(or must be accompanied by a parent or guardian)</li><li>Must <strong>not be pregnant or breastfeeding</strong></li><li>Must <strong>not be taking photosensitive medications or herbs</strong></li></ul><p>Laser hair removal is <strong>not recommended</strong> for individuals who:</p><ul><li>Have a history of <strong>keloid scarring</strong></li><li>Are <strong>insulin-dependent diabetics</strong></li><li>Have <strong>epilepsy</strong></li><li>Have a <strong>pacemaker or internal defibrillator</strong></li></ul><p>Please note: <strong>Laser treatments cannot be performed directly over tattoos</strong>, but we can safely treat the surrounding area.</p>"
+          }
+        },
+        "collapsible_item_CdAi6H": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Laser Hair Removal",
+            "title": "How Should I Prepare for My Laser Hair Removal Appointment?",
+            "icon": "none",
+            "content": "<p>To ensure the safest treatment and best possible results, please follow these preparation guidelines before your appointment:</p><ul><li><strong>Shave the treatment area 24 hours before your appointment.</strong></li><li>Other than shaving, <strong>do not exfoliate the skin for 24 hours before treatment.</strong></li><li>Ensure the skin is <strong>clean and free of lotions, oils, perfumes/colognes, and deodorant</strong> prior to your appointment.</li><li><strong>Do not pluck, wax, sugar, epilate, or use hair removal creams for at least 4 weeks before treatment</strong>, as the laser targets the hair follicle beneath the skin.</li><li><strong>Avoid unnecessary sun exposure for at least 1 week before and after treatment.</strong></li><li><strong>Do not apply Retinol, Retinoic Acid creams, chemical exfoliants, peeling agents, or have diamond peels for 2 weeks before and after treatment.</strong></li></ul><p>For safety reasons, we <strong>cannot perform laser treatments on clients who are pregnant or breastfeeding</strong>.</p><p>Please also inform us <strong>before your appointment</strong> if you are currently taking <strong>Accutane, any medications, or have any medical conditions</strong>, as this may affect your eligibility for treatment.</p>"
+          }
+        },
+        "collapsible_item_g7GYfi": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Laser Hair Removal",
+            "title": "What Should I Do After My Laser Hair Removal Treatment? Post-Care Instructions",
+            "icon": "none",
+            "content": "<p>Following the proper aftercare helps protect your skin and ensures the best possible results.</p><ul><li><strong>Avoid prolonged sun exposure for 2–3 weeks after treatment.</strong> Daily sun protection is recommended, with a <strong>minimum SPF 30</strong>.</li><li><strong>Wear loose, comfortable clothing</strong> to prevent irritation to the treated area.</li><li><strong>Avoid sweat-inducing activities for 48 hours</strong>, including the <strong>gym, saunas, tanning beds, and sexual activity</strong>, to allow the skin time to recover.</li><li><strong>Avoid hot showers and hot baths immediately after treatment</strong>, as heat can increase skin sensitivity.</li><li><strong>Shaving or trimming between treatments is permitted</strong>, but only up to <strong>24 hours before your next appointment</strong>. Please avoid all other hair removal methods such as waxing, plucking, sugaring, or hair removal creams.</li><li><strong>One week after treatment</strong>, begin gently <strong>exfoliating the skin several times per week</strong> to help accelerate the natural shedding process and prepare the skin for your next session.</li><li><strong>Avoid Retinol, Retinoic Acid creams, chemical peeling agents, and diamond peels for 2 weeks before and after treatment</strong>, as these products can increase skin sensitivity.</li></ul><p>If you experience any unusual irritation or have questions about your aftercare, please contact our team and we will be happy to assist you.</p>"
+          }
+        },
+        "collapsible_item_fRVae3": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Laser Hair Removal",
+            "title": "Is Laser Hair Removal Permanent?",
+            "icon": "none",
+            "content": "<p>Laser hair removal provides <strong>long-term hair reduction</strong>. Over a series of treatments, hair follicles become damaged and produce less hair over time.</p><p>Some hair may eventually grow back, but it is typically <strong>finer, lighter, and much less noticeable</strong>. Many clients choose to have <strong>occasional maintenance treatments once or twice per year</strong> to maintain smooth results.</p>"
+          }
+        },
+        "collapsible_item_KGcMWc": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Is your services available to everyone?",
+            "icon": "none",
+            "content": "<p>Absolutely!  Our services are available to everyone. Pease note, that some services (example: Laser Hair Removal or Permanent Makeup) does have minimum age requirements. You can reach us at 519-802-8679 if you have any questions about which services have a minimum age requirement.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_AkBFbn",
+        "tab_PQFiGY",
+        "tab_Fc6rBi",
+        "tab_pKFAkU",
+        "collapsible_item_VKkEBR",
+        "collapsible_item_N4x4YW",
+        "collapsible_item_NkDiBE",
+        "collapsible_item_RnEhKB",
+        "collapsible_item_tHqk3a",
+        "collapsible_item_DJeaQt",
+        "collapsible_item_kGpiGn",
+        "collapsible_item_cWkCiG",
+        "collapsible_item_i8B9kK",
+        "collapsible_item_hteY9z",
+        "collapsible_item_7PY6Eh",
+        "collapsible_item_mJL6RC",
+        "collapsible_item_zUAmfY",
+        "collapsible_item_6BYF7i",
+        "collapsible_item_CdAi6H",
+        "collapsible_item_g7GYfi",
+        "collapsible_item_fRVae3",
+        "collapsible_item_KGcMWc"
+      ],
+      "name": "Tabbed Collapsible",
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "padding_top": 64,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter_XikNnK": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_C8Hfkq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio <em>Insider</em>!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_enG6Ce": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_nB9hAY": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_C8Hfkq",
+        "paragraph_enG6Ce",
+        "email_form_nB9hAY"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_9VFhXt",
+    "dwn_sidebar_tab_wh9ELa",
+    "dwn_image_gallery_nxKRqC",
+    "rich_text_GiXbLi",
+    "tabbed_collapsible_content_EyUXrT",
+    "newsletter_XikNnK"
+  ]
+}

@@ -1,0 +1,178 @@
+.information-bullets {
+  width: 100%;
+}
+
+.information-bullets__wrapper {
+  display: flex;
+  gap: 32px;
+  width: 100%;
+}
+
+.information-bullets__wrapper--column {
+  flex-direction: column;
+}
+
+.information-bullets__wrapper--row {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.information-bullets__card {
+  flex: 1;
+  min-width: 0;
+  padding: 60px 50px;
+  background-color: #F8F8F8;
+}
+
+/* Column layout: full width cards */
+.information-bullets__wrapper--column .information-bullets__card {
+  width: 100%;
+}
+
+/* Row layout: cards side by side */
+.information-bullets__wrapper--row .information-bullets__card {
+  flex: 1 1 calc(50% - 1rem);
+  min-width: 280px;
+}
+
+.information-bullets__card-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.information-bullets__heading {
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 110%;
+  font-family: var(--font-heading-family);
+  margin: 0px;
+}
+
+.information-bullets__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.second-two-col .information-bullets__card:nth-child(2) ul.information-bullets__list .information-bullets__item {
+  width: 100%;
+  max-width: calc(50% - 1rem);
+}
+.second-two-col .information-bullets__card:nth-child(2) ul.information-bullets__list {
+  flex-direction: unset;
+  flex-wrap: wrap;
+}
+.information-bullets__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.information-bullets__bullet {
+  flex-shrink: 0;
+  font-size: 20px;
+  line-height: 15px;
+  color: currentColor;
+}
+
+.information-bullets__text {
+  flex: 1;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 100%;
+}
+
+/* Standalone bullets (without heading) */
+.information-bullets__standalone {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+.information-bullets__standalone .information-bullets__bullet {
+  flex-shrink: 0;
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 749px) {
+  .information-bullets__wrapper {
+    gap: 1.5rem;
+  }
+
+  .information-bullets__wrapper--row {
+    flex-direction: column;
+  }
+  .second-two-col .information-bullets__card:nth-child(2) ul.information-bullets__list .information-bullets__item {
+    max-width: 100%;
+  }
+  .information-bullets__wrapper--row .information-bullets__card {
+    width: 100%;
+  }
+  .information-bullets__card {
+    padding: 60px 30px;
+  }
+  .information-bullets__heading {
+    font-size: 24px;
+    margin-bottom: 1rem;
+  }
+
+  .information-bullets__item {
+    gap: 0.5rem;
+  }
+}
+
+/* Tablet */
+@media screen and (min-width: 750px) and (max-width: 989px) {
+  .information-bullets__wrapper--row .information-bullets__card {
+    flex: 1 1 100%;
+  }
+}
+
+/* Desktop - 2 columns for row layout */
+@media screen and (min-width: 990px) {
+  .information-bullets__wrapper--row {
+    gap: 3rem;
+  }
+
+  .information-bullets__wrapper--row .information-bullets__card {
+    flex: 1 1 calc(50% - 1.5rem);
+  }
+}
+
+/* Large desktop - optional 3 columns if many cards */
+@media screen and (min-width: 1400px) {
+  .information-bullets__wrapper--row .information-bullets__card {
+    flex: 1 1 calc(50% - 1.5rem);
+    max-width: calc(50% - 1.5rem);
+  }
+}
+
+/* Animation support */
+.information-bullets__card.animate--slide-in,
+.information-bullets__standalone.animate--slide-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.information-bullets__card.animate--slide-in.scroll-trigger--offscreen,
+.information-bullets__standalone.animate--slide-in.scroll-trigger--offscreen {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.information-bullets__card.animate--slide-in:not(.scroll-trigger--offscreen),
+.information-bullets__standalone.animate--slide-in:not(.scroll-trigger--offscreen) {
+  opacity: 1;
+  transform: translateY(0);
+}

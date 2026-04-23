@@ -1,0 +1,288 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_BiQ4yB": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8eDdfE": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Explore our </strong><em>Services</em>",
+            "heading_size": "h0"
+          }
+        },
+        "text_n8T4UY": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Welcome to Lash X Brow Studio's service menu. </p><p>Explore our services to learn what each treatment includes, view Before & After results, and read Frequently Asked Questions before booking your appointment. </p><p>Select a service below to learn more or if your ready to book, click on the \"Book Appointment\" button below.</p>"
+          }
+        },
+        "button_kwFmGD": {
+          "type": "button",
+          "settings": {
+            "button_label": "Book Appointment",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false,
+            "button_label_4": "",
+            "button_link_4": "",
+            "button_style_secondary_4": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_8eDdfE",
+        "text_n8T4UY",
+        "button_kwFmGD"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_YEpaqa": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_c8RzMn": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/IMG_0175_3.jpg",
+            "title": "Brow Services",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/brow-services",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        },
+        "column_UqRWdi": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/4C8D6B76-AD7C-43C0-94E6-AD2B70B93002_2.jpg",
+            "title": "Laser Hair Removal",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/laser-hair-removal",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        },
+        "column_bhpEqL": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/IMG_0585_3.jpg",
+            "title": "Lash Extensions",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/lashes",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        },
+        "column_CPyk93": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/IMG_7105_4.heic",
+            "title": "Lash Lift & Tint's",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/lash-lift-tint",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        },
+        "column_fi8QnA": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/nail-services.png",
+            "title": "Nails Services",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/nails",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        },
+        "column_HDKfxr": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/Image_2022-11-18_at_6.09_PM.jpg",
+            "title": "Permanent Jewelry",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/permanent-jewelry",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        },
+        "column_a7CEWr": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "background_image": "shopify://shop_images/39F79255-26AC-43E2-8801-515F145D3E01.jpg",
+            "title": "Permanent Makeup",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/permanent-makeup",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        },
+        "column_UxMN3k": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/teeth-whitening-services.png",
+            "title": "Teeth Whitening Services",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/teeth-whitening",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        },
+        "column_aceTpF": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "background_image": "shopify://shop_images/F4103EA3-087B-4DD2-9AB3-36F15E5F66DC.jpg",
+            "title": "Tooth Gems",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/tooth-gems",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        },
+        "column_7xQthn": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/waxing-services.png",
+            "title": "Waxing Services",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "shopify://pages/waxing",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": true
+          }
+        }
+      },
+      "block_order": [
+        "column_c8RzMn",
+        "column_UqRWdi",
+        "column_bhpEqL",
+        "column_CPyk93",
+        "column_fi8QnA",
+        "column_HDKfxr",
+        "column_a7CEWr",
+        "column_UxMN3k",
+        "column_aceTpF",
+        "column_7xQthn"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h0",
+        "heading_alignment": "center",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "button_inline_with_heading": false,
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "column_height": "small",
+        "background_style": "primary",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "custom_class": "",
+        "padding_top": 0,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter_JDf44N": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_JiKyWh": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio Insider!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_c8EReY": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_LQdLbL": {
+          "type": "email_form",
+          "settings": {}
+        },
+        "text_below_form_7PqJ9D": {
+          "type": "text_below_form",
+          "settings": {
+            "text": "<p>By clicking Sign Up you're confirming that you agree with our Terms and Conditions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JiKyWh",
+        "paragraph_c8EReY",
+        "email_form_LQdLbL",
+        "text_below_form_7PqJ9D"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_BiQ4yB",
+    "multicolumn_YEpaqa",
+    "newsletter_JDf44N"
+  ]
+}

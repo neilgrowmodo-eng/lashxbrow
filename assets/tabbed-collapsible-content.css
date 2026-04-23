@@ -1,0 +1,215 @@
+/* Tabbed Collapsible Content Styles */
+.tabbed-collapsible-content__wrapper {
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+
+@media screen and (max-width: 989px) {
+  .tabbed-collapsible-content__wrapper {
+    padding-left: 3.2rem;
+    padding-right: 3.2rem;
+  }
+}
+
+@media screen and (max-width: 749px) {
+  .tabbed-collapsible-content__wrapper {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+.tabbed-collapsible-content {
+  --color-foreground: #000;
+  --color-foreground-secondary: #666;
+  --color-background: #fff;
+  --color-background-secondary: #f8f8f8;
+  --color-border: #e0e0e0;
+  --color-accent: #007bff;
+}
+
+.tabbed-collapsible-content-wrapper-narrow {
+  max-width: 926px;
+  margin: 0 auto;
+}
+
+.tabbed-collapsible-content .section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.tabbed-collapsible-content .section-heading {
+  font-size: 2.5rem;
+  font-weight: 600;
+  margin: 0;
+  color: var(--color-foreground);
+}
+
+/* Tab Navigation */
+.tab-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.tab-button {
+  background: transparent;
+  border: 0.6px solid var(--color-border);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #121212;
+  position: relative;
+  margin-left: -1px;
+  font-family: Playfair Display;
+  font-weight: 600;
+}
+
+.tab-button:first-child {
+  margin-left: 0;
+}
+
+.tab-button:hover {
+  background-color: var(--color-background-secondary);
+  color: #fff;
+}
+
+.tab-button.active {
+  background-color: #121212;
+  color: #fff;
+  border-color: #121212;
+  z-index: 1;
+}
+
+/* Tab Content */
+.tab-content {
+  max-width: 926px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.accordion summary {
+  padding-top: 0px;
+  padding-bottom: 0px;
+}
+
+.accordion__title {
+  color: var(--text-text-heading, #121212);
+  font-family: "Playfair Display";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 21.6px */
+  letter-spacing: -0.36px;
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+
+.accordion summary .icon.icon-plus,
+.accordion summary .icon.icon-minus {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.accordion .accordion__content p {
+  color: var(--text-text-body, #414141);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 24px */
+}
+
+.accordion {
+  border-bottom: 1px solid var(--color-neutral-50, #E7E7E7) !important;
+}
+
+.collapsible-content {
+  max-width: 926px;
+  width: 100%;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .tab-navigation {
+    flex-direction: column;
+    gap: 0;
+  }
+  
+  .tab-button {
+    margin-left: 0;
+    border-left: 1px solid var(--color-border);
+    border-right: 1px solid var(--color-border);
+  }
+  
+  .tab-button:not(:last-child) {
+    border-bottom: none;
+  }
+  
+  .tab-button.active {
+    border-bottom: 1px solid var(--color-foreground);
+  }
+  
+  .collapsible-header {
+    padding: 1rem 0;
+    font-size: 1rem;
+  }
+  
+  .collapsible-content-text {
+    font-size: 0.9rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+}
+
+/* Focus styles for accessibility */
+.tab-button:focus,
+.collapsible-header:focus {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Animation for smooth transitions */
+.tab-panel {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom properties for theme integration */
+.tabbed-collapsible-content {
+  --color-foreground: #000;
+  --color-foreground-secondary: #666;
+  --color-background: #fff;
+  --color-background-secondary: #f8f8f8;
+  --color-border: #e0e0e0;
+  --color-accent: #007bff;
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .tabbed-collapsible-content {
+    --color-foreground: #fff;
+    --color-foreground-secondary: #ccc;
+    --color-background: #1a1a1a;
+    --color-background-secondary: #2a2a2a;
+    --color-border: #333;
+  }
+}

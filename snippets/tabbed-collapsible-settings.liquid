@@ -1,0 +1,59 @@
+{% comment %}
+  This snippet dynamically populates tab options for the collapsible items
+  It should be included in the theme's admin area
+{% endcomment %}
+
+<script>
+  // Update tab options dynamically in the customizer
+  document.addEventListener('DOMContentLoaded', function() {
+    updateTabOptions();
+  });
+
+  // Listen for section changes in the customizer
+  document.addEventListener('shopify:section:load', function(event) {
+    setTimeout(updateTabOptions, 100);
+  });
+
+  document.addEventListener('shopify:section:unload', function(event) {
+    setTimeout(updateTabOptions, 100);
+  });
+
+  function updateTabOptions() {
+    const collapsibleItems = document.querySelectorAll('[data-block-type="collapsible_item"]');
+    
+    collapsibleItems.forEach(item => {
+      const selectElement = item.querySelector('select[name*="tab_id"]');
+      if (selectElement) {
+        // Clear existing options except the first one
+        while (selectElement.children.length > 1) {
+          selectElement.removeChild(selectElement.lastChild);
+        }
+        
+        // Get all tab blocks in the current section
+        const section = item.closest('[data-section-type]');
+        if (section) {
+          const tabBlocks = section.querySelectorAll('[data-block-type="tab"]');
+          
+          tabBlocks.forEach(tabBlock => {
+            const tabTitle = tabBlock.querySelector('input[name*="tab_title"]');
+            const tabId = tabBlock.dataset.blockId;
+            
+            if (tabTitle && tabId) {
+              const option = document.createElement('option');
+              option.value = tabId;
+              option.textContent = tabTitle.value || 'Untitled Tab';
+              selectElement.appendChild(option);
+            }
+          });
+        }
+      }
+    });
+  }
+
+  // Update options when tab titles change
+  document.addEventListener('input', function(event) {
+    if (event.target.name && event.target.name.includes('tab_title')) {
+      setTimeout(updateTabOptions, 100);
+    }
+  });
+</script>

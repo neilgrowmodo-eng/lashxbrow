@@ -1,0 +1,452 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_4PzyVR": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Untitled_design-17.png",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_GiXbLi": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yw7Xja": {
+          "type": "heading",
+          "settings": {
+            "heading": "Frequently Asked Questions",
+            "heading_size": "h1"
+          }
+        },
+        "text_PJjLjw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Find answers to common questions about booking, training and products. </p><p>Looking for details about a specific service? You'll find service specific Q&A's on each individual service page.   </p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yw7Xja",
+        "text_PJjLjw"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 0
+      }
+    },
+    "tabbed_collapsible_content_3V94wG": {
+      "type": "tabbed-collapsible-content",
+      "blocks": {
+        "tab_ypmyRX": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "General Services"
+          }
+        },
+        "tab_dADNY8": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Training & Education"
+          }
+        },
+        "tab_D7MHih": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Supplies / Products"
+          }
+        },
+        "collapsible_item_LKbdWx": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you accept walk-in's?",
+            "icon": "none",
+            "content": "<p>We are by <strong>appointment only</strong>. As a small, dedicated team without a full-time receptionist, this allows us to stay fully focused on our clients during their services. It also helps us keep our pricing as accessible as possible without compromising on quality. We recommend booking in advance to secure your spot.</p>"
+          }
+        },
+        "collapsible_item_d9VnC9": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "What is the vibe at the Studio?",
+            "icon": "none",
+            "content": "<p>Lash X Brow Studio offers a relaxed, welcoming, and down-to-earth environment where clients can feel comfortable and at ease. We’re a close-knit team that genuinely loves what we do, and we want every client to feel right at home from the moment they walk in.</p><p>Our studio is an open-concept space, and you’ll often find our team and clients chatting, laughing, and joking around together—it’s all part of the experience.</p><p>While we take pride in delivering high-quality, professional services, our space is designed to feel friendly, approachable, and never intimidating.</p>"
+          }
+        },
+        "collapsible_item_QxWnt8": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Is your services available to everyone?",
+            "icon": "none",
+            "content": "<p>Absolutely! Our services are available to everyone, and we are proud to be an inclusive, LGBTQ+ friendly space where all clients are welcomed and respected.</p><p>Please note that some services (such as Laser Hair Removal or Permanent Makeup) <strong>do have minimum age requirements</strong>. If you have any questions, feel free to contact us at 519-802-8679 for more information.</p><p>If you have specific pronoun preferences, you are more than welcome to email us prior to your appointment so we can note this in advance, or simply let us know at the time of your appointment. Our team will always do their best to honour your preferences and ensure you feel comfortable and respected throughout your visit.</p>"
+          }
+        },
+        "collapsible_item_rXhkm9": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Are children or pets allowed?",
+            "icon": "none",
+            "content": "<p>To ensure a safe, clean, and relaxing environment for all clients, we kindly ask that you attend your appointment alone. Young children and pets are not permitted during appointments unless they are required for accessibility or support.</p><p>Please note, this is not just a studio policy—it is a requirement set by the local health department. We appreciate your understanding and cooperation in helping us maintain a safe and compliant environment for everyone.</p>"
+          }
+        },
+        "collapsible_item_eVFqUP": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "​Why do you require a Credit Card on file to book an appointment?",
+            "icon": "none",
+            "content": "<p>All appointments require a valid credit card on file to secure your booking. Some services may also require a deposit. Appointments—including complimentary consultations—<strong>must be canceled or rescheduled at least 48 hours in advance to avoid fees.</strong></p><p>This policy is in place due to an increase in last-minute cancellations and no-shows, which often leave gaps in our schedule that cannot be filled on short notice.</p><p><strong>These gaps directly impact our ability to cover essential costs such as staff wages and operational expenses, which are necessary to keep our team employed and our services running smoothly.</strong></p><p>By having this policy in place, we’re able to better support our team, maintain a reliable booking experience, and keep our services as accessible as possible without compromising on quality.</p>"
+          }
+        },
+        "collapsible_item_c3qCGf": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Why do I see a $1 charge on my card?",
+            "icon": "none",
+            "content": "<p>You may see a temporary $1 authorization on your card when booking an appointment. This is not a charge, but a pre-authorization used to verify your card. The amount will be automatically released by your bank within a few business days.</p>"
+          }
+        },
+        "collapsible_item_3j6ypD": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Cancellation & Rescheduling Policy",
+            "icon": "none",
+            "content": "<ul><li>Appointments may be canceled or rescheduled up to 48 hours in advance with no penalty.</li><li>Cancellations or reschedules made within 48 hours of the scheduled appointment will result in:</li><li>A charge of 50% of the scheduled service cost for appointments booked with a credit card on file, or</li><li>Forfeiture of the deposit paid (if applicable), or</li><li>A $15 fee for free consultations that are late-canceled or missed.</li></ul>"
+          }
+        },
+        "collapsible_item_b8CYxz": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "No-Shows & Late Arrivals",
+            "icon": "none",
+            "content": "<ul><li>Failure to attend your appointment without 48 hour notice will be treated as a no-show and subject to the applicable fees outlined above.</li><li>If you arrive late, your appointment may need to be shortened, rescheduled, or canceled to respect the schedule and avoid impacting clients booked after you. In cases where we need to reschedule or cancel the appointment due to client's lateness, a fee of up to 50% of the scheduled service cost will be charged for appointments secured with a credit card on file.</li></ul>"
+          }
+        },
+        "collapsible_item_6DRXyB": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Payment Options",
+            "icon": "none",
+            "content": "<p>We accept Visa, Mastercard, Amex, Debit/Interac and Cash.​</p><p>WE DO NOT ACCEPT E-TRANSFERS</p>"
+          }
+        },
+        "collapsible_item_MPmXUK": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Is HST charged on cash payments?",
+            "icon": "none",
+            "content": "<p>Yes, HST is applied to all services regardless of the payment method. Pricing is subject to applicable taxes as required.</p>"
+          }
+        },
+        "collapsible_item_pYG4Tt": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Refunds & Exchanges",
+            "icon": "none",
+            "content": "<p>All services are <strong>final sale</strong>, and we do not offer refunds. However, your satisfaction is important to us. If you have any concerns with your service, please contact us within 24 hours of your appointment so we can review and, if needed, book you in for a correction.</p>"
+          }
+        },
+        "collapsible_item_TtW6eq": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you have parking?",
+            "icon": "none",
+            "content": "<p>Yes! We are located at the Dunsdon Plaza in Brantford and we have tons of free parking.</p>"
+          }
+        },
+        "collapsible_item_BXVGPT": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you sell gift cards?",
+            "icon": "none",
+            "content": "<p>Yes! To purchase a gift card, please call us at 519-802-8679 to ensure someone will be available at the time you’d like to come in. Gift cards must be paid for and picked up in person and are non-refundable.</p>"
+          }
+        },
+        "collapsible_item_X3drix": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "Do you offer both in-person and online training?",
+            "icon": "none",
+            "content": "<p>Yes! We offer both in-person and online options to suit different learning styles, schedules, and goals. </p><p>Our in-person trainings provide hands-on, guided experience with direct feedback, while our online courses offer the flexibility to learn at your own paced from anywhere around the world. </p><p>Both options are designed to give you the knowledge, technique, and support needed to succeed.</p>"
+          }
+        },
+        "collapsible_item_KC9Xzn": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "Should I choose in-person or online training?",
+            "icon": "none",
+            "content": "<p>Both options deliver a high-quality education, the best choice comes down to how you learn best.</p><p>In-person training is ideal if you prefer hands-on guidance, immediate feedback, and a more immersive experience where you can ask questions in real time and gain confidence quickly.</p><p>Online training is perfect if you need flexibility, want to learn at your own pace, or are balancing a busy schedule. You’ll have the ability to revisit lessons as often as needed while building your skills over time.</p><p>If you’re unsure which option is right for you, we’re happy to help guide you based on your goals and experience level, just reach out to our team at info@lashxbrowstudio.com</p>"
+          }
+        },
+        "collapsible_item_WxbPex": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "How do I access my online course for the first time?",
+            "icon": "none",
+            "content": "<p>Immediately after purchasing your course, you will receive an automatic email from <strong>Thinkific</strong>, the platform we use to host our online trainings.</p><p>This email will include your personalized link to access your course, where you’ll be able to set up your password and log in for the first time.</p><p>If you don’t see the email in your inbox shortly after purchase, please be sure to check your junk or spam folder, as it may occasionally be filtered there.</p>"
+          }
+        },
+        "collapsible_item_bbw34x": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "How long do I have access to my online course?",
+            "icon": "none",
+            "content": "<p>You will receive lifetime access to to your online course. This allows you to revisit the material at any time, whether you're refreshing your knowledge, refining your technique, or learning at  your own pace. </p><p>You’ll also receive access to any future updates added to the course, so you can continue to grow your skills and stay up to date as techniques evolve.</p>"
+          }
+        },
+        "collapsible_item_cxXCjV": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "Do I need experience to enrol?",
+            "icon": "none",
+            "content": "<p>No experience is required for our beginner courses. Our trainings are designed to take you from little to no experience to confidently performing services with the proper technique and knowledge.</p><p>Our Beginner Courses:</p><ul><li>The Ultimate Online Lash Training Bundle</li><li>Master Lash Course (In-person or online)</li><li>Classic Lash Training (In-person or online)</li><li>Lash Lift & Tint Training (In-person or online)</li><li>AirBrush Brows Course (online only)</li><li>3-in-1 Brow Course (in-person only)</li><li>Mini Brow Lamination Course (in-person only)</li></ul><p>For advanced courses, we do recommend prior certification or experience in the service. </p><p>Our Advanced Courses are:</p><ul><li>Volume Lash Extensions (in-person or online)</li><li>Wet Lash Technique and Advanced Styling (in-person or online)</li></ul>"
+          }
+        },
+        "collapsible_item_pykKrL": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "What is the difference between Beginner & Advanced courses?",
+            "icon": "none",
+            "content": "<p>Our beginner courses are designed to teach you the fundamentals, including theory, safety, application techniques, and client care.</p><p>Our advanced courses are ideal for artists who are already certified and looking to refine their skills, improve retention, learn advanced styling, and elevate their overall technique.</p>"
+          }
+        },
+        "collapsible_item_YFRgWn": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "Will I receive a Certificate?",
+            "icon": "none",
+            "content": "<p>Yes! All of our courses include certification upon successful completion. This recognizes that you have completed the training and have demonstrated an understanding of the techniques taught.</p><p>Your certificate can be used as proof of training when applying for insurance or providing verification of certification to future employers.</p>"
+          }
+        },
+        "collapsible_item_GMDHYf": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "How do I book in-person training?",
+            "icon": "none",
+            "content": "<p>To book in-person training, please email us at <a><strong>info@lashxbrowstudio.com</strong></a>. Our team will guide you through available dates, course options, and next steps to secure your spot.</p>"
+          }
+        },
+        "collapsible_item_NFrj7A": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "Is in-person training private or group-based?",
+            "icon": "none",
+            "content": "<p>We primarily offer 1-on-1 training to ensure you receive personalized attention and hands-on guidance throughout your course.</p><p>If you would like to train with a friend, we are happy to accommodate small group bookings upon request.</p>"
+          }
+        },
+        "collapsible_item_hijwDE": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "Do you travel to other salons or studios for training?",
+            "icon": "none",
+            "content": "<p>Yes, we do offer travel for in-person training at other salon or studio locations. A minimum of 3 students is required for us to accommodate travel bookings. </p><p>Please email us at info@lashxbrowstudio.com for more details, availability, and pricing. </p>"
+          }
+        },
+        "collapsible_item_EYGEtc": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "Is a deposit required to book in-person training?",
+            "icon": "none",
+            "content": "<p>Yes, a non-refundable deposit is required to secure your spot in any in-person training. Due to limited availability and high demand this ensures your seat is reserved and allows us to properly prepare for your training date. </p><p>The remaining balance is due prior to or on the day of your training. </p>"
+          }
+        },
+        "collapsible_item_9HpHda": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "Will I be able to take clients after the course?",
+            "icon": "none",
+            "content": "<p>Yes—with practice, you absolutely can be.</p><p>Our courses are designed to give you the knowledge, technique, and confidence needed to begin working on clients. However, for some of our courses, we strongly recommend practicing on models first to help refine your technique, improve speed, and build confidence before taking on paying clients.</p><p>Like any skill, confidence grows with practice—and we’re here to support you every step of the way. With ongoing mentorship and guidance, many of our students begin taking clients shortly after completing their training and continue to grow from there.</p>"
+          }
+        },
+        "collapsible_item_97xVPz": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "What happens after I complete my training?",
+            "icon": "none",
+            "content": "<p>Our support doesn’t end when your training does - it’s just the beginning.</p><p>After completing your course, you’ll receive ongoing support and mentorship as you continue to practice and grow. Whether you have questions, need guidance, or want feedback on your work, our team is here to support you every step of the way.</p><p>Our goal is not only to certify you, but to help you feel confident, capable, and fully prepared to start taking clients and building your business.</p><p>Many of our students begin taking clients shortly after completing their training, and we’re here to guide you through that transition.</p>"
+          }
+        },
+        "collapsible_item_aLXX9z": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "Do you offer local pickup?",
+            "icon": "none",
+            "content": "<p>Yes, we offer local pickup from our studio in Brantford. You will be notified by email when your order is ready for pickup.</p><p>Once you receive the email, please call or text us so we can arrange a pickup time at <strong>519-802-8679</strong> before heading to the studio as our hours vary each day.</p><p>We are located at the Dunsdon Plaza. Address of pickup location is 241 Dunsdon Street, Brantford ON.  All orders must be picked up within 5 business days from date of purchase.</p>"
+          }
+        },
+        "collapsible_item_nM8Fim": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "How long does it take to process my order?",
+            "icon": "none",
+            "content": "<p>All orders placed before 12pm EST will be processed same day Monday to Friday. All orders placed after 12pm EST will be processed the following business day. This excludes weekends and holidays.</p><p>Please note that processing times may vary during high-volume periods. </p>"
+          }
+        },
+        "collapsible_item_xpNdnB": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "Shipping Carriers and Tracking Delivery",
+            "icon": "none",
+            "content": "<p>All orders shipped to a Canadian or US address using our <strong>free shipping option</strong> are sent via <strong>Canada Post Standard Shipping</strong>.</p><p>At checkout, customers will also have the option to select <strong>Canada Post</strong>, <strong>Purolator</strong>, or <strong>USPS</strong> for their preferred <strong>paid</strong> shipping method.</p><p>A tracking number will be sent to the email address used at checkout. It is the purchaser’s responsibility to ensure that all shipping and contact information is entered correctly. Lash X Brow Studio is not responsible for any lost, stolen, or misplaced packages once an order has been shipped.</p><p>Please note that if any packages are returned to us as undeliverable (e.g., incorrect or incomplete address), we will refund the cost of the products <strong>minus a 20% restocking fee</strong> as well as the <strong>cost of shipping</strong>.</p><p>Please note that processing times may vary during high-volume periods. </p>"
+          }
+        },
+        "collapsible_item_mG6QUh": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "Refund & Exchange Policy",
+            "icon": "none",
+            "content": "<p><strong>Refunds or Exchanges:</strong></p><p><strong>For Our Products – </strong>Due to the nature of the products being sold, there are no refunds or exchanges.  All sales are final.</p><p>Please inspect your order upon arrival and contact us <strong>within 1 day of receiving your package</strong>, to notify us if the item is defective, damaged or you received the wrong item.  All items need to be returned within 14 days of receipt and you will be responsible for the shipping charges unless the return was a result of our error (ex: wrong item sent). Items must be returned unopened and in the same condition they were sent (in the original packaging).  Please do not send us the item until you have contacted Lash X Brow Studio and have been asked to return the item.</p><p><strong>Email</strong>: <a href=\"mailto:info@lashxbrowstudio.com\">info@lashxbrowstudio.com</a></p><p><strong>Courses – </strong>All sales are final as students are provided with immediate access to the course and its contents after purchase. </p><p><strong>Returning Items</strong> </p><p><strong>Return Address</strong> – Lash X Brow Studio, 241 Dunsdon Street, Unit 111, Brantford ON N3R 7C3.</p><p>You will receive an email to notify you that we have received your returned item as well as confirmation that your payment (full or partial) was refunded.  All refunds will be applied to the original method of payment. Please note that it can take 3-5 business days for you to see the credit. After this time, if you haven’t received your refund, please contact your bank or credit card provider.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_ypmyRX",
+        "tab_dADNY8",
+        "tab_D7MHih",
+        "collapsible_item_LKbdWx",
+        "collapsible_item_d9VnC9",
+        "collapsible_item_QxWnt8",
+        "collapsible_item_rXhkm9",
+        "collapsible_item_eVFqUP",
+        "collapsible_item_c3qCGf",
+        "collapsible_item_3j6ypD",
+        "collapsible_item_b8CYxz",
+        "collapsible_item_6DRXyB",
+        "collapsible_item_MPmXUK",
+        "collapsible_item_pYG4Tt",
+        "collapsible_item_TtW6eq",
+        "collapsible_item_BXVGPT",
+        "collapsible_item_X3drix",
+        "collapsible_item_KC9Xzn",
+        "collapsible_item_WxbPex",
+        "collapsible_item_bbw34x",
+        "collapsible_item_cxXCjV",
+        "collapsible_item_pykKrL",
+        "collapsible_item_YFRgWn",
+        "collapsible_item_GMDHYf",
+        "collapsible_item_NFrj7A",
+        "collapsible_item_hijwDE",
+        "collapsible_item_EYGEtc",
+        "collapsible_item_9HpHda",
+        "collapsible_item_97xVPz",
+        "collapsible_item_aLXX9z",
+        "collapsible_item_nM8Fim",
+        "collapsible_item_xpNdnB",
+        "collapsible_item_mG6QUh"
+      ],
+      "name": "Tabbed Collapsible",
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "padding_top": 64,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter_XikNnK": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_C8Hfkq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio <em>Insider</em>!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_enG6Ce": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_nB9hAY": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_C8Hfkq",
+        "paragraph_enG6Ce",
+        "email_form_nB9hAY"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_4PzyVR",
+    "rich_text_GiXbLi",
+    "tabbed_collapsible_content_3V94wG",
+    "newsletter_XikNnK"
+  ]
+}

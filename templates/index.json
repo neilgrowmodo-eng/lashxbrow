@@ -1,0 +1,281 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "multicolumn_GBiEUH": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_BD7NxP": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/beauty-studio.png",
+            "title": "Beauty Services",
+            "heading_tag": "h2",
+            "text": "<p>Looking for information about our services or ready to book an appointment? Explore our Lash, Brow, and Advanced Beauty Treatments.</p>",
+            "link_label": "View Services & Book",
+            "link": "shopify://pages/services",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": false
+          }
+        },
+        "column_7HUEUC": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/premium-lash-experience.png",
+            "title": "Lash Supplies & Training",
+            "heading_tag": "h2",
+            "text": "<p>Shop professional lash supplies and enrol in expert-lead in-person or online training programs designed to help Artists grow their skills and business</p>",
+            "link_label": "Shop Supplies & Training",
+            "link": "shopify://pages/landing-page-services",
+            "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+            "make_clickable": false
+          }
+        }
+      },
+      "block_order": [
+        "column_BD7NxP",
+        "column_7HUEUC"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "button_inline_with_heading": false,
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "column_height": "large",
+        "background_style": "primary",
+        "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "custom_class": "",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "image_with_text_N7qM8p": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_LgdnAe": {
+          "type": "heading",
+          "settings": {
+            "heading": "About Lash X Brow <em>studio</em>",
+            "heading_size": "h0"
+          }
+        },
+        "text_3QTpbw": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Lash X Brow Studio, we offer a large variety of in-demand <strong>beauty services</strong> - from Lash Extensions and Brow Treatments to advanced treatments like Laser Hair Removal and so much more - all designed to help you look and feel your absolute best.</p><p>Beyond our Services, <strong>we proudly retail our own line of premium Lash Supplies. </strong>We also provide <strong>Comprehensive In-person and Online training</strong>, with <span style=\"text-decoration:underline\">500+ students</span> Certified across North America who count on us to help them build their dream business.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_kQ8Mgt": {
+          "type": "button",
+          "settings": {
+            "button_label": "Learn More",
+            "button_link": "shopify://pages/about-us",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_LgdnAe",
+        "text_3QTpbw",
+        "button_kQ8Mgt"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/about-lash-x-brow.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "video_yFmENF": {
+      "type": "video",
+      "name": "t:sections.video.presets.name",
+      "settings": {
+        "heading": "Helping Artists Build Their Dream <em>Business</em>",
+        "heading_size": "h0",
+        "heading_alignment": "center",
+        "enable_video_looping": false,
+        "button_style_secondary": false,
+        "video_url": "https://youtu.be/0TEctpYyn_8?si=SUr9mB66T6uB8HII",
+        "cover_image": "shopify://shop_images/IMG_6706_2.heic",
+        "description": "",
+        "full_width": false,
+        "color_scheme": "",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "multicolumn_LYnNFg": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_YJGXQB": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/IMG_0175_3.jpg",
+            "title": "Brow Services",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "scheme-9df97523-8044-474c-bd81-68643bc6d583",
+            "make_clickable": false
+          }
+        },
+        "column_NekXPM": {
+          "type": "column",
+          "settings": {
+            "background_image": "shopify://shop_images/4C8D6B76-AD7C-43C0-94E6-AD2B70B93002_2.jpg",
+            "title": "Laser Hair Removal",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "scheme-9df97523-8044-474c-bd81-68643bc6d583",
+            "make_clickable": false
+          }
+        }
+      },
+      "block_order": [
+        "column_YJGXQB",
+        "column_NekXPM"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "Browse Our <em>Services</em>",
+        "heading_size": "h0",
+        "heading_alignment": "center",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "VIEW ALL SERVICES",
+        "button_link": "shopify://pages/services",
+        "button_inline_with_heading": false,
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "column_height": "small",
+        "background_style": "primary",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "custom_class": "",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "image_with_text_BzJxTG": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_4XLpkD": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop Professional Lash <em>Products.</em>",
+            "heading_size": "h0"
+          }
+        },
+        "text_cQkfHN": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Browse our collection of professional lash supplies, tools, and Artist-Approved products used daily inside Lash X Brow Studio. Order online and have your order shipped to you, or if it's more convenient for you select in-store pickup.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_6EHYRK": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP NOW",
+            "button_link": "shopify://pages/landing-page-services",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_4XLpkD",
+        "text_cQkfHN",
+        "button_6EHYRK"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_6379.heic",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "newsletter_tczc96": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_37gndU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio <em>Insider</em>!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_DmAia4": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_98G8Ye": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_37gndU",
+        "paragraph_DmAia4",
+        "email_form_98G8Ye"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "multicolumn_GBiEUH",
+    "image_with_text_N7qM8p",
+    "video_yFmENF",
+    "multicolumn_LYnNFg",
+    "image_with_text_BzJxTG",
+    "newsletter_tczc96"
+  ]
+}

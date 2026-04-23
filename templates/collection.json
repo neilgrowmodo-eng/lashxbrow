@@ -1,0 +1,90 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "custom_title": "All Products",
+        "custom_description": "",
+        "text_alignment": "center",
+        "show_collection_description": false,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 36,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter_wqmg9T": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_8ingXj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio Insider!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_3i6UFJ": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_NhU8Ty": {
+          "type": "email_form",
+          "settings": {}
+        },
+        "text_below_form_8Ngaar": {
+          "type": "text_below_form",
+          "settings": {
+            "text": "<p>By clicking Sign Up you're confirming that you agree with our Terms and Conditions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8ingXj",
+        "paragraph_3i6UFJ",
+        "email_form_NhU8Ty",
+        "text_below_form_8Ngaar"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "product-grid",
+    "newsletter_wqmg9T"
+  ]
+}

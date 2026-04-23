@@ -1,0 +1,583 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_C34kka": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_DVACwp": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Helping Artists Build Their Dream Business",
+            "heading_size": "hxl"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DVACwp"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Lash_X_Brow_Studio_Facebook_Post_Landscape.png",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_YAhyrR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_nqNVkG": {
+          "type": "heading",
+          "settings": {
+            "heading": "Helping Artists Build Their Dream <em>Business</em>",
+            "heading_size": "h1"
+          }
+        },
+        "text_Pr6NRX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Lash X Brow Studio, we don’t just teach beauty courses - we help you build a future.<br/>Here's why over 500+ aspiring and experienced artists choose our courses:</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_nqNVkG",
+        "text_Pr6NRX"
+      ],
+      "custom_css": [
+        "@media (max-width: 750px) {.rich-text__wrapper {padding: 0 15px; margin: 0; width: 100%; }}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "custom_class": "about-rt",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 40
+      }
+    },
+    "multicolumn_hAf4EE": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_DYaNLp": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/eye-icon.svg",
+            "title": "Expert-Led Training",
+            "heading_tag": "h3",
+            "text": "<p>Learn from Jennifer - owner of Lash X Brow Studio, a Multi-Certified Lash Artist, and Certified Trainer with years of hands-on experience and real-world success.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_yLxGd9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/appointment.svg",
+            "title": "Comprehensive & Up-to-Date Curriculum",
+            "heading_tag": "h3",
+            "text": "<p>Whether you're just starting or looking to elevate your skills, our courses cover everything from foundational techniques to the latest trends like airbrush brows and advanced lash styling.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_eJK4ig": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/online-access.svg",
+            "title": "Online + In-Person Options",
+            "heading_tag": "h3",
+            "text": "<p>Train on your terms—access high-quality online training at your pace or join one of our immersive in-person sessions for hands-on learning.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_by4cQD": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/shakehands.svg",
+            "title": "Business & Branding Support",
+            "heading_tag": "h3",
+            "text": "<p>We go beyond technique. Our training includes guidance on building your brand, marketing yourself, finding clients, and launching a thriving beauty business.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "scheme-1",
+            "make_clickable": false
+          }
+        },
+        "column_3h4NrX": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/certificate.svg",
+            "title": "Certification & Ongoing Mentorship",
+            "heading_tag": "h3",
+            "text": "<p>Get certified upon successful completion and enjoy continued support even after your course ends. We’re here to cheer you on as your career grows!</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "scheme-1",
+            "make_clickable": false
+          }
+        },
+        "column_7mn8EJ": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/community.svg",
+            "title": "Community & Confidence",
+            "heading_tag": "h3",
+            "text": "<p>Join a supportive community of like-minded beauty pros who want to see you succeed. You’ll leave confident, connected, and ready to shine.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "scheme-1",
+            "make_clickable": false
+          }
+        }
+      },
+      "block_order": [
+        "column_DYaNLp",
+        "column_yLxGd9",
+        "column_eJK4ig",
+        "column_by4cQD",
+        "column_3h4NrX",
+        "column_7mn8EJ"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "button_inline_with_heading": false,
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "column_height": "large",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "custom_class": "about-multi",
+        "padding_top": 36,
+        "padding_bottom": 100
+      }
+    },
+    "testimonials_carousel_xEQp4D": {
+      "type": "testimonials-carousel",
+      "blocks": {
+        "review_pwn4yJ": {
+          "type": "review",
+          "settings": {
+            "testimonial": "<p>“I don’t have words to tell how good this studio is. I finished my training with Jennifer yesterday and it was an amazing experience. She explained everything deeply and is super sweet and helpful... <br/>...If you're looking to get lash certification and not sure where to get, I’m telling you come at this place, you wouldn’t find anything better”</p>",
+            "author": "Rajveer K.",
+            "show_stars": true
+          }
+        },
+        "review_4RDPVd": {
+          "type": "review",
+          "settings": {
+            "testimonial": "<p>“I don’t have words to tell how good this studio is. I finished my training with Jennifer yesterday and it was an amazing experience. She explained everything deeply and is super sweet and helpful... <br/>...If you're looking to get lash certification and not sure where to get, I’m telling you come at this place, you wouldn’t find anything better”</p>",
+            "author": "Sarah M.",
+            "show_stars": true
+          }
+        },
+        "review_NVt7Tw": {
+          "type": "review",
+          "settings": {
+            "testimonial": "<p>“I don’t have words to tell how good this studio is. I finished my training with Jennifer yesterday and it was an amazing experience. She explained everything deeply and is super sweet and helpful... <br/>...If you're looking to get lash certification and not sure where to get, I’m telling you come at this place, you wouldn’t find anything better”</p>",
+            "author": "Michael T.",
+            "show_stars": true
+          }
+        }
+      },
+      "block_order": [
+        "review_pwn4yJ",
+        "review_4RDPVd",
+        "review_NVt7Tw"
+      ],
+      "name": "Testimonials Carousel",
+      "settings": {
+        "heading": "Google Reviews",
+        "heading_size": "h0",
+        "color_scheme": "scheme-e7eaaf2e-6766-4ad4-99ce-53622a5d0070",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "online_training_courses_AchaxQ": {
+      "type": "online-training-courses",
+      "blocks": {
+        "course_466rnR": {
+          "type": "course",
+          "settings": {
+            "title": "<strong>Master Lash Extension Training </strong>",
+            "text": "<p>3 day in-person training.<br/>*No previous experience needed*<br/>MOST POPULAR COURSE</p>",
+            "link_label": "Learn More",
+            "link": "shopify://pages/master-lash-extension-training",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_qxBdnh": {
+          "type": "course",
+          "settings": {
+            "title": "<strong>Classic Lash Extension Training </strong>",
+            "text": "<p>2 days of in-person training.<br/>​*No previous experience needed*</p>",
+            "link_label": "Learn More",
+            "link": "shopify://pages/classic-lash-extension-training",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_h7JAaG": {
+          "type": "course",
+          "settings": {
+            "title": "<strong>Volume Lash Extension Training </strong>",
+            "text": "<p>2 days of in-person training.<br/>​*MUST have completed a previous Classic Lash Training Course.* Does not need to have been completed at Lash X Brow Studio</p>",
+            "link_label": "Learn More",
+            "link": "shopify://pages/volume-lash-extension-training",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_JWpmAB": {
+          "type": "course",
+          "settings": {
+            "title": "<strong>Lash Lift and Tint Training</strong>",
+            "text": "<p>1 Day In-Person training. ​<br/>*No previous experience needed.*</p>",
+            "link_label": "Learn More",
+            "link": "shopify://pages/lash-lift-and-tint-training",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_FCnJK6": {
+          "type": "course",
+          "settings": {
+            "title": "<strong>3-in-1 Brow Course</strong>",
+            "text": "<p>1 Day In-Person Training.<br/>Learn Brow Waxing, Brow Tinting and Brow Lamination with Tint and Wax​<br/>*No previous experience needed.*</p>",
+            "link_label": "Learn More",
+            "link": "shopify://pages/3-in-1-brow-course",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_TgmRrJ": {
+          "type": "course",
+          "disabled": true,
+          "settings": {
+            "title": "<strong>Airbrush Brows + Hybrid Tint </strong>",
+            "text": "<p>1 Day In-Person Training.<br/>Learn the hottest new trend - Airbrush Brows + how to use Hybrid Brow Tint as a standalone treatment.​<br/>*No previous experience needed.*</p>",
+            "link_label": "",
+            "link": "#",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_N9KCtM": {
+          "type": "course",
+          "disabled": true,
+          "settings": {
+            "title": "<strong>Teeth Whitening Training</strong>",
+            "text": "<p>1 Day In-Person Training.​<br/>*No Previous experience needed*</p>",
+            "link_label": "",
+            "link": "#",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_Pe7Kra": {
+          "type": "course",
+          "disabled": true,
+          "settings": {
+            "title": "<strong>Tooth Gem Training</strong>",
+            "text": "<p>1 Day In-Person Training.​<br/>*No previous experience needed.*</p>",
+            "link_label": "",
+            "link": "#",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        }
+      },
+      "block_order": [
+        "course_466rnR",
+        "course_qxBdnh",
+        "course_h7JAaG",
+        "course_JWpmAB",
+        "course_FCnJK6",
+        "course_TgmRrJ",
+        "course_N9KCtM",
+        "course_Pe7Kra"
+      ],
+      "name": "Online Training Courses",
+      "settings": {
+        "title": "In-Person Training Courses",
+        "heading_size": "h0",
+        "button_label": "Email to Enrol",
+        "button_link": "mailto:info@lashxbrowstudio.com",
+        "button_style": "outline",
+        "columns_desktop": "4",
+        "min_card_height": 280,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_U3YEjK": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_NH9KPe": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_8266.heic",
+            "title": "",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_3W9CaR": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7861_3.heic",
+            "title": "",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_pXg4Te": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1966.jpg",
+            "title": "",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        }
+      },
+      "block_order": [
+        "column_NH9KPe",
+        "column_3W9CaR",
+        "column_pXg4Te"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "button_inline_with_heading": false,
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "column_height": "large",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "custom_class": "three-images",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "online_training_courses_qx4xGy": {
+      "type": "online-training-courses",
+      "blocks": {
+        "course_PMt9HW": {
+          "type": "course",
+          "disabled": true,
+          "settings": {
+            "title": "<strong>Online Master Lash  Extension Training</strong>",
+            "text": "<p>100% Online - Completely Self-paced.<br/>​Bestselling Course!</p><p>*No previous experience required*</p>",
+            "link_label": "Learn More",
+            "link": "https://www.lxbstudio.com/products/961325",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_qnLfYq": {
+          "type": "course",
+          "disabled": true,
+          "settings": {
+            "title": "<strong>Online Classic Lash Extensions Foundational Course</strong>",
+            "text": "<p>100% Online - Completely Self-paced.</p><p>*No previous experienced required*</p>",
+            "link_label": "Learn More",
+            "link": "https://www.lxbstudio.com/products/961332",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_GQwJTH": {
+          "type": "course",
+          "disabled": true,
+          "settings": {
+            "title": "<strong>Online Volume Lash Extensions</strong>",
+            "text": "<p>100% Online - Completely Self-paced.</p><p>​*MUST have previously completed a Classic Lash Extension Course. Does not need to be from Lash X Brow Studio*</p>",
+            "link_label": "Learn More",
+            "link": "https://www.lashxbrowstudio.com/online-volume-lash-training",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_ix3G73": {
+          "type": "course",
+          "disabled": true,
+          "settings": {
+            "title": "<strong>Online Lash Lift and Tint Training</strong>",
+            "text": "<p>100% Online - Completely Self-paced.</p><p>*No previous experienced required*</p>",
+            "link_label": "Learn More",
+            "link": "https://www.lxbstudio.com/products/961336",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_CRwrbB": {
+          "type": "course",
+          "disabled": true,
+          "settings": {
+            "title": "<strong>Online Brow Lamination Mini Course</strong>",
+            "text": "<p>100% Online - Completely Self-paced.</p><p>*No previous experienced required*</p>",
+            "link_label": "Learn More",
+            "link": "https://www.lxbstudio.com/products/brow-lamination",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        },
+        "course_aRGYVW": {
+          "type": "course",
+          "disabled": true,
+          "settings": {
+            "title": "<strong>Online Pro-Made Volume Fans Mini Course.</strong>",
+            "text": "<p>100% Online - Completely Self-paced.</p><p>*No previous experienced required*</p>",
+            "link_label": "Learn More",
+            "link": "https://www.lxbstudio.com/products/1120290",
+            "button_style": "solid",
+            "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca"
+          }
+        }
+      },
+      "block_order": [
+        "course_PMt9HW",
+        "course_qnLfYq",
+        "course_GQwJTH",
+        "course_ix3G73",
+        "course_CRwrbB",
+        "course_aRGYVW"
+      ],
+      "name": "Online Training Courses",
+      "settings": {
+        "title": "Online Training Courses",
+        "heading_size": "h0",
+        "button_label": "Explore our Online Courses",
+        "button_link": "shopify://collections/training",
+        "button_style": "outline",
+        "columns_desktop": "3",
+        "min_card_height": 280,
+        "color_scheme": "scheme-1",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "newsletter_eqVQR6": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_g77knA": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio Insider!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_iFeqG6": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_r7riTi": {
+          "type": "email_form",
+          "settings": {}
+        },
+        "text_below_form_LVpjpC": {
+          "type": "text_below_form",
+          "settings": {
+            "text": "<p>By clicking Sign Up you're confirming that you agree with our Terms and Conditions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_g77knA",
+        "paragraph_iFeqG6",
+        "email_form_r7riTi",
+        "text_below_form_LVpjpC"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_C34kka",
+    "rich_text_YAhyrR",
+    "multicolumn_hAf4EE",
+    "testimonials_carousel_xEQp4D",
+    "online_training_courses_AchaxQ",
+    "multicolumn_U3YEjK",
+    "online_training_courses_qx4xGy",
+    "newsletter_eqVQR6"
+  ]
+}

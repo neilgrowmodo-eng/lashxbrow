@@ -1,0 +1,236 @@
+{{ 'dwn-section-information-bullets.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="color-{{ section.settings.color_scheme }} gradient">
+  <div class="information-bullets{% if section.settings.custom_class != blank %} {{ section.settings.custom_class }}{% endif %} section-{{ section.id }}-padding">
+    <div class="page-width">
+      {%- if section.blocks.size > 0 -%}
+        <div class="information-bullets__wrapper information-bullets__wrapper--{{ section.settings.alignment }}">
+          {%- assign current_card = null -%}
+          {%- assign card_index = 0 -%}
+          
+          {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              {%- when 'heading' -%}
+                {%- comment -%} Close previous card if exists {%- endcomment -%}
+                {%- if current_card != null -%}
+                      </ul>
+                    </div>
+                  </div>
+                {%- endif -%}
+                
+                {%- comment -%} Start new card {%- endcomment -%}
+                {%- assign current_card = block -%}
+                {%- assign card_index = card_index | plus: 1 -%}
+                
+                <div class="information-bullets__card{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+                  {% if settings.animations_reveal_on_scroll %}
+                    data-cascade
+                    style="--animation-order: {{ card_index }};"
+                  {% endif %}
+                >
+                  <div class="information-bullets__card-content">
+                    {%- if block.settings.heading != blank -%}
+                      <h3 class="information-bullets__heading" {{ block.shopify_attributes }}>
+                        {{ block.settings.heading }}
+                      </h3>
+                    {%- endif -%}
+                    <ul class="information-bullets__list">
+              
+              {%- when 'bullet_text' -%}
+                {%- comment -%} Add bullet to current card or create standalone bullet if no heading exists {%- endcomment -%}
+                {%- if current_card != null -%}
+                  {%- if block.settings.text != blank -%}
+                    <li class="information-bullets__item" {{ block.shopify_attributes }}>
+                      <span class="information-bullets__bullet">•</span>
+                      <span class="information-bullets__text">{{ block.settings.text }}</span>
+                    </li>
+                  {%- endif -%}
+                {%- else -%}
+                  {%- comment -%} Standalone bullet without heading {%- endcomment -%}
+                  {%- if block.settings.text != blank -%}
+                    <div class="information-bullets__standalone{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+                      {{ block.shopify_attributes }}
+                      {% if settings.animations_reveal_on_scroll %}
+                        data-cascade
+                        style="--animation-order: {{ forloop.index }};"
+                      {% endif %}
+                    >
+                      <span class="information-bullets__bullet">•</span>
+                      <span class="information-bullets__text">{{ block.settings.text }}</span>
+                    </div>
+                  {%- endif -%}
+                {%- endif -%}
+            {%- endcase -%}
+          {%- endfor -%}
+          
+          {%- comment -%} Close last card if exists {%- endcomment -%}
+          {%- if current_card != null -%}
+                </ul>
+              </div>
+            </div>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Information Bullets",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "select",
+      "id": "alignment",
+      "options": [
+        {
+          "value": "column",
+          "label": "Column"
+        },
+        {
+          "value": "row",
+          "label": "Row"
+        }
+      ],
+      "default": "column",
+      "label": "Alignment"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": "Custom CSS class",
+      "info": "Add a custom CSS class to apply custom styling to this section"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "heading",
+      "name": "Heading",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Card Title"
+        }
+      ]
+    },
+    {
+      "type": "bullet_text",
+      "name": "Bullet Text",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Bullet point text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Information Bullets",
+      "blocks": [
+        {
+          "type": "heading",
+          "settings": {
+            "heading": "What is included with this Course?"
+          }
+        },
+        {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Pro-Training Kit"
+          }
+        },
+        {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Full Training Manual that includes everything covered in class (Digital Copy)"
+          }
+        },
+        {
+          "type": "bullet_text",
+          "settings": {
+            "text": "3 days of hands on training"
+          }
+        },
+        {
+          "type": "heading",
+          "settings": {
+            "heading": "What will be covered in training?"
+          }
+        },
+        {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Legal Considerations"
+          }
+        },
+        {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Lash Theory"
+          }
+        },
+        {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Contraindications"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,595 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "dwn_sidebar_tab_wh9ELa": {
+      "type": "dwn-sidebar-tab",
+      "blocks": {
+        "sidebar_tab_gN3iKA": {
+          "type": "sidebar_tab",
+          "settings": {
+            "name": "Services"
+          }
+        },
+        "information_ABYN7m": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Teeth Whitening - 30 Minute Session",
+            "description": "<p>1 hour @ CA$80.00</p>",
+            "information": "<p>Please select this option if you’re booking for a touch up.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Teeth%2520Whitening/appointment/65658658/calendar/7555932"
+          }
+        },
+        "information_yEiHHj": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Teeth Whitening - 45 Minute Session",
+            "description": "<p>1 hour 15 minutes @ CA$100.00</p>",
+            "information": "<p>Please select this option, if this is your first teeth whitening session.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Teeth%2520Whitening/appointment/65658729/calendar/7555932"
+          }
+        },
+        "information_RCyfkU": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Teeth Whitening - 60 Minute Session",
+            "description": "<p>1 hour 30 minutes @ CA$130.00</p>",
+            "information": "<p>Please select this option if this is your first teeth whitening session and you have sensitive teeth. </p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Teeth%2520Whitening/appointment/38848254/calendar/7555932"
+          }
+        },
+        "custom_sidebar_tab_TK8eAf": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "Images",
+            "link": "#service-gallery"
+          }
+        },
+        "custom_sidebar_tab_eEzzAH": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "FAQ",
+            "link": "#shopify-section-template--20744236073211__rich_text_GiXbLi"
+          }
+        }
+      },
+      "block_order": [
+        "sidebar_tab_gN3iKA",
+        "information_ABYN7m",
+        "information_yEiHHj",
+        "information_RCyfkU",
+        "custom_sidebar_tab_TK8eAf",
+        "custom_sidebar_tab_eEzzAH"
+      ],
+      "name": "Sidebar Tab",
+      "settings": {
+        "heading_text": "Teeth Whitening",
+        "hide_sidebar": false,
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "dwn_image_gallery_t9CjB9": {
+      "type": "dwn-image-gallery",
+      "blocks": {
+        "image_mPWwBC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/0953F11E-3C67-4FE5-A5C0-7852042877BC.jpg"
+          }
+        },
+        "image_8U6p7E": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/5E74C1CC-0758-45F1-BFA0-C922E71F610A_2.jpg"
+          }
+        },
+        "image_6gmYiC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/993C269E-3C78-47B8-89D4-23F860D70C0C.jpg"
+          }
+        },
+        "image_c8xFeN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/A7B6BAD6-C1C1-40B8-8EFB-3C956877DB2C.jpg"
+          }
+        },
+        "image_yfcVge": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/about-lash-x-brow-studio.jpg"
+          }
+        },
+        "image_dLNJeP": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/about-image-3.jpg"
+          }
+        },
+        "image_4eMgLX": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/services-image-1.png"
+          }
+        },
+        "image_NbaFin": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/services-image-3.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_mPWwBC",
+        "image_8U6p7E",
+        "image_6gmYiC",
+        "image_c8xFeN",
+        "image_yfcVge",
+        "image_dLNJeP",
+        "image_4eMgLX",
+        "image_NbaFin"
+      ],
+      "name": "Image Gallery",
+      "settings": {
+        "color_scheme": "",
+        "custom_class": "",
+        "custom_id": "service-gallery",
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_GiXbLi": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yw7Xja": {
+          "type": "heading",
+          "settings": {
+            "heading": "Frequently Asked Questions",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yw7Xja"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 48,
+        "padding_bottom": 0
+      }
+    },
+    "tabbed_collapsible_content_xhJHKb": {
+      "type": "tabbed-collapsible-content",
+      "blocks": {
+        "tab_VETNRN": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "General Services"
+          }
+        },
+        "tab_Lfh8C9": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Teeth Whitening"
+          }
+        },
+        "tab_nwQFrk": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Training & Education"
+          }
+        },
+        "tab_V6B8Tj": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Supplies / Products"
+          }
+        },
+        "collapsible_item_PBLj8c": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "​Securing Your Appointment",
+            "icon": "none",
+            "content": "<ul><li>Some services require a $25 deposit to secure your appointment.</li><li>Other services do not require a deposit but do require a valid credit card on file at the time of booking.</li><li>Free consultations require a credit card on file to secure the appointment.</li><li>Deposits are applied toward your service total at your appointment.</li><li>Credit cards are not charged at the time of booking unless a cancellation fee applies.</li></ul>"
+          }
+        },
+        "collapsible_item_rPeb4h": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Cancellation & Rescheduling Policy",
+            "icon": "none",
+            "content": "<ul><li>Appointments may be canceled or rescheduled up to 48 hours in advance with no penalty.</li><li>Cancellations or reschedules made within 48 hours of the scheduled appointment will result in:</li><li>Forfeiture of the $25 deposit, or</li><li>A charge of 50% of the scheduled service cost for appointments booked with a credit card on file, or</li><li>A $15 fee for free consultations that are late-canceled or missed.</li></ul>"
+          }
+        },
+        "collapsible_item_WgwJMj": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "No-Shows & Late Arrivals",
+            "icon": "none",
+            "content": "<ul><li>Failure to attend your appointment without notice will be treated as a no-show and subject to the applicable fees outlined above.</li><li>Clients who arrive significantly late may have their appointment shortened, rescheduled, or canceled at the discretion of the studio, with applicable fees applied.</li></ul>"
+          }
+        },
+        "collapsible_item_qTfCGJ": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Why This Policy Is in Place",
+            "icon": "none",
+            "content": "<p>Due to a recent increase in no-shows and last-minute cancellations, we are often left with gaps in our schedule that cannot be filled on short notice. These gaps directly impact our ability to cover essential costs such as staff wages and operational expenses, <strong>which are necessary to keep our team employed </strong>and our services running smoothly.</p><p>This policy helps us respect our artists’ time, maintain availability for committed clients, and continue delivering the level of service you expect.</p><p>We appreciate your understanding and thank you for supporting Lash X Brow Studio.</p>"
+          }
+        },
+        "collapsible_item_Db6A6w": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "For One-on-One or Group Training Sessions please note the following:",
+            "icon": "none",
+            "content": "<p>Deposits for training are non-refundable. Due to the upfront costs associated with training—including preparation, printed materials, and reserving dedicated educator time—training deposits cannot be refunded under any circumstances.</p><p>We appreciate your understanding, as this allows us to properly prepare and deliver high-quality training experiences.</p><p>Lash X Brow Studio</p>"
+          }
+        },
+        "collapsible_item_yBkeKL": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Payment Options",
+            "icon": "none",
+            "content": "<p>We accept Visa, Mastercard, Amex, Debit/Interac and Cash.​</p><p>WE DO NOT ACCEPT E-TRANSFERS</p>"
+          }
+        },
+        "collapsible_item_kVytm3": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Refunds & Exchanges",
+            "icon": "none",
+            "content": "<p>Due to the nature of the services/products and courses being sold, there are no refunds or exchanges.  All sales are final. If you experience any concerns with the service or products you received, you must notify us within 24 hours.</p>"
+          }
+        },
+        "collapsible_item_HBnAqG": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you have parking?",
+            "icon": "none",
+            "content": "<p>Yes! We are located at the Dunsdon Plaza in Brantford and we have tons of free parking.</p>"
+          }
+        },
+        "collapsible_item_FPJYjn": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you sell gift cards?",
+            "icon": "none",
+            "content": "<p>Yes! In order to purchase a gift card simply come into the studio during retail hours. Gift Cards are non-refundable and must be paid for and picked up in person.</p>"
+          }
+        },
+        "collapsible_item_xfX8HL": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Is your services available to everyone?",
+            "icon": "none",
+            "content": "<p>Absolutely!  Our services are available to everyone. Pease note, that some services (example: Laser Hair Removal or Permanent Makeup) does have minimum age requirements. You can reach us at 519-802-8679 if you have any questions about which services have a minimum age requirement.</p>"
+          }
+        },
+        "collapsible_item_Dk8KTy": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Teeth Whitening",
+            "title": "What is Teeth Whitening?",
+            "icon": "none",
+            "content": "<p>Teeth Whitening is a cosmetic treatment to whiten/brighten your teeth and remove staining. Teeth Whitening works with a combination of whitening gels and the use of an LED Light.  </p>"
+          }
+        },
+        "collapsible_item_AJaHae": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Teeth Whitening",
+            "title": "Am I a good candidate for the treatment?",
+            "icon": "none",
+            "content": "<ul><li>Not recommended for anyone 16 years of age or younger.</li><li>Not recommended for anyone who is pregnant or breastfeeding.</li><li>Not recommended for anyone who has visible cavities or gum tissue is receding. </li><li>Not recommended for anyone with extreme teeth sensitivity.</li></ul>"
+          }
+        },
+        "collapsible_item_9eERTH": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Teeth Whitening",
+            "title": "How long does the teeth whitening treatment last?",
+            "icon": "none",
+            "content": "<p>Teeth Whitening is not a permanent treatment. Different factors such as oral hygiene and habits will affect the longevity of this treatment. On average, you can expect results to last 6 to 8 months if you are a non-smoker and 4 to 6 months if you smoke.</p>"
+          }
+        },
+        "collapsible_item_J9gBKE": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Teeth Whitening",
+            "title": "How do I prepare for my appointment?",
+            "icon": "none",
+            "content": "<ul><li>If you normally have sensitive teeth or are concerned about sensitivity, we recommend using a sensitive tooth paste 2 weeks before treatment.</li><li>Please brush your teeth prior to the appointment. </li></ul>"
+          }
+        },
+        "collapsible_item_hTRiMz": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Teeth Whitening",
+            "title": "What are the After-Care Instructions?",
+            "icon": "none",
+            "content": "<ul><li>Avoid all staining products for at least 24 hours up to 7 days. The longer you avoid anything dark, the better the results, the longer they will last.</li><li>Avoid all dark liquids: coffee, tea, red wine, juices, pop, etc. for 24-48 hours (or use a straw). Stick to a white diet: Chicken, Potatoes, Rice, etc. </li><li>Avoid all sauces: Tomato Sauce, BBQ Sauce, Soya Sauce, Ketchup, Mustard, etc. for 24-48 hours</li><li>No smoking or chewing Tobacco for 24 hours</li><li>Avoids fruits/vegetables with dye: Strawberries, Blueberries, Blackberries, Beets for 24-48 hours</li><li>Gel is still activated in the pores and will continue to lighten for the next 8 hours</li><li>Avoid cold drinks/food as it can trigger sensitivity since the pores do not close right away.</li><li>If sensitivity occurs, take an Advil or Tylenol as directed.</li><li>Avoid brushing for 45 minutes after treatment and avoid mouthwash (coloured) for 24 hours</li><li>No whitening toothpastes as they could be too abrasive for 24 hours</li><li>Practice good oral hygiene</li></ul>"
+          }
+        },
+        "collapsible_item_X9R39X": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #2",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_DUtcnp": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #3",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_pPY4qR": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #4",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_WigQw9": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #5",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_U4Mf3x": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #6",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_9AKCE3": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #7",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_BPhhaG": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #1",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_HA7xqz": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #2",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_NM9FA9": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #3",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_mdCzb7": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #4",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_VpNPwT": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #5",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_p9VUQb": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #6",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_VETNRN",
+        "tab_Lfh8C9",
+        "tab_nwQFrk",
+        "tab_V6B8Tj",
+        "collapsible_item_PBLj8c",
+        "collapsible_item_rPeb4h",
+        "collapsible_item_WgwJMj",
+        "collapsible_item_qTfCGJ",
+        "collapsible_item_Db6A6w",
+        "collapsible_item_yBkeKL",
+        "collapsible_item_kVytm3",
+        "collapsible_item_HBnAqG",
+        "collapsible_item_FPJYjn",
+        "collapsible_item_xfX8HL",
+        "collapsible_item_Dk8KTy",
+        "collapsible_item_AJaHae",
+        "collapsible_item_9eERTH",
+        "collapsible_item_J9gBKE",
+        "collapsible_item_hTRiMz",
+        "collapsible_item_X9R39X",
+        "collapsible_item_DUtcnp",
+        "collapsible_item_pPY4qR",
+        "collapsible_item_WigQw9",
+        "collapsible_item_U4Mf3x",
+        "collapsible_item_9AKCE3",
+        "collapsible_item_BPhhaG",
+        "collapsible_item_HA7xqz",
+        "collapsible_item_NM9FA9",
+        "collapsible_item_mdCzb7",
+        "collapsible_item_VpNPwT",
+        "collapsible_item_p9VUQb"
+      ],
+      "name": "Tabbed Collapsible",
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "padding_top": 64,
+        "padding_bottom": 100
+      }
+    },
+    "rich_text_mgrN8d": {
+      "type": "rich-text",
+      "blocks": {
+        "button_fPxj9n": {
+          "type": "button",
+          "settings": {
+            "button_label": "VIEW ALL faqs",
+            "button_link": "shopify://pages/faq",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false,
+            "button_label_4": "",
+            "button_link_4": "",
+            "button_style_secondary_4": false
+          }
+        }
+      },
+      "block_order": [
+        "button_fPxj9n"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter_XikNnK": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_C8Hfkq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio <em>Insider</em>!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_enG6Ce": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_nB9hAY": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_C8Hfkq",
+        "paragraph_enG6Ce",
+        "email_form_nB9hAY"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "dwn_sidebar_tab_wh9ELa",
+    "dwn_image_gallery_t9CjB9",
+    "rich_text_GiXbLi",
+    "tabbed_collapsible_content_xhJHKb",
+    "rich_text_mgrN8d",
+    "newsletter_XikNnK"
+  ]
+}

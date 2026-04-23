@@ -1,0 +1,234 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+{{ 'section-testimonials-carousel.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="testimonials-carousel color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width section-{{ section.id }}-padding">
+    {%- unless section.settings.heading == blank -%}
+      <div class="testimonials-carousel__heading-wrapper{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        <h2 class="testimonials-carousel__heading inline-richtext {{ section.settings.heading_size }}">
+          {{ section.settings.heading }}
+        </h2>
+      </div>
+    {%- endunless -%}
+
+    {%- if section.blocks.size > 0 -%}
+      <div class="testimonials-swiper-container{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        <div class="swiper testimonials-swiper" id="testimonials-swiper-{{ section.id }}">
+          <div class="swiper-wrapper">
+            {%- for block in section.blocks -%}
+              <div class="swiper-slide" {{ block.shopify_attributes }}>
+                <div class="testimonial-card">
+                  {%- if block.settings.show_stars -%}
+                    <div class="testimonial-card__stars">
+                      {%- for i in (1..5) -%}
+                        <span class="star">
+                          {%- render 'icon-star-rating' -%}
+                        </span>
+                      {%- endfor -%}
+                    </div>
+                  {%- endif -%}
+
+                  {%- if block.settings.testimonial != blank -%}
+                    <div class="testimonial-card__quote rte">
+                      {{ block.settings.testimonial }}
+                    </div>
+                  {%- endif -%}
+
+                  {%- if block.settings.author != blank -%}
+                    <div class="testimonial-card__author">
+                      <p>- {{ block.settings.author }}</p>
+                    </div>
+                  {%- endif -%}
+                </div>
+              </div>
+            {%- endfor -%}
+          </div>
+
+          {%- if section.blocks.size > 1 -%}
+            <div class="swiper-pagination testimonials-pagination"></div>
+          {%- endif -%}
+        </div>
+      </div>
+
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+      <script>
+        document.addEventListener('DOMContentLoaded', function() {
+          const swiper{{ section.id | replace: '-', '_' }} = new Swiper('#testimonials-swiper-{{ section.id }}', {
+            slidesPerView: 1,
+            spaceBetween: 30,
+            loop: {{ section.blocks.size | json }},
+            autoHeight: false,
+            grabCursor: true,
+            pagination: {
+              el: '.testimonials-pagination',
+              clickable: true,
+              bulletClass: 'testimonials-bullet',
+              bulletActiveClass: 'testimonials-bullet-active'
+            },
+            keyboard: {
+              enabled: true,
+              onlyInViewport: true
+            },
+            a11y: {
+              prevSlideMessage: 'Previous testimonial',
+              nextSlideMessage: 'Next testimonial',
+              paginationBulletMessage: 'Go to testimonial {{index}}'
+            }
+          });
+        });
+      </script>
+    {%- else -%}
+      <div class="testimonials-carousel__placeholder">
+        <p>{{ 'sections.testimonials.no_testimonials' | t | default: 'Add testimonials in the theme editor' }}</p>
+      </div>
+    {%- endif -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Testimonials Carousel",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "default": "Google Reviews",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "Small"
+        },
+        {
+          "value": "h1",
+          "label": "Medium"
+        },
+        {
+          "value": "h0",
+          "label": "Large"
+        },
+        {
+          "value": "hxl",
+          "label": "Extra Large"
+        },
+        {
+          "value": "hxxl",
+          "label": "Extra Extra Large"
+        }
+      ],
+      "default": "h1",
+      "label": "Heading size"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Padding bottom",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Testimonial",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "testimonial",
+          "label": "Testimonial text",
+          "default": "<p>I don't have words to tell how good this studio is. I finished my training with Jennifer yesterday and it was an amazing experience. She explained everything deeply and is super sweet and helpful...</p>"
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Author name",
+          "default": "Customer Name"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_stars",
+          "label": "Show star rating",
+          "default": true
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonials Carousel",
+      "blocks": [
+        {
+          "type": "review",
+          "settings": {
+            "testimonial": "<p>I don't have words to tell how good this studio is. I finished my training with Jennifer yesterday and it was an amazing experience. She explained everything deeply and is super sweet and helpful...</p><p>...If you're looking to get lash certification and not sure where to get, I'm telling you come at this place, you wouldn't find anything better</p>",
+            "author": "Rajveer K.",
+            "show_stars": true
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "testimonial": "<p>Amazing experience! The training was comprehensive and the staff was incredibly professional.</p>",
+            "author": "Sarah M.",
+            "show_stars": true
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "testimonial": "<p>Highly recommend this studio to anyone looking for quality training. Worth every penny!</p>",
+            "author": "Michael T.",
+            "show_stars": true
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

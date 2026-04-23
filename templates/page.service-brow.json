@@ -1,0 +1,659 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "dwn_sidebar_tab_wh9ELa": {
+      "type": "dwn-sidebar-tab",
+      "blocks": {
+        "sidebar_tab_gN3iKA": {
+          "type": "sidebar_tab",
+          "settings": {
+            "name": "Services"
+          }
+        },
+        "information_ABYN7m": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Waxing",
+            "description": "<p>15 minutes @ CA$15.00</p>",
+            "information": "<p>Choose to reshape your eyebrows or just clean them up with this brow waxing service.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/38849060"
+          }
+        },
+        "information_yEiHHj": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Tint",
+            "description": "<p>15 minutes @ CA$20.00</p>",
+            "information": "<p>Brow Tint Only. Does not include Waxing.</p><p>Brow tint dyes the natural hairs on your brow to a darker colour (usually dark brown) and helps provide the illusion of fuller brows.</p><p>This treatment is not designed to stain the brow hair but sometimes will leave a residue on the skin that will come off, once you can wash your brows. (After 24 hours).</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/38849137"
+          }
+        },
+        "information_RCyfkU": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Tint + Wax",
+            "description": "<p>30 minutes @ CA$35.00</p>",
+            "information": "<p>Brow Tint is designed to colour the brow hair.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/38849224"
+          }
+        },
+        "information_NaMNVr": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Hybrid Brow Tint",
+            "description": "<p>30 minutes @ CA$50.00</p>",
+            "information": "<p>Similar to Brow Tint, Hybrid Tint dyes the natural hairs on your brow to a darker colour (usually dark brown) and helps provide the illusion of fuller brows. It is also designed to stain the skin anywhere from 3 to 10 days.</p><p>Please note, this is a temporary treatment.</p><p>This treatment includes brow mapping to ensure the best brow design/shape.</p><p>It does not include waxing.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/60335722"
+          }
+        },
+        "information_zGkGRp": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Hybrid Brow Tint + Wax",
+            "description": "<p>45 minutes @ CA$60.00</p>",
+            "information": "<p>Similar to Brow Tint, Hybrid Tint dyes the natural hairs on your brow to a darker colour (usually dark brown) and helps provide the illusion of fuller brows. The dye on the brow hair can last 4 to 6 weeks. Hybrid Tint is also designed to stain the skin 3 to 10 days, depending on different factors.</p><p>This treatment includes brow mapping to ensure the best brow design/shape + Brow Waxing</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/60335589"
+          }
+        },
+        "information_iHwMTc": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Air Brush Brows",
+            "description": "<p>30 minutes @ CA$55.00</p>",
+            "information": "<p>Airbrush brows refer to a technique used to enhance the appearance of eyebrows using an airbrush tool. This technique involves spraying a fine mist of pigment onto the skin. The result can be a Soft or Bold, Filled-in (makeup) looking brow.</p><p>Please note, this is a temporary treatment. This service will stain the skin anywhere from 3 to 10 days and 4 to 6 weeks on the brow hair, depending on different factors.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/60335381/calendar/7556396"
+          }
+        },
+        "information_Ninzdm": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Air Brush Brows + Wax",
+            "description": "<p>45 minutes @ CA$65.00</p>",
+            "information": "<p>Airbrush brows refer to a technique used to enhance the appearance of eyebrows using an airbrush tool. This technique involves spraying a fine mist of pigment onto the skin. The result can be a Soft or Bold, Filled-in (makeup) looking brow.</p><p>Please note, this is a temporary treatment. This service will stain the skin anywhere from 3 to 10 days and 4 to 6 weeks on the brow hair, depending on different factors.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/60335805/calendar/7556396"
+          }
+        },
+        "information_RhKzkq": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Lamination",
+            "description": "<p>45 minutes @ CA$75.00</p>",
+            "information": "<p>Brow Lamination Only. Does not include Tint or Wax</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/38849244"
+          }
+        },
+        "information_Ff8bdQ": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Lamination + Tint",
+            "description": "<p>1 hour @ CA$85.00</p>",
+            "information": "<p>Brow Lamination and Tint. Does not include Wax</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/38849259"
+          }
+        },
+        "information_p6rFna": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Lamination + Airbrush/Hybrid Tint",
+            "description": "<p>1 hour @ CA$95.00</p>",
+            "information": "<p>Brow Lamination and Air Brush Brows or Hybrid Tint. Does not include Wax</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/60336005"
+          }
+        },
+        "information_eNMwj8": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Lamination + Tint + Wax",
+            "description": "<p>1 hour @ CA$90.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/38849266"
+          }
+        },
+        "information_FeTGnD": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Lam + Airbrush/Hybrid Tint + Wax",
+            "description": "<p>1 hour @ CA$110.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/60335954"
+          }
+        },
+        "information_DqqUVc": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Consultation",
+            "description": "<p>15 minutes</p>",
+            "information": "<p>Book this option if you would like to sit down with us to discuss the different  Brow Options and determine which option would work best for you. </p><p>You can also book this option if you have sensitive skin and need to perform a patch test.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Brows/appointment/38849281"
+          }
+        },
+        "custom_sidebar_tab_KQJ7dk": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "Images",
+            "link": "#service-gallery"
+          }
+        },
+        "custom_sidebar_tab_TK8eAf": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "FAQ",
+            "link": "#shopify-section-template--20736182092027__rich_text_GiXbLi"
+          }
+        }
+      },
+      "block_order": [
+        "sidebar_tab_gN3iKA",
+        "information_ABYN7m",
+        "information_yEiHHj",
+        "information_RCyfkU",
+        "information_NaMNVr",
+        "information_zGkGRp",
+        "information_iHwMTc",
+        "information_Ninzdm",
+        "information_RhKzkq",
+        "information_Ff8bdQ",
+        "information_p6rFna",
+        "information_eNMwj8",
+        "information_FeTGnD",
+        "information_DqqUVc",
+        "custom_sidebar_tab_KQJ7dk",
+        "custom_sidebar_tab_TK8eAf"
+      ],
+      "name": "Sidebar Tab",
+      "settings": {
+        "heading_text": "Brow Services",
+        "hide_sidebar": false,
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "dwn_image_gallery_a8qAyt": {
+      "type": "dwn-image-gallery",
+      "blocks": {
+        "image_Kyipyq": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_3318.heic"
+          }
+        },
+        "image_VJNW3c": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_2313_3.jpg"
+          }
+        },
+        "image_JHzw9x": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1891_6.jpg"
+          }
+        },
+        "image_8NijyJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1798.heic"
+          }
+        },
+        "image_bHbRKT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/089F1567-5536-4782-BFB9-EFF0E9FE94D3_2.jpg"
+          }
+        },
+        "image_nXHdwe": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/0BF98BA5-9ED9-4951-AEDD-C4B2C5BFE4BD_2.jpg"
+          }
+        },
+        "image_NeTcGD": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9774.heic"
+          }
+        },
+        "image_9ACyd4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1985_5.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_Kyipyq",
+        "image_VJNW3c",
+        "image_JHzw9x",
+        "image_8NijyJ",
+        "image_bHbRKT",
+        "image_nXHdwe",
+        "image_NeTcGD",
+        "image_9ACyd4"
+      ],
+      "name": "Image Gallery",
+      "settings": {
+        "color_scheme": "",
+        "custom_class": "",
+        "custom_id": "service-gallery",
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_GiXbLi": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yw7Xja": {
+          "type": "heading",
+          "settings": {
+            "heading": "Frequently Asked Questions",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yw7Xja"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 48,
+        "padding_bottom": 0
+      }
+    },
+    "tabbed_collapsible_content_cY4epD": {
+      "type": "tabbed-collapsible-content",
+      "blocks": {
+        "tab_jWzhXU": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Brows"
+          }
+        },
+        "tab_mTjVPD": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "General Services"
+          }
+        },
+        "tab_4kGgxn": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Training & Education"
+          }
+        },
+        "tab_wkm9X7": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Supplies / Products"
+          }
+        },
+        "collapsible_item_rmApL9": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "​Securing Your Appointment",
+            "icon": "none",
+            "content": "<ul><li>Some services require a $25 deposit to secure your appointment.</li><li>Other services do not require a deposit but do require a valid credit card on file at the time of booking.</li><li>Free consultations require a credit card on file to secure the appointment.</li><li>Deposits are applied toward your service total at your appointment.</li><li>Credit cards are not charged at the time of booking unless a cancellation fee applies.</li></ul>"
+          }
+        },
+        "collapsible_item_HbKWpK": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Cancellation & Rescheduling Policy",
+            "icon": "none",
+            "content": "<ul><li>Appointments may be canceled or rescheduled up to 48 hours in advance with no penalty.</li><li>Cancellations or reschedules made within 48 hours of the scheduled appointment will result in:</li><li>Forfeiture of the $25 deposit, or</li><li>A charge of 50% of the scheduled service cost for appointments booked with a credit card on file, or</li><li>A $15 fee for free consultations that are late-canceled or missed.</li></ul>"
+          }
+        },
+        "collapsible_item_yFE9pD": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "No-Shows & Late Arrivals",
+            "icon": "none",
+            "content": "<ul><li>Failure to attend your appointment without notice will be treated as a no-show and subject to the applicable fees outlined above.</li><li>Clients who arrive significantly late may have their appointment shortened, rescheduled, or canceled at the discretion of the studio, with applicable fees applied.</li></ul>"
+          }
+        },
+        "collapsible_item_pTVzFa": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Why This Policy Is in Place",
+            "icon": "none",
+            "content": "<p>Due to a recent increase in no-shows and last-minute cancellations, we are often left with gaps in our schedule that cannot be filled on short notice. These gaps directly impact our ability to cover essential costs such as staff wages and operational expenses, <strong>which are necessary to keep our team employed </strong>and our services running smoothly.</p><p>This policy helps us respect our artists’ time, maintain availability for committed clients, and continue delivering the level of service you expect.</p><p>We appreciate your understanding and thank you for supporting Lash X Brow Studio.</p>"
+          }
+        },
+        "collapsible_item_8mdJGK": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "For One-on-One or Group Training Sessions please note the following:",
+            "icon": "none",
+            "content": "<p>Deposits for training are non-refundable. Due to the upfront costs associated with training—including preparation, printed materials, and reserving dedicated educator time—training deposits cannot be refunded under any circumstances.</p><p>We appreciate your understanding, as this allows us to properly prepare and deliver high-quality training experiences.</p><p>Lash X Brow Studio</p>"
+          }
+        },
+        "collapsible_item_9cAkXp": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Payment Options",
+            "icon": "none",
+            "content": "<p>We accept Visa, Mastercard, Amex, Debit/Interac and Cash.​</p><p>WE DO NOT ACCEPT E-TRANSFERS</p>"
+          }
+        },
+        "collapsible_item_7KrVef": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Refunds & Exchanges",
+            "icon": "none",
+            "content": "<p>Due to the nature of the services/products and courses being sold, there are no refunds or exchanges.  All sales are final. If you experience any concerns with the service or products you received, you must notify us within 24 hours.</p>"
+          }
+        },
+        "collapsible_item_AeMQiM": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you have parking?",
+            "icon": "none",
+            "content": "<p>Yes! We are located at the Dunsdon Plaza in Brantford and we have tons of free parking.</p>"
+          }
+        },
+        "collapsible_item_79aXhr": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you sell gift cards?",
+            "icon": "none",
+            "content": "<p>Yes! In order to purchase a gift card simply come into the studio during retail hours. Gift Cards are non-refundable and must be paid for and picked up in person.</p>"
+          }
+        },
+        "collapsible_item_wFPDib": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Is your services available to everyone?",
+            "icon": "none",
+            "content": "<p>Absolutely!  Our services are available to everyone. Pease note, that some services (example: Laser Hair Removal or Permanent Makeup) does have minimum age requirements. You can reach us at 519-802-8679 if you have any questions about which services have a minimum age requirement.</p>"
+          }
+        },
+        "collapsible_item_GnhKxq": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "What Brow Services do you offer?",
+            "icon": "none",
+            "content": "<p>We offer a range of brow services including Brow Waxing, Brow Tinting, Hybrid Brow Tint and Brow Lamination.</p>"
+          }
+        },
+        "collapsible_item_yNgYFW": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "What is a Brow Lamination?",
+            "icon": "none",
+            "content": "<p>Brow Lamination is a service that is designed to make your eyebrows look fuller, fluffier and more defined. Your brow hairs are restructured and styled according to your preference - we can reposition the hairs and have them styled upward for a more fluffy \"celebrity\" look or we can create fullness and correct brows by combining the hair over sparse areas. Results can last 4-6 weeks with proper aftercare.</p><p>You can choose to add Tint & Wax to your brows during your appointment. </p>"
+          }
+        },
+        "collapsible_item_EHaKxB": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "What is Hybrid Brow Tint?",
+            "icon": "none",
+            "content": "<p>Similar to Brow Tint, Hybrid Tint dyes the natural hairs on your brow to a darker colour (usually dark brown) and helps provide the illusion of fuller brows. The dye on the brow hair can last 4 to 6 weeks. Hyrbrid Tint is also designed to stain the skin 3 to 10 days, depending on skin type and aftercare.</p><p>This treatment includes brow mapping to ensure the best brow design/shape. </p><p>You can choose to add Wax to this treatment or add Hybrid Brow Tint to your Brow Lamination appointment. </p>"
+          }
+        },
+        "collapsible_item_EtU3Nt": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "What is Brow Tint?",
+            "icon": "none",
+            "content": "<p>Brow tint dyes the natural hairs on your brow to a darker colour and helps provide the illusion of fuller brows. </p><p>This treatment is not designed to stain the brow hair but sometimes will leave a residue on the skin that will come off, once you can wash your brows. (After 24 hours).  <br/></p>"
+          }
+        },
+        "collapsible_item_cNe9nD": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "What is the difference between Brow Tint & Hybrid Tint?",
+            "icon": "none",
+            "content": "<p>Brow Tint primarily colours the brow hairs for a more <strong>subtle</strong> enhancement. </p><p>Hybrid Tint provides a longer lasting result by staining both the brow hairs and the skin, creating a more defined, filled-in-look, similar to a makeup effect. Hybrid Tint will result in a <strong>bolder</strong> finish. </p>"
+          }
+        },
+        "collapsible_item_iz4BbY": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "How long do brow results last?",
+            "icon": "none",
+            "content": "<p>Results vary depending on the service and your skin type:</p><ul><li>Brow Lamination: typically lasts 4–8 weeks</li><li>Tint: 2–4 weeks on hair</li><li>Hybrid Tint: up to 5–10 days on the skin and 4-8 weeks on the hair</li><li>Brow Waxing: every 3-8 weeks depending on your natural growth cycle</li></ul><p>Proper aftercare can help extend your results.</p>"
+          }
+        },
+        "collapsible_item_ahP4x6": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "Do I need a patch test before my brow appointment?",
+            "icon": "none",
+            "content": "<p>A patch test may be recommended for clients with sensitive skin, allergies, or those who have not had a tinting service before. </p><p>To book a patch test, please book under the \"Brow Consultation\" option. </p>"
+          }
+        },
+        "collapsible_item_MtamPP": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "How should I prepare for my brow appointment?",
+            "icon": "none",
+            "content": "<p>Please arrive with clean skin, free of makeup or skincare products around the brow. Avoid exfoliating or using active ingredients near the brows 24-48 hours before your appointment. </p><p>Please let us know if you are on accutane. </p>"
+          }
+        },
+        "collapsible_item_xzdwdk": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "Brow Lamination Aftercare",
+            "icon": "none",
+            "content": "<p>Proper aftercare is essential to maintain your results and keep your brows healthy.</p><p><strong>First 24 Hours</strong></p><ul><li>Keep your brows completely dry (no water, steam, or sweating)</li><li>Avoid touching or rubbing the brow area</li><li>Do not apply makeup or skincare products directly on the brows</li><li>Avoid heat treatments such as saunas, hot showers, or tanning</li></ul><p><strong>After 24 Hours</strong></p><ul><li>Gently brush your brows into place daily using a spoolie</li><li>Apply a nourishing oil or conditioner (such as castor oil or a brow serum) to keep the hairs hydrated</li><li>Avoid harsh skincare products (exfoliants, retinols, acids) around the brow area</li><li>Be gentle when cleansing—avoid excessive rubbing</li></ul>"
+          }
+        },
+        "collapsible_item_LNUykf": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Brows",
+            "title": "Hybrid Brow Tint Aftercare",
+            "icon": "none",
+            "content": "<p>Proper aftercare will help maintain both the skin stain and the longevity of the tint on your brow hairs.</p><p><strong>First 24 Hours</strong></p><ul><li>Keep your brows completely dry (no water, steam, or sweating)</li><li>Avoid touching or rubbing the brow area</li><li>Do not apply makeup or skincare products directly on the brows</li><li>Avoid heat treatments such as saunas, hot showers, or tanning</li></ul><p><strong>After 24 Hours</strong></p><ul><li>Avoid oil-based products around the brow area, as oils can cause the tint to fade faster</li><li>Be gentle when cleansing—avoid scrubbing or exfoliating the brows</li><li>Avoid exfoliants, retinols, and acids near the brows</li><li>Gently pat the area dry instead of rubbing</li></ul>"
+          }
+        },
+        "collapsible_item_JmLUnH": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #4",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_LyK9jd": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #5",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_8NwFKX": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #6",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_jWzhXU",
+        "tab_mTjVPD",
+        "tab_4kGgxn",
+        "tab_wkm9X7",
+        "collapsible_item_rmApL9",
+        "collapsible_item_HbKWpK",
+        "collapsible_item_yFE9pD",
+        "collapsible_item_pTVzFa",
+        "collapsible_item_8mdJGK",
+        "collapsible_item_9cAkXp",
+        "collapsible_item_7KrVef",
+        "collapsible_item_AeMQiM",
+        "collapsible_item_79aXhr",
+        "collapsible_item_wFPDib",
+        "collapsible_item_GnhKxq",
+        "collapsible_item_yNgYFW",
+        "collapsible_item_EHaKxB",
+        "collapsible_item_EtU3Nt",
+        "collapsible_item_cNe9nD",
+        "collapsible_item_iz4BbY",
+        "collapsible_item_ahP4x6",
+        "collapsible_item_MtamPP",
+        "collapsible_item_xzdwdk",
+        "collapsible_item_LNUykf",
+        "collapsible_item_JmLUnH",
+        "collapsible_item_LyK9jd",
+        "collapsible_item_8NwFKX"
+      ],
+      "name": "Tabbed Collapsible",
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "padding_top": 64,
+        "padding_bottom": 100
+      }
+    },
+    "rich_text_mgrN8d": {
+      "type": "rich-text",
+      "blocks": {
+        "button_fPxj9n": {
+          "type": "button",
+          "settings": {
+            "button_label": "VIEW ALL faqs",
+            "button_link": "shopify://pages/faq",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false,
+            "button_label_4": "",
+            "button_link_4": "",
+            "button_style_secondary_4": false
+          }
+        }
+      },
+      "block_order": [
+        "button_fPxj9n"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter_XikNnK": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_C8Hfkq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio <em>Insider</em>!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_enG6Ce": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_nB9hAY": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_C8Hfkq",
+        "paragraph_enG6Ce",
+        "email_form_nB9hAY"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "dwn_sidebar_tab_wh9ELa",
+    "dwn_image_gallery_a8qAyt",
+    "rich_text_GiXbLi",
+    "tabbed_collapsible_content_cY4epD",
+    "rich_text_mgrN8d",
+    "newsletter_XikNnK"
+  ]
+}

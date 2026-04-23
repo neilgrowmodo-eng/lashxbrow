@@ -1,0 +1,317 @@
+{{ 'dwn-section-sidebar-tab.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="sidebar-tab color-{{ section.settings.color_scheme }} gradient{% if section.settings.custom_class != blank %} {{ section.settings.custom_class }}{% endif %} section-{{ section.id }}-padding">
+  <div class="page-width">
+    {%- if section.settings.heading_text != blank -%}
+        <div class="sidebar-tab__heading-wrapper">
+            <h2 class="sidebar-tab__heading">{{ section.settings.heading_text }}</h2>
+            <div class="sidebar-tab__heading-breadcrumb">
+                <a href="https://shop.lashxbrowstudio.com/pages/services?view=services">
+                    Services
+                </a>
+                <span class="sidebar-tab__heading-breadcrumb-separator">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M15.6624 11.6023C15.8821 11.822 15.8821 12.1781 15.6624 12.3978L9.92756 18.1326C9.70788 18.3523 9.35178 18.3523 9.13211 18.1326L8.86691 17.8674C8.64723 17.6478 8.64723 17.2916 8.86691 17.0719L13.9389 12L8.86691 6.92808C8.64723 6.7084 8.64723 6.3523 8.86691 6.13263L9.1321 5.86743C9.35178 5.64775 9.70788 5.64775 9.92755 5.86743L15.6624 11.6023Z" fill="#121212"/>
+                    </svg>
+                </span>
+                <span class="sidebar-tab__heading-breadcrumb-current">
+                    {{ section.settings.heading_text }}
+                </span>
+            </div>
+        </div>
+    {%- endif -%}
+    <div class="sidebar-tab__wrapper">
+      {%- unless section.settings.hide_sidebar -%}
+        <div class="sidebar-tab__sidebar">
+          {%- assign current_sidebar_tab = '' -%}
+          {%- for block in section.blocks -%}
+            {%- case block.type -%}
+              {%- when 'sidebar_tab' -%}
+                {%- if current_sidebar_tab != '' -%}
+                  </ul>
+                  </details>
+                  </div>
+                {%- endif -%}
+                {%- assign current_sidebar_tab = block.settings.name -%}
+                <div class="sidebar-tab__menu" {{ block.shopify_attributes }}>
+                  <details class="sidebar-tab__details" open>
+                    <summary class="sidebar-tab__summary">
+                      <span class="sidebar-tab__menu-title">{{ block.settings.name }}</span>
+                      <span class="sidebar-tab__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                          <path d="M2 4L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </span>
+                    </summary>
+                    <ul class="sidebar-tab__list">
+                    {%- for inner_block in section.blocks -%}
+                      {%- if inner_block.type == 'information' and inner_block.settings.sidebar_name == current_sidebar_tab -%}
+                        <li class="sidebar-tab__list-item">
+                          <a href="#info-{{ inner_block.id }}" class="sidebar-tab__link" data-sidebar-link="{{ inner_block.id }}">
+                            {{ inner_block.settings.title }}
+                          </a>
+                        </li>
+                      {%- endif -%}
+                    {%- endfor -%}
+              {%- when 'custom_sidebar_tab' -%}
+                {%- if current_sidebar_tab != '' -%}
+                  </ul>
+                  </details>
+                  </div>
+                  {%- assign current_sidebar_tab = '' -%}
+                {%- endif -%}
+                <div class="sidebar-tab__custom-menu" {{ block.shopify_attributes }}>
+                  <a href="{{ block.settings.link }}" class="sidebar-tab__custom-link">
+                    {{ block.settings.name }}
+                  </a>
+                </div>
+            {%- endcase -%}
+          {%- endfor -%}
+          {%- if current_sidebar_tab != '' -%}
+            </ul>
+            </details>
+            </div>
+          {%- endif -%}
+        </div>
+      {%- endunless -%}
+
+      <div class="sidebar-tab__content{% if section.settings.hide_sidebar %} sidebar-tab__content--full-width{% endif %}">
+        {%- for block in section.blocks -%}
+          {%- if block.type == 'information' -%}
+            <div class="sidebar-tab__info-block" id="info-{{ block.id }}" {{ block.shopify_attributes }}>
+              <div class="sidebar-tab__info-header">
+                <div class="sidebar-tab__info-left">
+                  {%- if block.settings.title != blank -%}
+                    <h2 class="sidebar-tab__info-title">{{ block.settings.title }}</h2>
+                  {%- endif -%}
+                  {%- if block.settings.description != blank -%}
+                    <div class="sidebar-tab__info-description rte">
+                      {{ block.settings.description }}
+                    </div>
+                  {%- endif -%}
+                </div>
+              </div>
+              <div class="sidebar-tab__info-content-wrapper">
+              {%- if block.settings.information != blank -%}
+                <div class="sidebar-tab__info-content rte">
+                  {{ block.settings.information }}
+                </div>
+              {%- endif -%}
+              {%- if block.settings.button_link != blank -%}
+                <div class="sidebar-tab__info-right">
+                  <a href="{{ block.settings.button_link }}" target="_blank" class="sidebar-tab__button button button--primary">
+                      Book Appointment
+                  </a>
+                </div>
+              {%- endif -%}
+              </div>
+            </div>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const sidebarLinks = document.querySelectorAll('[data-sidebar-link]');
+    
+    sidebarLinks.forEach(function(link) {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('data-sidebar-link');
+        const targetElement = document.getElementById('info-' + targetId);
+        
+        if (targetElement) {
+          // Remove active class from all links
+          sidebarLinks.forEach(function(l) {
+            l.classList.remove('sidebar-tab__link--active');
+          });
+          
+          // Add active class to clicked link
+          this.classList.add('sidebar-tab__link--active');
+          
+          // Smooth scroll to target
+          targetElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Sidebar Tab",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+        "type": "text",
+        "id": "heading_text",
+        "label": "Heading Text",
+        "default": "Our Services"
+    },
+    {
+      "type": "checkbox",
+      "id": "hide_sidebar",
+      "default": false,
+      "label": "Hide Sidebar"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "text",
+      "id": "custom_class",
+      "label": "Custom CSS class",
+      "info": "Add a custom CSS class to apply custom styling to this section"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 40
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 52
+    }
+  ],
+  "blocks": [
+    {
+      "type": "sidebar_tab",
+      "name": "Sidebar Tab",
+      "settings": [
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name",
+          "default": "Services"
+        }
+      ]
+    },
+    {
+      "type": "information",
+      "name": "Information",
+      "settings": [
+        {
+          "type": "text",
+          "id": "sidebar_name",
+          "label": "Sidebar Name",
+          "info": "Enter the exact name of the Sidebar Tab this information belongs to"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Service Title"
+        },
+        {
+          "type": "richtext",
+          "id": "description",
+          "label": "Description"
+        },
+        {
+          "type": "richtext",
+          "id": "information",
+          "label": "Information"
+        },
+        {
+          "type": "url",
+          "id": "button_link",
+          "label": "Button Link"
+        }
+      ]
+    },
+    {
+      "type": "custom_sidebar_tab",
+      "name": "Custom Sidebar Tab",
+      "settings": [
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name",
+          "default": "FAQ"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Sidebar Tab",
+      "blocks": [
+        {
+          "type": "sidebar_tab",
+          "settings": {
+            "name": "Services"
+          }
+        },
+        {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Waxing",
+            "description": "<p>15 minutes @ CA$15.00</p>"
+          }
+        },
+        {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Brow Tint",
+            "description": "<p>15 minutes @ CA$20.00</p>",
+            "information": "<p>Brow tint dyes the natural hairs on your brow to a darker colour (usually dark brown) and helps provide the illusion of fuller brows.</p>"
+          }
+        },
+        {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "FAQ"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+

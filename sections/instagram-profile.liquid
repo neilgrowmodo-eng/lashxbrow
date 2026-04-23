@@ -1,0 +1,338 @@
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  .instagram-profile {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    margin: 0 auto;
+  }
+
+  .instagram-profile__content {
+    flex: 1;
+  }
+
+  .instagram-profile__header {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .instagram-profile__image {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .instagram-profile__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .instagram-profile__info {
+    flex: 1;
+  }
+
+  .instagram-profile__username {
+    color: #121212;
+    font-family: "Playfair Display";
+    font-size: 3.2rem;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 110%;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .instagram-profile__stats {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .instagram-profile__stat {
+    text-align: left;
+  }
+
+  .instagram-profile__stat-number {
+    color: #414141;
+    font-family: Satoshi;
+    font-size: 1.8rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    margin-right: 0.5rem;
+    letter-spacing: 0;
+  }
+
+  .instagram-profile__stat-label {
+    color: #414141;
+    font-family: Satoshi;
+    font-size: 1.8rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    letter-spacing: 0;
+  }
+
+  .instagram-profile__bio {
+    color: #414141;
+    font-family: Satoshi;
+    font-size: 1.8rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+  }
+
+  .instagram-profile__bio p {
+    margin-bottom: 0.5rem;
+  }
+
+  .instagram-profile__bio a {
+    color: #FF77B8;
+    text-decoration: none;
+    font-family: Satoshi;
+    font-size: 1.8rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+  }
+
+  .instagram-profile__bio a:hover {
+    color: #FF77B8;
+    text-decoration: none;
+  }
+
+  .instagram-profile__follow-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    flex-shrink: 0;
+  }
+
+  .instagram-profile__follow-btn .icon {
+    width: 1.8rem;
+    height: 1.8rem;
+  }
+
+  @media screen and (max-width: 749px) {
+    .instagram-profile {
+      flex-direction: column;
+      text-align: center;
+    }
+    .instagram-profile__image {
+    margin: 0 auto;
+}
+
+    .instagram-profile__header {
+      flex-direction: column;
+      text-align: center;
+      gap: 1.5rem;
+    }
+
+    .instagram-profile__stats {
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    .instagram-profile__stat {
+      text-align: center;
+    }
+    
+    .instagram-profile__username {
+      font-size: 2.4rem;
+    }
+
+    .instagram-profile__follow-btn {
+      align-self: center;
+    }
+  }
+{%- endstyle -%}
+
+<div class="color-{{ section.settings.color_scheme }} gradient">
+  <div class="section-{{ section.id }}-padding">
+    <div class="page-width">
+      <div class="instagram-profile{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+        
+        <div class="instagram-profile__content">
+          <div class="instagram-profile__header">
+            {%- if section.settings.profile_image != blank -%}
+              <div class="instagram-profile__image">
+                {{
+                  section.settings.profile_image
+                  | image_url: width: 180
+                  | image_tag: alt: section.settings.username, loading: 'lazy'
+                }}
+              </div>
+            {%- else -%}
+              <div class="instagram-profile__image">
+                {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+              </div>
+            {%- endif -%}
+
+            <div class="instagram-profile__info">
+              {%- if section.settings.username != blank -%}
+                <h2 class="instagram-profile__username">
+                  {{ section.settings.username }}
+                </h2>
+              {%- endif -%}
+
+              <div class="instagram-profile__stats">
+                <div class="instagram-profile__stat">
+                  <span class="instagram-profile__stat-number">{{ section.settings.posts_count | default: 0 }}</span>
+                  <span class="instagram-profile__stat-label">Posts</span>
+                </div>
+                <div class="instagram-profile__stat">
+                  <span class="instagram-profile__stat-number">{{ section.settings.followers_count | default: 0 }}</span>
+                  <span class="instagram-profile__stat-label">Followers</span>
+                </div>
+              </div>
+
+              {%- if section.settings.bio != blank -%}
+                <div class="instagram-profile__bio rte">
+                  {{ section.settings.bio }}
+                </div>
+              {%- endif -%}
+            </div>
+          </div>
+        </div>
+
+        {%- if section.settings.instagram_url != blank -%}
+          <a href="{{ section.settings.instagram_url }}" 
+             class="instagram-profile__follow-btn button{% if section.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}"
+             target="_blank"
+             rel="noopener noreferrer">
+            <span class="svg-wrapper">
+              {{- 'icon-instagram.svg' | inline_asset_content -}}
+            </span>
+            {{ section.settings.button_text | default: 'FOLLOW' }}
+          </a>
+        {%- endif -%}
+
+      </div>
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Instagram Profile",
+  "tag": "section",
+  "class": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "header",
+      "content": "Profile Settings"
+    },
+    {
+      "type": "image_picker",
+      "id": "profile_image",
+      "label": "Profile Image"
+    },
+    {
+      "type": "text",
+      "id": "username",
+      "label": "Username",
+      "default": "@yourusername",
+      "info": "Include the @ symbol"
+    },
+    {
+      "type": "number",
+      "id": "posts_count",
+      "label": "Posts Count",
+      "default": 0
+    },
+    {
+      "type": "text",
+      "id": "followers_count",
+      "label": "Followers Count",
+      "default": "0",
+      "info": "You can use formatted numbers like '1.2K' or '10.5M'"
+    },
+    {
+      "type": "richtext",
+      "id": "bio",
+      "label": "Bio",
+      "default": "<p>Your Instagram bio goes here.<br/>Add multiple lines to describe your business.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Button Settings"
+    },
+    {
+      "type": "url",
+      "id": "instagram_url",
+      "label": "Instagram Profile URL",
+      "info": "Link to your Instagram profile"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button Text",
+      "default": "FOLLOW"
+    },
+    {
+      "type": "checkbox",
+      "id": "button_style_secondary",
+      "default": false,
+      "label": "Use outline button style"
+    },
+    {
+      "type": "header",
+      "content": "Section Settings"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Instagram Profile"
+    }
+  ]
+}
+{% endschema %}

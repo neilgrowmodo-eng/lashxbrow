@@ -1,0 +1,601 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "dwn_sidebar_tab_wh9ELa": {
+      "type": "dwn-sidebar-tab",
+      "blocks": {
+        "sidebar_tab_gN3iKA": {
+          "type": "sidebar_tab",
+          "settings": {
+            "name": "Services"
+          }
+        },
+        "information_ABYN7m": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Jewelry Cleaning",
+            "description": "<p>30 minutes @ CA$15.00</p>",
+            "information": "<p>Choose this option if you need your chain cleaned. We will remove the jewelry, clean it and then re-weld it back together.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Jewelry/appointment/60343623"
+          }
+        },
+        "information_yEiHHj": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Jewelry (re-weld)",
+            "description": "<p>15 minutes @ CA$15.00</p>",
+            "information": "<p>Choose this option if your chain broke and you are looking to have it rewelded together.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Jewelry/appointment/82123459"
+          }
+        },
+        "information_RCyfkU": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Jewelry (1 Person)",
+            "description": "<p>30 minutes</p>",
+            "information": "<p>Bracelets:<br/>Sterling Silver Chain $80<br/>Gold Filled Chain $100<br/>Rose Gold Chain $110<br/>Enamel Chain $110</p><p>Anklets:<br/>Sterling Silver Anklet $100<br/>Gold Filled Anklet $120<br/>Rose Gold Anklet $130<br/>Enamel Chain $130</p><p>Necklaces:<br/>Up to 20\" (Any type of chain) $150</p><p>Charms:<br/>Varies $25 to $30</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Jewelry/appointment/39325742"
+          }
+        },
+        "information_NaMNVr": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Jewelry (2-4 People)",
+            "description": "<p>1 hour</p>",
+            "information": "<p>Bracelets:<br/>Sterling Silver Chain $80<br/>Gold Filled Chain $100<br/>Rose Gold Chain $110<br/>Enamel Chain $110</p><p>Anklets:<br/>Sterling Silver Anklet $100<br/>Gold Filled Anklet $120<br/>Rose Gold Anklet $130<br/>Enamel Chain $130</p><p>Necklaces:<br/>Up to 20\" (Any type of chain) $150</p><p>Charms:<br/>Varies $25 to $30</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Jewelry/appointment/39325764"
+          }
+        },
+        "custom_sidebar_tab_TK8eAf": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "Images",
+            "link": "#service-gallery"
+          }
+        },
+        "custom_sidebar_tab_6hXzCX": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "FAQ",
+            "link": "#shopify-section-template--20737825210619__rich_text_GiXbLi"
+          }
+        }
+      },
+      "block_order": [
+        "sidebar_tab_gN3iKA",
+        "information_ABYN7m",
+        "information_yEiHHj",
+        "information_RCyfkU",
+        "information_NaMNVr",
+        "custom_sidebar_tab_TK8eAf",
+        "custom_sidebar_tab_6hXzCX"
+      ],
+      "name": "Sidebar Tab",
+      "settings": {
+        "heading_text": "Permanent Jewelry",
+        "hide_sidebar": false,
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "dwn_image_gallery_zYrDEC": {
+      "type": "dwn-image-gallery",
+      "blocks": {
+        "image_PEaHwt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5789.heic"
+          }
+        },
+        "image_V93Dby": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5788_2.heic"
+          }
+        },
+        "image_7KjUzL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5526.heic"
+          }
+        },
+        "image_jwtFf7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1571.heic"
+          }
+        },
+        "image_rwHTjA": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9695.heic"
+          }
+        },
+        "image_QayJKN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/F59D9B15-6534-41E6-923B-3C3D9C55EF34.jpg"
+          }
+        },
+        "image_wEcQNz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_8118.heic"
+          }
+        },
+        "image_fbxbdp": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6792.heic"
+          }
+        }
+      },
+      "block_order": [
+        "image_PEaHwt",
+        "image_V93Dby",
+        "image_7KjUzL",
+        "image_jwtFf7",
+        "image_rwHTjA",
+        "image_QayJKN",
+        "image_wEcQNz",
+        "image_fbxbdp"
+      ],
+      "name": "Image Gallery",
+      "settings": {
+        "color_scheme": "",
+        "custom_class": "",
+        "custom_id": "service-gallery",
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_GiXbLi": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yw7Xja": {
+          "type": "heading",
+          "settings": {
+            "heading": "Frequently Asked Questions",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yw7Xja"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 48,
+        "padding_bottom": 0
+      }
+    },
+    "tabbed_collapsible_content_9q3cFB": {
+      "type": "tabbed-collapsible-content",
+      "blocks": {
+        "tab_c7bygn": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Permanent Jewelry"
+          }
+        },
+        "tab_ejcYhg": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "General Services"
+          }
+        },
+        "tab_8kzALx": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Training & Education"
+          }
+        },
+        "tab_LzRTzg": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Supplies / Products"
+          }
+        },
+        "collapsible_item_inXDVV": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "​Securing Your Appointment",
+            "icon": "none",
+            "content": "<ul><li>Some services require a $25 deposit to secure your appointment.</li><li>Other services do not require a deposit but do require a valid credit card on file at the time of booking.</li><li>Free consultations require a credit card on file to secure the appointment.</li><li>Deposits are applied toward your service total at your appointment.</li><li>Credit cards are not charged at the time of booking unless a cancellation fee applies.</li></ul>"
+          }
+        },
+        "collapsible_item_T6gqAB": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Cancellation & Rescheduling Policy",
+            "icon": "none",
+            "content": "<ul><li>Appointments may be canceled or rescheduled up to 48 hours in advance with no penalty.</li><li>Cancellations or reschedules made within 48 hours of the scheduled appointment will result in:</li><li>Forfeiture of the $25 deposit, or</li><li>A charge of 50% of the scheduled service cost for appointments booked with a credit card on file, or</li><li>A $15 fee for free consultations that are late-canceled or missed.</li></ul>"
+          }
+        },
+        "collapsible_item_BCEahQ": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "No-Shows & Late Arrivals",
+            "icon": "none",
+            "content": "<ul><li>Failure to attend your appointment without notice will be treated as a no-show and subject to the applicable fees outlined above.</li><li>Clients who arrive significantly late may have their appointment shortened, rescheduled, or canceled at the discretion of the studio, with applicable fees applied.</li></ul>"
+          }
+        },
+        "collapsible_item_UKnaYn": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Why This Policy Is in Place",
+            "icon": "none",
+            "content": "<p>Due to a recent increase in no-shows and last-minute cancellations, we are often left with gaps in our schedule that cannot be filled on short notice. These gaps directly impact our ability to cover essential costs such as staff wages and operational expenses, <strong>which are necessary to keep our team employed </strong>and our services running smoothly.</p><p>This policy helps us respect our artists’ time, maintain availability for committed clients, and continue delivering the level of service you expect.</p><p>We appreciate your understanding and thank you for supporting Lash X Brow Studio.</p>"
+          }
+        },
+        "collapsible_item_CfxRUR": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "For One-on-One or Group Training Sessions please note the following:",
+            "icon": "none",
+            "content": "<p>Deposits for training are non-refundable. Due to the upfront costs associated with training—including preparation, printed materials, and reserving dedicated educator time—training deposits cannot be refunded under any circumstances.</p><p>We appreciate your understanding, as this allows us to properly prepare and deliver high-quality training experiences.</p><p>Lash X Brow Studio</p>"
+          }
+        },
+        "collapsible_item_EVAFe4": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Payment Options",
+            "icon": "none",
+            "content": "<p>We accept Visa, Mastercard, Amex, Debit/Interac and Cash.​</p><p>WE DO NOT ACCEPT E-TRANSFERS</p>"
+          }
+        },
+        "collapsible_item_w8KA7X": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Refunds & Exchanges",
+            "icon": "none",
+            "content": "<p>Due to the nature of the services/products and courses being sold, there are no refunds or exchanges.  All sales are final. If you experience any concerns with the service or products you received, you must notify us within 24 hours.</p>"
+          }
+        },
+        "collapsible_item_ygHqiC": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you have parking?",
+            "icon": "none",
+            "content": "<p>Yes! We are located at the Dunsdon Plaza in Brantford and we have tons of free parking.</p>"
+          }
+        },
+        "collapsible_item_WQwLex": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you sell gift cards?",
+            "icon": "none",
+            "content": "<p>Yes! In order to purchase a gift card simply come into the studio during retail hours. Gift Cards are non-refundable and must be paid for and picked up in person.</p>"
+          }
+        },
+        "collapsible_item_gXbEnB": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Is your services available to everyone?",
+            "icon": "none",
+            "content": "<p>Absolutely!  Our services are available to everyone. Pease note, that some services (example: Laser Hair Removal or Permanent Makeup) does have minimum age requirements. You can reach us at 519-802-8679 if you have any questions about which services have a minimum age requirement.</p>"
+          }
+        },
+        "collapsible_item_iH76F7": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Permanent Jewelry",
+            "title": "What is Permanent Jewelry?",
+            "icon": "none",
+            "content": "<p>Permanent jewelry is custom-fitted, clasp-free jewelry that’s welded together to create a seamless piece you never have to take off. It’s designed to be worn 24/7 and serves as a beautiful, lasting accessory for everyday wear, special occasions, or to celebrate meaningful moments. It's important to note that we are not welding the jewelry to your skin!</p>"
+          }
+        },
+        "collapsible_item_RghDUr": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Permanent Jewelry",
+            "title": "What types of Permanent Jewelry can I get?",
+            "icon": "none",
+            "content": "<p>We offer a variety of styles, including:</p><ul><li>Bracelets – Our most popular option!</li><li>Anklets – Perfect for summer vibes or beach lovers.</li><li>Necklaces – A subtle, elegant statement.</li></ul><p>Each piece is custom-sized to you for the perfect fit.</p>"
+          }
+        },
+        "collapsible_item_H4hQFU": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Permanent Jewelry",
+            "title": "What if I need to remove my permanent jewelry?",
+            "icon": "none",
+            "content": "<p>Life happens! If you ever need to remove your permanent jewelry, you can simply cut it at the welded ring with scissors or wire cutters. Keep your chain — we can re-weld it for you later for a small fee.</p>"
+          }
+        },
+        "collapsible_item_Ujjwef": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Permanent Jewelry",
+            "title": "Does permanent jewelry tarnish?",
+            "icon": "none",
+            "content": "<p>Our chains are made with high-quality, tarnish-resistant materials. While they shouldn’t tarnish under normal conditions, there is always a chance over time — especially with exposure to lotions, perfumes, chlorine, or certain skin chemistries. Gold filled and sterling silver may dull slightly but can be polished to restore their shine. Rose gold filled and enamel chains are also durable but should be treated with care to keep them looking their best. We offer Permanent Jewelry cleaning for a small fee, where we remove the jewelry, clean it and re-weld it for you to help restore their shine.</p>"
+          }
+        },
+        "collapsible_item_bNYDEH": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Permanent Jewelry",
+            "title": "What are the chains made of?",
+            "icon": "none",
+            "content": "<p>We offer a range of high-quality materials, including:</p><ul><li>14K Gold Filled – Long-lasting and tarnish-resistant with proper care.</li><li>Sterling Silver (.925) – Classic and timeless.</li><li>Rose Gold Filled – Romantic with a warm pink hue.</li><li>Enamel-Coated Chains – A pop of fun color with a smooth, durable finish.</li></ul>"
+          }
+        },
+        "collapsible_item_c9tnWm": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #2",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_gLfptm": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #3",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_9RUyBg": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #4",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_ewtAKp": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #5",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_qm6hTG": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #6",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_99HDU9": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #7",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_8j9bmF": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #1",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_8yhnpX": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #2",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_HwAT84": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #3",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_TFR3zp": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #4",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_8GWayT": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #5",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_rpR7AN": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #6",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_c7bygn",
+        "tab_ejcYhg",
+        "tab_8kzALx",
+        "tab_LzRTzg",
+        "collapsible_item_inXDVV",
+        "collapsible_item_T6gqAB",
+        "collapsible_item_BCEahQ",
+        "collapsible_item_UKnaYn",
+        "collapsible_item_CfxRUR",
+        "collapsible_item_EVAFe4",
+        "collapsible_item_w8KA7X",
+        "collapsible_item_ygHqiC",
+        "collapsible_item_WQwLex",
+        "collapsible_item_gXbEnB",
+        "collapsible_item_iH76F7",
+        "collapsible_item_RghDUr",
+        "collapsible_item_H4hQFU",
+        "collapsible_item_Ujjwef",
+        "collapsible_item_bNYDEH",
+        "collapsible_item_c9tnWm",
+        "collapsible_item_gLfptm",
+        "collapsible_item_9RUyBg",
+        "collapsible_item_ewtAKp",
+        "collapsible_item_qm6hTG",
+        "collapsible_item_99HDU9",
+        "collapsible_item_8j9bmF",
+        "collapsible_item_8yhnpX",
+        "collapsible_item_HwAT84",
+        "collapsible_item_TFR3zp",
+        "collapsible_item_8GWayT",
+        "collapsible_item_rpR7AN"
+      ],
+      "name": "Tabbed Collapsible",
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "padding_top": 64,
+        "padding_bottom": 100
+      }
+    },
+    "rich_text_mgrN8d": {
+      "type": "rich-text",
+      "blocks": {
+        "button_fPxj9n": {
+          "type": "button",
+          "settings": {
+            "button_label": "VIEW ALL faqs",
+            "button_link": "shopify://pages/faq",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false,
+            "button_label_4": "",
+            "button_link_4": "",
+            "button_style_secondary_4": false
+          }
+        }
+      },
+      "block_order": [
+        "button_fPxj9n"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter_XikNnK": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_C8Hfkq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio <em>Insider</em>!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_enG6Ce": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_nB9hAY": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_C8Hfkq",
+        "paragraph_enG6Ce",
+        "email_form_nB9hAY"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "dwn_sidebar_tab_wh9ELa",
+    "dwn_image_gallery_zYrDEC",
+    "rich_text_GiXbLi",
+    "tabbed_collapsible_content_9q3cFB",
+    "rich_text_mgrN8d",
+    "newsletter_XikNnK"
+  ]
+}

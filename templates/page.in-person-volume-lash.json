@@ -1,0 +1,475 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_C34kka": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_DVACwp": {
+          "type": "heading",
+          "settings": {
+            "heading": "How to Book Training:",
+            "heading_size": "h0"
+          }
+        },
+        "text_ADUCXQ": {
+          "type": "text",
+          "settings": {
+            "text": "Email info@lashxbrowstudio.com for availability.",
+            "text_style": "body"
+          }
+        },
+        "buttons_TxJpJr": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "register now!",
+            "button_link_1": "mailto:info@lashxbrowstudio.com",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_DVACwp",
+        "text_ADUCXQ",
+        "buttons_TxJpJr"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/service-banner.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-205ea9fb-9b53-4e1b-b2bc-7cf84bf7eeb7",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "multicolumn_U3YEjK": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_NH9KPe": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0439.jpg",
+            "title": "",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_3W9CaR": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0440.jpg",
+            "title": "",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_pXg4Te": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5992.heic",
+            "title": "",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        }
+      },
+      "block_order": [
+        "column_NH9KPe",
+        "column_3W9CaR",
+        "column_pXg4Te"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "button_inline_with_heading": false,
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "column_height": "large",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "custom_class": "three-images",
+        "padding_top": 100,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_b9kTBr": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_zpmjTp": {
+          "type": "heading",
+          "settings": {
+            "heading": "2 Day Volume Lash Extension Training",
+            "heading_size": "h0"
+          }
+        },
+        "heading_H9BdEq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Take your lash skills to the next level with our 2-Day In-Person Volume & Hybrid Lash Extension Training.",
+            "heading_size": "h2"
+          }
+        },
+        "text_t3wFK8": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Designed for lash artists ready to expand beyond Classic Lash Extensions, this immersive course covers advanced techniques for creating beautiful, customized Volume and Hybrid Lash looks. With hands-on instruction and personalized support from an expert trainer, you’ll develop the precision and artistry needed to deliver stunning results.<br/>​<br/>Over two focused days, our comprehensive curriculum will guide you through every step of Volume and Hybrid lash application, from fanning techniques to layering methods and style customization. You’ll gain the skills and confidence to elevate your services and offer clients a fuller, more dramatic look tailored to their preferences.<br/>​<br/>Training sessions are typically scheduled over weekdays, but we’re happy to accommodate special requests for dates and times to suit your needs.<br/>​<br/>Experience with Classic Lash Extensions is a prerequisite. This course is a valuable opportunity to broaden your expertise, grow your client base, and enhance your career in lash artistry.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zpmjTp",
+        "heading_H9BdEq",
+        "text_t3wFK8"
+      ],
+      "custom_css": [
+        "h2.rich-text__heading.rte.h2 {font-size: 32px; font-style: normal; font-weight: 500; line-height: 110%; margin-top: 15px;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "custom_class": "services-rt",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 100
+      }
+    },
+    "dwn_information_bullets_diLpAc": {
+      "type": "dwn-information-bullets",
+      "blocks": {
+        "heading_nceX9K": {
+          "type": "heading",
+          "settings": {
+            "heading": "What is included with this Course?"
+          }
+        },
+        "bullet_text_RTY74m": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Pro-Training Kit."
+          }
+        },
+        "bullet_text_ajNUpX": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Full Training Manual that includes everything covered in class (Digital Copy)."
+          }
+        },
+        "bullet_text_6p8cpc": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Two full days of hands on training."
+          }
+        },
+        "bullet_text_igbEBc": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "2 Certificates: Volume and Hybrid Lash Extensions."
+          }
+        },
+        "bullet_text_bmGRa4": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Lifetime mentorship and coaching."
+          }
+        },
+        "bullet_text_cRj9EA": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Student Discount of 15% off Lash X Brow Studio Products."
+          }
+        },
+        "bullet_text_4hAPU7": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Student Discount of 10% of Lash X Brow Studio Services."
+          }
+        },
+        "heading_rCDtLz": {
+          "type": "heading",
+          "settings": {
+            "heading": "What will be covered in training?"
+          }
+        },
+        "bullet_text_6eXJqU": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Lash Design"
+          }
+        },
+        "bullet_text_NdBa4R": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Lash Layering"
+          }
+        },
+        "bullet_text_U3xM34": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Volume Lash Extension Theory"
+          }
+        },
+        "bullet_text_n84UNn": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Volume Fan Symmetry"
+          }
+        },
+        "bullet_text_pNy4fk": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "How to Determine Volume Suitability"
+          }
+        },
+        "bullet_text_dy6w9C": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Volume Fan Techniques"
+          }
+        },
+        "bullet_text_yLJMah": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Crystallization & Pro-Made Fans"
+          }
+        },
+        "bullet_text_4aNcH9": {
+          "type": "bullet_text",
+          "settings": {
+            "text": "Hybrid Lash Extensions Theory"
+          }
+        }
+      },
+      "block_order": [
+        "heading_nceX9K",
+        "bullet_text_RTY74m",
+        "bullet_text_ajNUpX",
+        "bullet_text_6p8cpc",
+        "bullet_text_igbEBc",
+        "bullet_text_bmGRa4",
+        "bullet_text_cRj9EA",
+        "bullet_text_4hAPU7",
+        "heading_rCDtLz",
+        "bullet_text_6eXJqU",
+        "bullet_text_NdBa4R",
+        "bullet_text_U3xM34",
+        "bullet_text_n84UNn",
+        "bullet_text_pNy4fk",
+        "bullet_text_dy6w9C",
+        "bullet_text_yLJMah",
+        "bullet_text_4aNcH9"
+      ],
+      "name": "Information Bullets",
+      "settings": {
+        "alignment": "row",
+        "color_scheme": "scheme-e7eaaf2e-6766-4ad4-99ce-53622a5d0070",
+        "custom_class": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "image_with_text_Eb3CiC": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_XkA6xM": {
+          "type": "heading",
+          "settings": {
+            "heading": "What is included in the Training Kit?",
+            "heading_size": "h0"
+          }
+        },
+        "text_myyPw4": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>x1 Training Mannequin Head with Lashes</li><li>x1 Lash Fan</li><li>x20 Under Eye Gel Pads</li><li>x1 Package of Lip Applicators</li><li>x1 Jade Stone</li><li>x1 Package of Mascara Wands</li><li>x2 Sheets of Glue Stickers</li><li>x4 Lash Trays in Mixed Lengths</li><li>x1 Foaming Cleanser</li><li>x1 Volume Pick Up Tweezer</li><li>x1 Eyelash Primer</li><li>x1 Isolation Tweezers</li><li>x1 Quick Bond Lash Adhesive</li><li>x1 Lash Tape</li><li>x1 Super Bonder</li></ul>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_XkA6xM",
+        "text_myyPw4"
+      ],
+      "custom_css": [
+        ".image-with-text__text.rte.body ul {display: flex; flex-wrap: wrap; column-gap: 45px; row-gap: 10px;}",
+        ".image-with-text__text.rte.body ul li {width: 100%; max-width: calc(50% - 23px);}",
+        "@media screen and (max-width: 768px) {.image-with-text__text.rte.body ul li {max-width: 100%; width: 100%; }}"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Photoroom_20240328_1224192.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "rich_text_MrXgXj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yB6JdK": {
+          "type": "heading",
+          "settings": {
+            "heading": "How much does this course cost?",
+            "heading_size": "h0"
+          }
+        },
+        "text_bfdkWf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Start your journey as a certified lash artist with our comprehensive training program.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yB6JdK",
+        "text_bfdkWf"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 24
+      }
+    },
+    "dwn_course_cost_4kgPzn": {
+      "type": "dwn-course-cost",
+      "name": "Course Cost",
+      "settings": {
+        "main_heading": "",
+        "price": "$1,200",
+        "after_price": "+ Tax",
+        "text_under_price": "Deposit of $200 is required to secure your seat. ",
+        "button_text": "Reserve Your Spot",
+        "button_url": "mailto:info@lashxbrowstudio.com",
+        "text_under_button": "All deposits are non-refundable. Price does not include tax.",
+        "pin_text": "Limited Spots",
+        "heading": "Practice Model Day:",
+        "description": "<p>Day 2 is dedicated to practicing on 2 live models.  Students are responsible for arranging their own models to work on that day.  Models are required in order to receive your certification. If students are unable to find models, please provide notice and we will try our best effort to provide models for you. </p>",
+        "under_text": "Your remaining balance is due on the first day of training before class begins.",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "padding_top": 24,
+        "padding_bottom": 100
+      }
+    },
+    "rich_text_kfdxUg": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_3XkKJq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready To Book Training Or Need More Information?",
+            "heading_size": "h0"
+          }
+        },
+        "text_6XFB6f": {
+          "type": "text",
+          "settings": {
+            "text": "<p>*ALL SALES ARE FINAL*</p>"
+          }
+        },
+        "button_EbzbkP": {
+          "type": "button",
+          "settings": {
+            "button_label": "Email us",
+            "button_link": "mailto:info@lashxbrowstudio.com",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false,
+            "button_label_4": "",
+            "button_link_4": "",
+            "button_style_secondary_4": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3XkKJq",
+        "text_6XFB6f",
+        "button_EbzbkP"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-5",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_C34kka",
+    "multicolumn_U3YEjK",
+    "rich_text_b9kTBr",
+    "dwn_information_bullets_diLpAc",
+    "image_with_text_Eb3CiC",
+    "rich_text_MrXgXj",
+    "dwn_course_cost_4kgPzn",
+    "rich_text_kfdxUg"
+  ]
+}

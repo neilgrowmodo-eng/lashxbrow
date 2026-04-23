@@ -1,0 +1,121 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "tabbed_faq": {
+      "type": "tabbed-collapsible-content",
+      "blocks": {
+        "tab_1": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "General Services"
+          }
+        },
+        "tab_2": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Training & Education"
+          }
+        },
+        "tab_3": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Supplies / Products"
+          }
+        },
+        "faq_1": {
+          "type": "collapsible_item",
+          "settings": {
+            "title": "What type of lash extension styles do you offer?",
+            "content": "<p>We offer a variety of lash extension styles (classic, volume, hybrid) to suit different looks — from natural enhancement to full glam. Your lash artist will help you choose the style, length, and curl that best complement your eyes and preferences.</p>"
+          }
+        },
+        "faq_2": {
+          "type": "collapsible_item",
+          "settings": {
+            "title": "How long do lash extensions last?",
+            "content": "<p>Lash extensions typically last 2-4 weeks with proper care and maintenance. We recommend getting fills every 2-3 weeks to maintain their fullness.</p>"
+          }
+        },
+        "faq_3": {
+          "type": "collapsible_item",
+          "settings": {
+            "title": "Does getting lash extensions damage my natural lashes?",
+            "content": "<p>When applied correctly by a trained professional, lash extensions should not damage your natural lashes. We use high-quality materials and proper application techniques to ensure the health of your natural lashes.</p>"
+          }
+        },
+        "faq_4": {
+          "type": "collapsible_item",
+          "settings": {
+            "title": "What should I do to prepare for my lash or brow appointment?",
+            "content": "<p>Please arrive with clean, makeup-free eyes. Avoid caffeine before your appointment and ensure you have enough time for the full service without rushing.</p>"
+          }
+        },
+        "faq_5": {
+          "type": "collapsible_item",
+          "settings": {
+            "title": "Do you offer lash extension training?",
+            "content": "<p>Yes, we offer comprehensive lash extension training courses for beginners and advanced practitioners. Our courses cover safety, technique, and business aspects.</p>"
+          }
+        },
+        "faq_6": {
+          "type": "collapsible_item",
+          "settings": {
+            "title": "What certifications do you provide?",
+            "content": "<p>We provide internationally recognized certifications upon successful completion of our training programs.</p>"
+          }
+        },
+        "faq_7": {
+          "type": "collapsible_item",
+          "settings": {
+            "title": "What lash extension products do you sell?",
+            "content": "<p>We offer a wide range of professional lash extension products including individual lashes, volume lashes, adhesive, and aftercare products.</p>"
+          }
+        },
+        "faq_8": {
+          "type": "collapsible_item",
+          "settings": {
+            "title": "Do you offer bulk discounts?",
+            "content": "<p>Yes, we offer volume discounts for bulk purchases. Contact us for pricing information.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_1",
+        "tab_2",
+        "tab_3",
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "faq_6",
+        "faq_7",
+        "faq_8"
+      ],
+      "settings": {
+        "heading": "Frequently Asked Questions",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    }
+  },
+  "order": [
+    "main",
+    "tabbed_faq"
+  ]
+}

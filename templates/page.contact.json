@@ -1,0 +1,119 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_REixGK": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_EHz6mY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Contact Us",
+            "heading_size": "h1"
+          }
+        },
+        "text_dUqXRp": {
+          "type": "text",
+          "settings": {
+            "text": "<p>As a small team, we do not have a dedicated receptionist, which allows us to keep our services as cost-effective as possible without compromising on quality.</p><p>Because of this, responses to phone calls, texts, and emails may not be immediate, as we are often with clients. We do our best to respond between appointments and during business hours, and appreciate your patience.</p><p><strong>*Important note:  we do not accept walk-in appointments - we are by Appointment Only*</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_EHz6mY",
+        "text_dUqXRp"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_8gfGRe": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_FTCtwX": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Contact <em>Information</em>",
+            "heading_size": "h1"
+          }
+        },
+        "text_YQAF9y": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Address</strong>: 241 Dunsdon St, Unit 111, Brantford, Ontario</p><p><strong>Email</strong>: info@lashxbrowstudio.com</p><p><strong>Phone Number:</strong> 519-802-8679 (call or text)</p>",
+            "text_style": "body"
+          }
+        },
+        "button_NGpPLh": {
+          "type": "button",
+          "settings": {
+            "button_label": "Book Appointment",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_FTCtwX",
+        "text_YQAF9y",
+        "button_NGpPLh"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/53155F7D-B45B-4D07-8201-64023722C5D9.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "settings": {
+        "heading": "Contact Form",
+        "heading_size": "h0",
+        "paragraph": "<p>We’d love to hear from you. Please fill out this form.</p>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_REixGK",
+    "image_with_text_8gfGRe",
+    "form"
+  ]
+}

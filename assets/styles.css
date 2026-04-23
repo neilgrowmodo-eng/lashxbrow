@@ -1,0 +1,414 @@
+@font-face {
+  font-family: 'Satoshi';
+  src: url('https://cdn.shopify.com/s/files/1/0481/0755/2921/files/Satoshi-Regular.woff2?v=1761638219') format('woff2'),
+       url('https://cdn.shopify.com/s/files/1/0481/0755/2921/files/Satoshi-Regular.woff?v=1761638218') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('https://cdn.shopify.com/s/files/1/0481/0755/2921/files/Satoshi-Medium.woff2?v=1761638218') format('woff2'),
+       url('https://cdn.shopify.com/s/files/1/0481/0755/2921/files/Satoshi-Medium.woff?v=1761638219') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Satoshi';
+  src: url('https://cdn.shopify.com/s/files/1/0481/0755/2921/files/Satoshi-Bold.woff2?v=1761638218') format('woff2'),
+       url('https://cdn.shopify.com/s/files/1/0481/0755/2921/files/Satoshi-Bold.woff?v=1761638218') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+    font-family: 'Signatie';
+    src: url('https://cdn.shopify.com/s/files/1/0481/0755/2921/files/Signatie.woff2?v=1760516898') format('woff2'),
+         url('https://cdn.shopify.com/s/files/1/0481/0755/2921/files/Signatie.woff?v=1760516898') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+/* Font weight mapping for better Satoshi integration */
+.font-weight-regular {
+  font-weight: 400;
+}
+
+.font-weight-medium {
+  font-weight: 500;
+}
+
+.font-weight-bold {
+  font-weight: 700;
+}
+
+/* Ensure proper font rendering */
+body {
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.announcement-bar__message {
+    letter-spacing: 0;
+    font-size: 1.5rem;
+}
+
+.header__menu-item {
+    letter-spacing: 0;
+    text-transform: uppercase;
+    font-size: 1.6rem;
+    padding: 1.2rem 3rem;
+}
+
+h2 {
+    font-size: 4.8rem;
+    letter-spacing: 0;
+}
+
+h3 {
+    font-size: 3.2rem
+}
+
+.h0 {
+    font-size: 4.8rem;
+    letter-spacing: 0;
+}
+
+h2 > em {
+    font-family: 'Signatie';
+}
+
+p {
+    letter-spacing: 0;
+}
+
+a.button.button--primary,
+a.button.button--secondary,
+button.button {
+    font-family: Playfair Display;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.64px;
+}
+
+
+.appointment-retail .page-width {
+  background: var(--gradient-background);
+}
+
+.multicolumn.appointment-retail {
+  background: none;
+}
+
+
+.appointment-retail .media.media--transparent.media--adapt {
+  width: 44px;
+  height: 44px;
+  padding-bottom: 0 !important;
+}
+
+.appointment-retail h3.inline-richtext {
+  font-size: 24px;
+  letter-spacing: -0.48px;
+}
+
+.three-images.background-none .multicolumn-card__image-wrapper {
+  margin: 0;
+}
+
+.appointment-retail .page-width {
+  max-width: 1298px;
+}
+
+.services-rt .rich-text__blocks.left .rich-text__buttons {
+  max-width: 100%;
+}
+
+.services-rt .rich-text__blocks {
+  max-width: 100%;
+  padding: 0 64px;
+}
+
+.services-rt .rich-text__buttons--multiple>* {
+  max-width: 240px;
+}
+
+.collection-hero__title+.collection-hero__description {
+  margin: 0 auto;
+  max-width: 49%;
+}
+
+.collection-hero__title {
+  font-size: 4.8rem;
+  letter-spacing: -1.28px;
+  font-weight: 600;
+  margin: 10rem 0 1rem !important;
+}
+.card .card__heading {
+  font-family: 'Satoshi';
+  color: #121212;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+.card .card-information>.price {
+  color: #414141;
+  letter-spacing: 0;
+}
+
+.card .price--on-sale .price-item--regular {
+  font-size: 16px;
+}
+
+.facets__form {
+  text-transform: uppercase;
+}
+
+.facets__heading {
+  font-size: 1.6rem !important;
+  letter-spacing: 0;
+  color: #121212 !important;
+}
+
+.facets__summary {
+  font-size: 1.6rem !important;;
+  letter-spacing: 0;
+  color: #121212 !important;;
+}
+
+.facet-filters__label {
+  font-size: 1.6rem !important;
+  letter-spacing: 0;
+  color: #121212 !important;
+}
+
+.facet-filters__sort {
+  font-size: 1.6rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  color: #121212 !important;
+}
+
+.product-count__text {
+  font-size: 1.6rem !important;
+  letter-spacing: 0;
+  color: #121212 !important;
+}
+
+.product-count.light {
+  opacity: 1;
+}
+
+.product--stacked .product__media-item {
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+.product .product-form__buttons {
+  max-width: 100%;
+}
+
+.product .product__title>* {
+  font-weight: 500;
+  letter-spacing: 0;
+  font-size: 4.8rem;
+}
+
+.product .price__regular .price-item--regular,
+.product .price-item.price-item--sale.price-item--last {
+  font-size: 24px;
+  color: #121212;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+
+.product .product__info-container .price--on-sale .price-item--regular {
+  font-size: 24px;
+  letter-spacing: 0;
+  font-weight: 500;
+}
+
+.product .product-form__input .form__label {
+  font-size: 18px;
+  letter-spacing: 0;
+  color: #121212;
+  font-weight: 500;
+}
+
+.product .select__select {
+  font-size: 16px;
+  color: #121212;
+}
+
+.product .product__inventory {
+  color: #121212;
+}
+
+.product .accordion__title {
+  font-family: 'Satoshi';
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: #121212;
+}
+
+.product .accordion {
+  border-color: #00000063;
+}
+
+.product .product__accordion .accordion__content {
+  padding: 0;
+  font-size: 18px;
+}
+
+.product button.share-button__button {
+  font-family: 'Satoshi';
+  font-size: 20px;
+  font-weight: 500;
+  color: #121212;
+}
+
+.related-products__heading {
+  text-align: center;
+  text-transform: capitalize;
+  letter-spacing: 0;
+}
+.footer-multicolumn .media.media--transparent.media--adapt {
+  padding-bottom: 0 !important;
+  height: 30px;
+  width: 30px;
+}
+
+.footer-multicolumn .multicolumn-list h3 {
+  font-family: 'Satoshi';
+  font-size: 20px;
+  letter-spacing: 0;
+  color: #121212;
+}
+
+.footer-multicolumn .multicolumn-card__info p {
+  color: #414141;
+}
+
+.full-rt .rich-text__blocks {
+  max-width: 100%;
+}
+.about-multi .media.media--transparent.media--adapt {
+  padding-bottom: 0 !important;
+  height: 45px;
+}
+
+.about-multi .multicolumn-list h3 {
+  font-size: 20px;
+  letter-spacing: 0;
+  font-weight: 700;
+}
+
+.about-multi .multicolumn-card__info p {
+  color: #414141;
+  line-height: 150%;
+}
+@media (max-width: 989px) {
+  .collection-hero__title {
+      margin-top: 6rem !important;
+  }
+
+  .collection-hero__title+.collection-hero__description {
+      max-width: 100%;
+  }
+
+  .facets__heading,
+  .facets__summary,
+  .facet-filters__label,
+  .facet-filters__sort,
+  .product-count__text {
+    font-size: 1.4rem !important;
+  }
+  
+
+}
+
+@media (max-width: 750px) {
+  .h0 {
+    font-size: 3.6rem;
+      letter-spacing: 0;
+  }
+  .services-rt .rich-text__blocks {
+    padding: 0;
+}
+
+.services-rt .rich-text__buttons--multiple>* {
+    max-width: unset;
+}
+.collection-hero__title {
+  font-size: 3.6rem;
+}
+
+.mobile-facets__open-label {
+  letter-spacing: 0;
+  font-size: 1.4rem;
+}
+
+.card .card__heading {
+  font-size: 1.4rem;
+}
+.card .price--on-sale .price-item--regular,
+.card .price-item.price-item--sale.price-item--last,
+.card .price-item.price-item--regular {
+  font-size: 14px;
+}
+.product .product__title>* {
+  font-size: 3.6rem;
+}
+
+.product .price__regular .price-item--regular,
+.product .price-item.price-item--sale.price-item--last,
+.product .product__info-container .price--on-sale .price-item--regular {
+  font-size: 1.8rem;
+}
+.product .product-form__input .form__label {
+  font-size: 1.6rem;
+}
+
+.product .select__select {
+  font-size: 14px;
+}
+
+.product .product__inventory {
+  font-size: 1.4rem;
+}
+
+.product .accordion__title {
+  font-size: 1.6rem;
+}
+
+.product button.share-button__button {
+  font-size: 1.6rem;
+}
+
+.product .product__accordion .accordion__content {
+  font-size: 1.6rem;
+}
+
+.footer-multicolumn .multicolumn-list h3 {
+  font-size: 1.8rem;
+}
+
+.footer-multicolumn .multicolumn-card__info p {
+  font-size: 1.4rem;
+}
+
+.footer-multicolumn  .multicolumn-card.content-container.color-scheme-1.gradient {
+  text-align: center;
+}
+
+.footer-multicolumn .media.media--transparent.media--adapt {
+  margin: 0 auto;
+}
+}

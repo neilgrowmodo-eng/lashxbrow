@@ -1,0 +1,674 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "dwn_sidebar_tab_wh9ELa": {
+      "type": "dwn-sidebar-tab",
+      "blocks": {
+        "sidebar_tab_gN3iKA": {
+          "type": "sidebar_tab",
+          "settings": {
+            "name": "Services"
+          }
+        },
+        "information_ABYN7m": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Consultation",
+            "description": "<p>30 minutes</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/38846121/calendar/8891843"
+          }
+        },
+        "information_yEiHHj": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Bundle: Powder Brows & Lash Line Enhancement",
+            "description": "<p>3 hours @ CA$825.00</p>",
+            "information": "<p>Save by combining these two services: Powder Brows (Ombre Powder) with Lash Line Enhancement. Price is for initial treatment only.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/52655305/calendar/8891843"
+          }
+        },
+        "information_RCyfkU": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Bundle: Powder Brows & Lip Blushing",
+            "description": "<p>3 hours @ CA$825.00</p>",
+            "information": "<p>Save by combining these two services: Powder Brows (Ombre Powder) with Lip Blushing. Price is for initial treatment only.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/52655401/calendar/8891843"
+          }
+        },
+        "information_NaMNVr": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Lip Blushing",
+            "description": "<p>2 hours @ CA$525.00</p>",
+            "information": "<p>Price is for initial treatment only.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/52280147/calendar/8891843"
+          }
+        },
+        "information_zGkGRp": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Lip Neutralization",
+            "description": "<p>2 hours @ CA$525.00</p>",
+            "information": "<p>Price is for initial treatment only.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/52280186/calendar/8891843"
+          }
+        },
+        "information_iHwMTc": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Microblading",
+            "description": "<p>2 hours @ CA$500.00</p>",
+            "information": "<p>Price is for initial treatment only.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/38846404/calendar/8891843"
+          }
+        },
+        "information_Ninzdm": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Powder Brows/Ombre Powder Brows",
+            "description": "<p>2 hours @ CA$600.00</p>",
+            "information": "<p>Price is for initial treatment only.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/52260315/calendar/8891843"
+          }
+        },
+        "information_RhKzkq": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Nano Brows",
+            "description": "<p>2 hours @ CA$600.00</p>",
+            "information": "<p>Price is for initial treatment only.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/52260269/calendar/8891843"
+          }
+        },
+        "information_Ff8bdQ": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Combination Brows",
+            "description": "<p>2 hours @ CA$650.00</p>",
+            "information": "<p>Price is for initial treatment only.<br/>Combination Brows - This treatment involves a combination of hair strokes with shading.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/52260532/calendar/8891843"
+          }
+        },
+        "information_p6rFna": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Lash Line Enhancement (No Wing)",
+            "description": "<p>2 hours @ CA$450.00</p>",
+            "information": "<p>Price is for initial treatment only.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/38846787/calendar/8891843"
+          }
+        },
+        "information_eNMwj8": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Eyeliner with Wing",
+            "description": "<p>2 hours @ CA$500.00</p>",
+            "information": "<p>Price is for initial treatment only.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/38846798/calendar/8891843"
+          }
+        },
+        "information_FeTGnD": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Scar/Stretch-mark Camouflage",
+            "description": "<p>2 hours</p>",
+            "information": "<p>The price is for initial session only. Price varies and starts at $350 per area.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/52261217/calendar/8891843"
+          }
+        },
+        "information_DqqUVc": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: 4 to 12 Week Touch-up (Brows)",
+            "description": "<p>1 hour 30 minutes @ CA$250.00</p>",
+            "information": "<p>This appointment is for existing clients who have had their initial BROW permanent makeup treatment 12 weeks ago or less.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/38847342/calendar/8891843"
+          }
+        },
+        "information_DWqrCM": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: 6 to 12 Week Touch-up (Eyeliner and/or Lips)",
+            "description": "<p>1 hour 30 minutes @ CA$250.00</p>",
+            "information": "<p>This appointment is for existing clients who have had their initial LIPS permanent makeup treatment 12 weeks ago or less.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/52260850/calendar/8891843"
+          }
+        },
+        "information_R7tMQD": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Permanent Makeup: Annual Touch-up (within 1 year)",
+            "description": "<p>1 hour 30 minutes @ CA$395.00</p>",
+            "information": "<p>Not to be booked if client wishes to change shape or brows/eyeliner have faded so much that it needs to be reshaped/drawn out. If this is applicable, then please book as a New Permanent Brow, Lip or Eyeliner Appointment.</p><p>For permanent makeup that is older than 1 year, please provide an email with the area so we can determine if we can book as an annual touchup or as a new permanent makeup appointment.</p><p>If a colour correction is needed, please note there is an additional fee of $185.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Permanent%2520Makeup/appointment/38847427/calendar/8891843"
+          }
+        },
+        "custom_sidebar_tab_TK8eAf": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "Images",
+            "link": "#service-gallery"
+          }
+        },
+        "custom_sidebar_tab_pWtmET": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "FAQ",
+            "link": "#shopify-section-template--20743926579451__rich_text_GiXbLi"
+          }
+        }
+      },
+      "block_order": [
+        "sidebar_tab_gN3iKA",
+        "information_ABYN7m",
+        "information_yEiHHj",
+        "information_RCyfkU",
+        "information_NaMNVr",
+        "information_zGkGRp",
+        "information_iHwMTc",
+        "information_Ninzdm",
+        "information_RhKzkq",
+        "information_Ff8bdQ",
+        "information_p6rFna",
+        "information_eNMwj8",
+        "information_FeTGnD",
+        "information_DqqUVc",
+        "information_DWqrCM",
+        "information_R7tMQD",
+        "custom_sidebar_tab_TK8eAf",
+        "custom_sidebar_tab_pWtmET"
+      ],
+      "name": "Sidebar Tab",
+      "settings": {
+        "heading_text": "Permanent Makeup",
+        "hide_sidebar": false,
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "dwn_image_gallery_JYbPaE": {
+      "type": "dwn-image-gallery",
+      "blocks": {
+        "image_JmRHh7": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image_43603b79-1277-483c-85dc-a0da18fdadfd.png"
+          }
+        },
+        "image_XCyYiN": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image_c382d2e5-5377-44ba-9980-089276c45c3f.png"
+          }
+        },
+        "image_hekJLE": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/image.png"
+          }
+        },
+        "image_bHNweX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7256_2.heic"
+          }
+        },
+        "image_V8cNDF": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/about-lash-x-brow-studio.jpg"
+          }
+        },
+        "image_9kU3nM": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/about-image-3.jpg"
+          }
+        },
+        "image_CDDQFL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/services-image-1.png"
+          }
+        },
+        "image_GNBXCJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/services-image-3.png"
+          }
+        }
+      },
+      "block_order": [
+        "image_JmRHh7",
+        "image_XCyYiN",
+        "image_hekJLE",
+        "image_bHNweX",
+        "image_V8cNDF",
+        "image_9kU3nM",
+        "image_CDDQFL",
+        "image_GNBXCJ"
+      ],
+      "name": "Image Gallery",
+      "settings": {
+        "color_scheme": "",
+        "custom_class": "",
+        "custom_id": "service-gallery",
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_GiXbLi": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yw7Xja": {
+          "type": "heading",
+          "settings": {
+            "heading": "Related Frequently Asked Questions",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yw7Xja"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 48,
+        "padding_bottom": 0
+      }
+    },
+    "tabbed_collapsible_content_7UG9Tp": {
+      "type": "tabbed-collapsible-content",
+      "blocks": {
+        "tab_h9RPUK": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "General Services"
+          }
+        },
+        "tab_yxyYzm": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Training & Education"
+          }
+        },
+        "tab_bwLAdJ": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Supplies / Products"
+          }
+        },
+        "collapsible_item_LjbV9E": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "​Securing Your Appointment",
+            "icon": "none",
+            "content": "<ul><li>Some services require a $25 deposit to secure your appointment.</li><li>Other services do not require a deposit but do require a valid credit card on file at the time of booking.</li><li>Free consultations require a credit card on file to secure the appointment.</li><li>Deposits are applied toward your service total at your appointment.</li><li>Credit cards are not charged at the time of booking unless a cancellation fee applies.</li></ul>"
+          }
+        },
+        "collapsible_item_PDeip8": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Cancellation & Rescheduling Policy",
+            "icon": "none",
+            "content": "<ul><li>Appointments may be canceled or rescheduled up to 48 hours in advance with no penalty.</li><li>Cancellations or reschedules made within 48 hours of the scheduled appointment will result in:</li><li>Forfeiture of the $25 deposit, or</li><li>A charge of 50% of the scheduled service cost for appointments booked with a credit card on file, or</li><li>A $15 fee for free consultations that are late-canceled or missed.</li></ul>"
+          }
+        },
+        "collapsible_item_JUJEUi": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "No-Shows & Late Arrivals",
+            "icon": "none",
+            "content": "<ul><li>Failure to attend your appointment without notice will be treated as a no-show and subject to the applicable fees outlined above.</li><li>Clients who arrive significantly late may have their appointment shortened, rescheduled, or canceled at the discretion of the studio, with applicable fees applied.</li></ul>"
+          }
+        },
+        "collapsible_item_UVWLCz": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Why This Policy Is in Place",
+            "icon": "none",
+            "content": "<p>Due to a recent increase in no-shows and last-minute cancellations, we are often left with gaps in our schedule that cannot be filled on short notice. These gaps directly impact our ability to cover essential costs such as staff wages and operational expenses, <strong>which are necessary to keep our team employed </strong>and our services running smoothly.</p><p>This policy helps us respect our artists’ time, maintain availability for committed clients, and continue delivering the level of service you expect.</p><p>We appreciate your understanding and thank you for supporting Lash X Brow Studio.</p>"
+          }
+        },
+        "collapsible_item_EnFtyc": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "For One-on-One or Group Training Sessions please note the following:",
+            "icon": "none",
+            "content": "<p>Deposits for training are non-refundable. Due to the upfront costs associated with training—including preparation, printed materials, and reserving dedicated educator time—training deposits cannot be refunded under any circumstances.</p><p>We appreciate your understanding, as this allows us to properly prepare and deliver high-quality training experiences.</p><p>Lash X Brow Studio</p>"
+          }
+        },
+        "collapsible_item_WVFj4K": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Payment Options",
+            "icon": "none",
+            "content": "<p>We accept Visa, Mastercard, Amex, Debit/Interac and Cash.​</p><p>WE DO NOT ACCEPT E-TRANSFERS</p>"
+          }
+        },
+        "collapsible_item_QFpEyW": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Refunds & Exchanges",
+            "icon": "none",
+            "content": "<p>Due to the nature of the services/products and courses being sold, there are no refunds or exchanges.  All sales are final. If you experience any concerns with the service or products you received, you must notify us within 24 hours.</p>"
+          }
+        },
+        "collapsible_item_yiUEap": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you have parking?",
+            "icon": "none",
+            "content": "<p>Yes! We are located at the Dunsdon Plaza in Brantford and we have tons of free parking.</p>"
+          }
+        },
+        "collapsible_item_ygnHFn": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you sell gift cards?",
+            "icon": "none",
+            "content": "<p>Yes! In order to purchase a gift card simply come into the studio during retail hours. Gift Cards are non-refundable and must be paid for and picked up in person.</p>"
+          }
+        },
+        "collapsible_item_AKBKxW": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Is your services available to everyone?",
+            "icon": "none",
+            "content": "<p>Absolutely!  Our services are available to everyone. Pease note, that some services (example: Laser Hair Removal or Permanent Makeup) does have minimum age requirements. You can reach us at 519-802-8679 if you have any questions about which services have a minimum age requirement.</p>"
+          }
+        },
+        "collapsible_item_KHDXUA": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #1",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_ze9kQ4": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #2",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_NeUKjW": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #3",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_xk6NqL": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #4",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_BGkLzq": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #5",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_RWhqUy": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #6",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_qdr86T": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Training & Education",
+            "title": "FAQ Item #7",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_PrBNQr": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #1",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_NXrfth": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #2",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_DixcAq": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #3",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_LLCfQE": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #4",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_xmicFP": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #5",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        },
+        "collapsible_item_Wr6FhY": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #6",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_h9RPUK",
+        "tab_yxyYzm",
+        "tab_bwLAdJ",
+        "collapsible_item_LjbV9E",
+        "collapsible_item_PDeip8",
+        "collapsible_item_JUJEUi",
+        "collapsible_item_UVWLCz",
+        "collapsible_item_EnFtyc",
+        "collapsible_item_WVFj4K",
+        "collapsible_item_QFpEyW",
+        "collapsible_item_yiUEap",
+        "collapsible_item_ygnHFn",
+        "collapsible_item_AKBKxW",
+        "collapsible_item_KHDXUA",
+        "collapsible_item_ze9kQ4",
+        "collapsible_item_NeUKjW",
+        "collapsible_item_xk6NqL",
+        "collapsible_item_BGkLzq",
+        "collapsible_item_RWhqUy",
+        "collapsible_item_qdr86T",
+        "collapsible_item_PrBNQr",
+        "collapsible_item_NXrfth",
+        "collapsible_item_DixcAq",
+        "collapsible_item_LLCfQE",
+        "collapsible_item_xmicFP",
+        "collapsible_item_Wr6FhY"
+      ],
+      "name": "Tabbed Collapsible",
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "padding_top": 64,
+        "padding_bottom": 100
+      }
+    },
+    "rich_text_mgrN8d": {
+      "type": "rich-text",
+      "blocks": {
+        "button_fPxj9n": {
+          "type": "button",
+          "settings": {
+            "button_label": "VIEW ALL faqs",
+            "button_link": "shopify://pages/faq",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false,
+            "button_label_4": "",
+            "button_link_4": "",
+            "button_style_secondary_4": false
+          }
+        }
+      },
+      "block_order": [
+        "button_fPxj9n"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter_XikNnK": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_C8Hfkq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio <em>Insider</em>!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_enG6Ce": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_nB9hAY": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_C8Hfkq",
+        "paragraph_enG6Ce",
+        "email_form_nB9hAY"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "dwn_sidebar_tab_wh9ELa",
+    "dwn_image_gallery_JYbPaE",
+    "rich_text_GiXbLi",
+    "tabbed_collapsible_content_7UG9Tp",
+    "rich_text_mgrN8d",
+    "newsletter_XikNnK"
+  ]
+}

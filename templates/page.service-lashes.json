@@ -1,0 +1,742 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "dwn_sidebar_tab_wh9ELa": {
+      "type": "dwn-sidebar-tab",
+      "blocks": {
+        "sidebar_tab_gN3iKA": {
+          "type": "sidebar_tab",
+          "settings": {
+            "name": "Services"
+          }
+        },
+        "information_ABYN7m": {
+          "type": "information",
+          "disabled": true,
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Lash Tint",
+            "description": "<p>30 minutes @ CA$25.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848419/calendar/7556396"
+          }
+        },
+        "information_yEiHHj": {
+          "type": "information",
+          "disabled": true,
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Lash Lift OR Korean Lash Lift",
+            "description": "<p>1 hour @ CA$65.00</p>",
+            "information": "<p>Book this option for Regular Lash Lift or Korean Lash Lift.</p><p>Does not include Lash Tint.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848446"
+          }
+        },
+        "information_RCyfkU": {
+          "type": "information",
+          "disabled": true,
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Lash Lift & Tint OR Korean Lash Lift & Tint",
+            "description": "<p>1 hour @ CA$90.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848459"
+          }
+        },
+        "information_NaMNVr": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Classic Lash Extensions - Full Set",
+            "description": "<p>2 hours @ CA$110.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848518"
+          }
+        },
+        "information_zGkGRp": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Wet Lash Extensions - Full Set",
+            "description": "<p>2 hours 30 minutes @ CA$130.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/51307224"
+          }
+        },
+        "information_iHwMTc": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Hybrid Lash Extensions - Full Set",
+            "description": "<p>3 hours @ CA$140.00</p>",
+            "information": "<p>This style is usually designed with 50% Classic Lashes and 50% Volume Fans.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848555"
+          }
+        },
+        "information_Ninzdm": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Volume Lash Extensions - Full Set",
+            "description": "<p>3 hours @ CA$150.00</p>",
+            "information": "<p>This style is created with 100% volume fans. Volume fan size can vary from 2D to 10D.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848627"
+          }
+        },
+        "information_RhKzkq": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Strip Lash Extensions - Full Set",
+            "description": "<p>3 hours @ CA$160.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848664/calendar/11186942"
+          }
+        },
+        "information_Ff8bdQ": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Classic - Refill",
+            "description": "<p>1 hour 15 minutes @ CA$60.00</p>",
+            "information": "<p>Must have 50% or more of lash extensions left and scheduling within 2-3 weeks of last appointment.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848734"
+          }
+        },
+        "information_p6rFna": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Wet Lash - Refill",
+            "description": "<p>1 hour 20 minutes @ CA$65.00</p>",
+            "information": "<p>Must have 50% or more of lash extensions left and scheduling within 2-3 weeks of last appointment.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/51307359"
+          }
+        },
+        "information_eNMwj8": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Hybrid - Refill",
+            "description": "<p>1 hour 20 minutes @ CA$70.00</p>",
+            "information": "<p>Must have 50% or more of lash extensions left and scheduling within 2-3 weeks of last appointment.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848762"
+          }
+        },
+        "information_FeTGnD": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Volume - Refill",
+            "description": "<p>1 hour 30 minutes @ CA$75.00</p>",
+            "information": "<p>Must have 50% or more of lash extensions left and scheduling within 2-3 weeks of last appointment.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848789"
+          }
+        },
+        "information_DqqUVc": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Strip Lash - Refill",
+            "description": "<p>1 hour 30 minutes @ CA$85.00</p>",
+            "information": "<p>Must have 50% or more of lash extensions left and scheduling within 2-3 weeks of last appointment.</p>",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848815"
+          }
+        },
+        "information_y4xfRm": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Lash Removal",
+            "description": "<p>30 minutes @ CA$35.00</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/38848888"
+          }
+        },
+        "information_4xq669": {
+          "type": "information",
+          "settings": {
+            "sidebar_name": "Services",
+            "title": "Lash Consultation/Patch Test",
+            "description": "<p>30 minutes</p>",
+            "information": "",
+            "button_link": "https://lashxbrowstudio.as.me/schedule/ded73bb4/category/Lashes/appointment/76104106"
+          }
+        },
+        "custom_sidebar_tab_TK8eAf": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "Images",
+            "link": "#service-gallery"
+          }
+        },
+        "custom_sidebar_tab_TErfcC": {
+          "type": "custom_sidebar_tab",
+          "settings": {
+            "name": "FAQ",
+            "link": "#shopify-section-template--20737346699515__rich_text_GiXbLi"
+          }
+        }
+      },
+      "block_order": [
+        "sidebar_tab_gN3iKA",
+        "information_ABYN7m",
+        "information_yEiHHj",
+        "information_RCyfkU",
+        "information_NaMNVr",
+        "information_zGkGRp",
+        "information_iHwMTc",
+        "information_Ninzdm",
+        "information_RhKzkq",
+        "information_Ff8bdQ",
+        "information_p6rFna",
+        "information_eNMwj8",
+        "information_FeTGnD",
+        "information_DqqUVc",
+        "information_y4xfRm",
+        "information_4xq669",
+        "custom_sidebar_tab_TK8eAf",
+        "custom_sidebar_tab_TErfcC"
+      ],
+      "name": "Sidebar Tab",
+      "settings": {
+        "heading_text": "Lash Extensions",
+        "hide_sidebar": false,
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "dwn_image_gallery_8EGRRH": {
+      "type": "dwn-image-gallery",
+      "blocks": {
+        "image_gfimwh": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_3597_4.jpg"
+          }
+        },
+        "image_3Fwfmb": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7367_5.heic"
+          }
+        },
+        "image_fxywhP": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/933ACE44-FDD9-40F1-B357-D15607264D3D_4.jpg"
+          }
+        },
+        "image_NTYPUH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6533_4.heic"
+          }
+        },
+        "image_L6pCkX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/9AE03AAE-530C-46A5-B935-2BD54878DABB_2.jpg"
+          }
+        },
+        "image_D6Ct6H": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_2596_2.heic"
+          }
+        },
+        "image_kBT8fV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/31246F2E-DEAB-4D0F-BF6B-A8FEF031A671_4.jpg"
+          }
+        },
+        "image_b7FGPg": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7320_4.heic"
+          }
+        },
+        "image_yLJ49m": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_8133_2.heic"
+          }
+        },
+        "image_GaEHQf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1499_4.heic"
+          }
+        },
+        "image_KwVXbC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_0609_2.jpg"
+          }
+        },
+        "image_rHyXnz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Black_Elegant_Hair_Beauty_Salon_Instagram_Post_5.jpg"
+          }
+        },
+        "image_LRBLYa": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_9645_2.jpg"
+          }
+        },
+        "image_gJfAwd": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6217_3.jpg"
+          }
+        },
+        "image_BMF6PX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6046_5.heic"
+          }
+        },
+        "image_RdpR93": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/E850880A-8614-4DA5-9E58-97E621CD378B_2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "image_gfimwh",
+        "image_3Fwfmb",
+        "image_fxywhP",
+        "image_NTYPUH",
+        "image_L6pCkX",
+        "image_D6Ct6H",
+        "image_kBT8fV",
+        "image_b7FGPg",
+        "image_yLJ49m",
+        "image_GaEHQf",
+        "image_KwVXbC",
+        "image_rHyXnz",
+        "image_LRBLYa",
+        "image_gJfAwd",
+        "image_BMF6PX",
+        "image_RdpR93"
+      ],
+      "name": "Image Gallery",
+      "settings": {
+        "color_scheme": "",
+        "custom_class": "",
+        "custom_id": "service-gallery",
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_GiXbLi": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yw7Xja": {
+          "type": "heading",
+          "settings": {
+            "heading": "Frequently Asked Questions",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_yw7Xja"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 48,
+        "padding_bottom": 0
+      }
+    },
+    "tabbed_collapsible_content_k7AcC3": {
+      "type": "tabbed-collapsible-content",
+      "blocks": {
+        "tab_MFjBN8": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "General Services"
+          }
+        },
+        "tab_zhe8Hk": {
+          "type": "tab",
+          "settings": {
+            "tab_title": "Lash Extensions"
+          }
+        },
+        "tab_w8AAeX": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Training & Education"
+          }
+        },
+        "tab_tUKEP8": {
+          "type": "tab",
+          "disabled": true,
+          "settings": {
+            "tab_title": "Supplies / Products"
+          }
+        },
+        "collapsible_item_CftrzH": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "​Securing Your Appointment",
+            "icon": "none",
+            "content": "<ul><li>Some services require a $25 deposit to secure your appointment.</li><li>Other services do not require a deposit but do require a valid credit card on file at the time of booking.</li><li>Free consultations require a credit card on file to secure the appointment.</li><li>Deposits are applied toward your service total at your appointment.</li><li>Credit cards are not charged at the time of booking unless a cancellation fee applies.</li></ul>"
+          }
+        },
+        "collapsible_item_qx6XeN": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Cancellation & Rescheduling Policy",
+            "icon": "none",
+            "content": "<ul><li>Appointments may be canceled or rescheduled up to 48 hours in advance with no penalty.</li><li>Cancellations or reschedules made within 48 hours of the scheduled appointment will result in:</li><li>Forfeiture of the $25 deposit, or</li><li>A charge of 50% of the scheduled service cost for appointments booked with a credit card on file, or</li><li>A $15 fee for free consultations that are late-canceled or missed.</li></ul>"
+          }
+        },
+        "collapsible_item_ciE6et": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "No-Shows & Late Arrivals",
+            "icon": "none",
+            "content": "<ul><li>Failure to attend your appointment without notice will be treated as a no-show and subject to the applicable fees outlined above.</li><li>Clients who arrive significantly late may have their appointment shortened, rescheduled, or canceled at the discretion of the studio, with applicable fees applied.</li></ul>"
+          }
+        },
+        "collapsible_item_tLQHUf": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Why This Policy Is in Place",
+            "icon": "none",
+            "content": "<p>Due to a recent increase in no-shows and last-minute cancellations, we are often left with gaps in our schedule that cannot be filled on short notice. These gaps directly impact our ability to cover essential costs such as staff wages and operational expenses, <strong>which are necessary to keep our team employed </strong>and our services running smoothly.</p><p>This policy helps us respect our artists’ time, maintain availability for committed clients, and continue delivering the level of service you expect.</p><p>We appreciate your understanding and thank you for supporting Lash X Brow Studio.</p>"
+          }
+        },
+        "collapsible_item_FfUBiW": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "For One-on-One or Group Training Sessions please note the following:",
+            "icon": "none",
+            "content": "<p>Deposits for training are non-refundable. Due to the upfront costs associated with training—including preparation, printed materials, and reserving dedicated educator time—training deposits cannot be refunded under any circumstances.</p><p>We appreciate your understanding, as this allows us to properly prepare and deliver high-quality training experiences.</p><p>Lash X Brow Studio</p>"
+          }
+        },
+        "collapsible_item_UQ4G84": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Payment Options",
+            "icon": "none",
+            "content": "<p>We accept Visa, Mastercard, Amex, Debit/Interac and Cash.​</p><p>WE DO NOT ACCEPT E-TRANSFERS</p>"
+          }
+        },
+        "collapsible_item_LihkbP": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Refunds & Exchanges",
+            "icon": "none",
+            "content": "<p>Due to the nature of the services/products and courses being sold, there are no refunds or exchanges.  All sales are final. If you experience any concerns with the service or products you received, you must notify us within 24 hours.</p>"
+          }
+        },
+        "collapsible_item_Rcfy87": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you have parking?",
+            "icon": "none",
+            "content": "<p>Yes! We are located at the Dunsdon Plaza in Brantford and we have tons of free parking.</p>"
+          }
+        },
+        "collapsible_item_gUaQpF": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Do you sell gift cards?",
+            "icon": "none",
+            "content": "<p>Yes! In order to purchase a gift card simply come into the studio during retail hours. Gift Cards are non-refundable and must be paid for and picked up in person.</p>"
+          }
+        },
+        "collapsible_item_KAEPeT": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "General Services",
+            "title": "Is your services available to everyone?",
+            "icon": "none",
+            "content": "<p>Absolutely!  Our services are available to everyone. Pease note, that some services (example: Laser Hair Removal or Permanent Makeup) does have minimum age requirements. You can reach us at 519-802-8679 if you have any questions about which services have a minimum age requirement.</p>"
+          }
+        },
+        "collapsible_item_3dFAXF": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "What are Lash Extensions?",
+            "icon": "none",
+            "content": "<p>Lash extensions are semi-permanent fibers that are individually applied one-by-one (or in lightweight fans) to your natural lashes using a professional adhesive. Each set is fully customized to suit your eye shape and desired look—whether you prefer something soft and natural or more full and dramatic. </p>"
+          }
+        },
+        "collapsible_item_tceyPd": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "What are Refills and Why do I need one?",
+            "icon": "none",
+            "content": "<p>Lash extensions typically last 2-4 weeks before needing a refill. This depends on your natural lash cycle (YES! your natural eyelashes shed - you usually loose 2-5 a day), lifestyle and how well you follow aftercare. </p><p>As your natural lashes shed, so will the extension attached to it. Try to avoid rough treatment of your lash extensions to avoid premature shedding of the extensions.</p><p>On average, a refill is needed every 2-3 weeks. </p><p>To be eligible for a refill, we recommend having <strong>at least 50% of your lash extensions remaining</strong> at the time of your appointment.</p><p>If less than 50% of your extensions remain, we will still do our best to refresh your set; however, please note that we may not be able to restore your lashes to a full (100%) look within a standard refill appointment. In these cases, an additional appointment may be recommended shortly after to achieve your desired fullness.</p><p>If there is <strong>significant loss (approximately 60% or more missing)</strong>,we recommend booking as a <strong>new full set </strong>so that we have even time to get you full again. </p>"
+          }
+        },
+        "collapsible_item_eayUgw": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "What are Classic Lash Extensions?",
+            "icon": "none",
+            "content": "<p>Classic Lash Extensions are great for anyone new to eyelash extensions or for someone who is looking for a more natural look. This look is achieved by applying one lash extension to one natural eyelash.</p>"
+          }
+        },
+        "collapsible_item_C9YLcY": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "What are Wet Lash Extensions?",
+            "icon": "none",
+            "content": "<p>Wet Lash (also referred to as Mega Classics) is created using very thin lashes - lashes we would normally use to make volume fans - that we bundle together to make a small cluster of narrow, closed volume fans similar in appearance to spikes. This look closely resembles Classic but the end result of this set can either be customized to look bolder, thicker, and more noticeable <strong>OR</strong> more subtle than a Classic Set. </p><p>This style of extensions is very versatile and customizable and is our <strong>MOST REQUESTED</strong> lash style. </p><p>​This is also a great alternative to someone who is looking for more than Classic but is not ready to commit to Hybrid or Volume Lash Extensions. </p>"
+          }
+        },
+        "collapsible_item_3KYLnY": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "What are Hybrid Lash Extensions?",
+            "icon": "none",
+            "content": "<p>Hybrid Lash Extensions combines the Classic and Volume look into one. </p><p>We use a combination of Classic Lashes and Volume fans to create a fluffier and slightly fuller look. Perfect for anyone looking to add more fullness to their lashes but are not ready for the dramatic look that Volume lashes provide.</p>"
+          }
+        },
+        "collapsible_item_mrYtcM": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "What are Volume Lash Extensions?",
+            "icon": "none",
+            "content": "<p>Recommended for those looking for a more dramatic look. We place a customized fan (made with 2 to 10 very fine and light hairs depending on the density and fullness the client desires) onto each of your natural lashes.</p>"
+          }
+        },
+        "collapsible_item_jnyaXR": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "What is Strip Lash Extensions?",
+            "icon": "none",
+            "content": "<p>This look combines Volume fans with the addition of noticeable Spikes added to the set. These spikes are placed throughout the set and are often longer looking so that they stick out noticeably on top of the set. This set is recommended for anyone who likes wispy, fun and more <strong>dramatic</strong> sets.</p><p>Please note that we can make any style of set look wispy or textured. The difference between a Strip Lash Set vs. a Wispy Wet Lash Set for example is the volume fans used in a Strip Lash set.</p>"
+          }
+        },
+        "collapsible_item_dPUc7D": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "Can I wear mascara with lash extensions?",
+            "icon": "none",
+            "content": "<p>Wearing mascara should be <strong>AVOIDED</strong>. </p><p>Using mascara on your extensions will affect the retention (longevity) of the set.</p>"
+          }
+        },
+        "collapsible_item_9gnBpK": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "Will lash extensions damage my natural lashes?",
+            "icon": "none",
+            "content": "<p>No - when applied correctly and are cared for properly, lash extensions will not damage your natural lashes. </p><p>At Lash X Brow Studio, we prioritize lash health and only apply extensions that your natural lashes can safely support. </p><p>Please note: that we take the safety of your lashes very serious. If we feel that you are not a good candidate for lash extensions (lashes look damaged, very thin or frail) we will not proceed with the appointment. </p>"
+          }
+        },
+        "collapsible_item_imWaKd": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "How should I prepare for my appointment?",
+            "icon": "none",
+            "content": "<ul><li> Please arrive makeup free (no makeup, oils or mascara).</li><li>Avoid caffeine right before your appointment.  </li><li>If you wear contact lenses, please remember to wear your glasses to the appointment as contact lenses shouldn't be worn during application.</li><li>Please keep in mind that a new set takes approximately 2-3 hours to complete and refills are typically 1 to 1.5 hours depending on the style. Make sure you set aside enough time so you are relaxed and not feeling rushed during the appointment.  Most clients fall asleep and wake up to their new gorgeous lashes. </li></ul>"
+          }
+        },
+        "collapsible_item_ypUF3L": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "What does aftercare look like?",
+            "icon": "none",
+            "content": "<p>How well you take care of your Lash Extensions will determine how often you have to get them filled.  Refills are typically every 2-3 weeks after the initial full application.​</p><ul><li>Please wash your lashes <strong>daily</strong>. If you have dryer skin, you can wash your lashes every 2-3 days. Not washing them can result in dirt buildup, eye infections and premature loss of extensions. </li><li>For the first 24 hours, please avoid sauna's, steam rooms, swimming, and hot yoga.</li><li>Do not perm or tint lashes before or after the lash application.</li><li>Avoid pulling, scratching, rubbing, picking or twisting the lash extensions as it can pull out or damage your natural lashes.</li><li>Do not use creams, cleaners or makeup removers that contain oils.  Apply eye cream sparingly and avoid getting any on the lash line. </li><li>Brush your lashes daily with the re-usable eyelash wand provided by your technician.  </li></ul><p>Important: Should a severe reaction occur, please seek immediate medical attention. </p>"
+          }
+        },
+        "collapsible_item_MpVNwU": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Lash Extensions",
+            "title": "Do you accept foreign fills (fills from another artist)?",
+            "icon": "none",
+            "content": "<p>We do accept foreign fills on a <strong>case-by-case basis</strong>. The previous work must be clean (good technique used), and no concerns about the quality or safety of the set. </p><p>A good indication that your lashes may be suitable for a refill is if you can <strong>easily brush through your lash extensions from base to tip with a clean spoolie (mascara wand) without any resistance</strong>.</p><p>If you experience <strong>tugging, pulling, or difficulty brushing through your lashes</strong>, we recommend booking a <strong>removal and new full set</strong>.</p><p>Additionally, if you<strong> squeeze your eyes and feel any discomfort, tightness, or pulling</strong>, this is also a sign that your current set may not be suitable for a refill.</p><p>Please note that <strong>regardless of client preference, if we have any concerns about the quality, safety, or integrity of the existing lash set, we will not proceed with a refill</strong>. In these cases, a <strong>removal and new full set will be required</strong> to ensure the health of your natural lashes and the best possible results.</p><p>In situations where we are unable to perform a refill, we will typically <strong>show you a photo of your lashes</strong> so you can clearly understand our recommendation from our perspective.</p>"
+          }
+        },
+        "collapsible_item_htWf6f": {
+          "type": "collapsible_item",
+          "settings": {
+            "tab_title": "Supplies / Products",
+            "title": "FAQ Item #6",
+            "icon": "none",
+            "content": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dapibus bibendum molestie. Nam pretium libero ante, eget auctor leo fermentum vel. Fusce nec turpis non enim commodo vestibulum. Maecenas fermentum odio ligula, sed egestas eros dictum et. Nulla vitae velit elit. Proin accumsan eget ante semper dictum. Fusce ornare vestibulum justo eu suscipit. Aenean lorem tortor, dignissim at fringilla quis, lacinia non dui. Aliquam eget velit lectus. Nullam vel erat id dui aliquam porttitor vitae id arcu. In eu diam sit amet est fermentum congue. Praesent aliquam justo eu euismod placerat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Etiam non velit cursus, molestie ipsum vitae, commodo eros. Nullam sapien massa, tempor dignissim egestas et, vehicula consequat nunc. Aenean eleifend felis dignissim vestibulum interdum.<br/><br/></p>"
+          }
+        }
+      },
+      "block_order": [
+        "tab_MFjBN8",
+        "tab_zhe8Hk",
+        "tab_w8AAeX",
+        "tab_tUKEP8",
+        "collapsible_item_CftrzH",
+        "collapsible_item_qx6XeN",
+        "collapsible_item_ciE6et",
+        "collapsible_item_tLQHUf",
+        "collapsible_item_FfUBiW",
+        "collapsible_item_UQ4G84",
+        "collapsible_item_LihkbP",
+        "collapsible_item_Rcfy87",
+        "collapsible_item_gUaQpF",
+        "collapsible_item_KAEPeT",
+        "collapsible_item_3dFAXF",
+        "collapsible_item_tceyPd",
+        "collapsible_item_eayUgw",
+        "collapsible_item_C9YLcY",
+        "collapsible_item_3KYLnY",
+        "collapsible_item_mrYtcM",
+        "collapsible_item_jnyaXR",
+        "collapsible_item_dPUc7D",
+        "collapsible_item_9gnBpK",
+        "collapsible_item_imWaKd",
+        "collapsible_item_ypUF3L",
+        "collapsible_item_MpVNwU",
+        "collapsible_item_htWf6f"
+      ],
+      "custom_css": [],
+      "name": "Tabbed Collapsible",
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "",
+        "open_first_collapsible_row": false,
+        "padding_top": 64,
+        "padding_bottom": 100
+      }
+    },
+    "rich_text_mgrN8d": {
+      "type": "rich-text",
+      "blocks": {
+        "button_fPxj9n": {
+          "type": "button",
+          "settings": {
+            "button_label": "VIEW ALL faqs",
+            "button_link": "shopify://pages/faq",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false,
+            "button_label_3": "",
+            "button_link_3": "",
+            "button_style_secondary_3": false,
+            "button_label_4": "",
+            "button_link_4": "",
+            "button_style_secondary_4": false
+          }
+        }
+      },
+      "block_order": [
+        "button_fPxj9n"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-d9ec9af2-491a-4f5b-a90c-b111f5ace8ca",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 100
+      }
+    },
+    "newsletter_XikNnK": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_C8Hfkq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio <em>Insider</em>!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_enG6Ce": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_nB9hAY": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading_C8Hfkq",
+        "paragraph_enG6Ce",
+        "email_form_nB9hAY"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "dwn_sidebar_tab_wh9ELa",
+    "dwn_image_gallery_8EGRRH",
+    "rich_text_GiXbLi",
+    "tabbed_collapsible_content_k7AcC3",
+    "rich_text_mgrN8d",
+    "newsletter_XikNnK"
+  ]
+}

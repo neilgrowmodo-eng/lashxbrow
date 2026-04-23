@@ -1,0 +1,452 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_mTxn8L": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_UBg8Mj": {
+          "type": "heading",
+          "settings": {
+            "heading": "About Lash X Brow studio",
+            "heading_size": "h0"
+          }
+        },
+        "text_KfcRYr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Lash X Brow Studio, our mission is simple—<strong>to elevate beauty through expert services, premium products, and professional training</strong>.</p><p>Founded by <strong>Jennifer McGregor</strong>, a multi-certified lash and permanent makeup artist, educator, and entrepreneur, Lash X Brow Studio was built with a passion for helping both clients and aspiring artists feel confident, empowered, and supported.</p><p>What started as a love for lash extensions quickly grew into a full-service beauty studio offering a range of specialized services, including lash extensions, lash lifts, brow services, and more—alongside professional training and our own line of high-quality products trusted by artists.</p><p>Everything we offer is rooted in quality, customization, and a commitment to the health and safety of our clients and the end users of our products.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_UBg8Mj",
+        "text_KfcRYr"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/53155F7D-B45B-4D07-8201-64023722C5D9.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "padding_top": 100,
+        "padding_bottom": 64
+      }
+    },
+    "rich_text_nhaqqj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_BXMaft": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Approach",
+            "heading_size": "h0"
+          }
+        },
+        "text_LEieeU": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_BXMaft",
+        "text_LEieeU"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-e7eaaf2e-6766-4ad4-99ce-53622a5d0070",
+        "custom_class": "",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "rich_text_6bw66B": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_LeiVyV": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "heading_size": "h1"
+          }
+        },
+        "text_zKYyjt": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We believe that no two clients are the same. Every service is tailored to enhance your natural beauty while maintaining the integrity of your lashes, brows, and skin.</p><p>Our studio is known for being <strong>welcoming, inclusive, and down-to-earth</strong>. You’ll often find our team and clients laughing, chatting, and enjoying the experience together in our open-concept space while still delivering a high-end experience. Whether you’re coming in for a service or training with us, our goal is to create an environment where you feel comfortable, confident, and cared for.</p><h4><strong>Our Commitment</strong></h4><p>We are committed to:</p><ul><li>Delivering high-quality, results-driven services</li><li>Prioritizing the health and integrity of natural lashes and brows</li><li>Providing honest recommendations and transparent communication</li><li>Supporting our students beyond their training</li><li>Creating a positive, welcoming experience for everyone</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_LeiVyV",
+        "text_zKYyjt"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-1",
+        "custom_class": "about-rt",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 40
+      }
+    },
+    "multicolumn_qJqHWG": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_RyQVTf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/0C18FAC6-C28A-4043-A927-C8A80CC52179.jpg",
+            "title": "",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_TzpNCC": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/about-image-2.jpg",
+            "title": "",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_RYhjQQ": {
+          "type": "column",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/about-image-3.jpg",
+            "title": "",
+            "heading_tag": "h3",
+            "text": "",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        }
+      },
+      "block_order": [
+        "column_RyQVTf",
+        "column_TzpNCC",
+        "column_RYhjQQ"
+      ],
+      "disabled": true,
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "button_inline_with_heading": false,
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "column_height": "large",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "custom_class": "three-images",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "rich_text_AMe8Qf": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_nPyBPQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Products",
+            "heading_size": "h1"
+          }
+        },
+        "text_i83btM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Lash X Brow Studio, we also offer a curated selection of professional-grade products trusted by artists.</p><p>Our products are developed with performance, quality, and reliability in mind, and are used daily within our own studio - because we believe in only offering what we truly stand behind.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_nPyBPQ",
+        "text_i83btM"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-1",
+        "custom_class": "about-rt",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 40
+      }
+    },
+    "rich_text_QydNqw": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_GdCmWf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Helping Artists Build Their Dream <em>Business</em>",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_GdCmWf"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "custom_class": "full-rt about-rt",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 40
+      }
+    },
+    "rich_text_Ha33Xa": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_AaEHmw": {
+          "type": "heading",
+          "settings": {
+            "heading": "Education & Training",
+            "heading_size": "h1"
+          }
+        },
+        "text_Akg3dr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Education is at the core of everything we do.</p><p>We offer both <strong>in-person and online training programs</strong> designed to take students from beginner to confident artist, or help experienced professionals refine and elevate their skills.</p><p>With a strong emphasis on technique, safety, and real-world application, our courses go beyond the basics—providing students with the tools, knowledge, and ongoing support needed to build successful, sustainable careers in the beauty industry.</p><p>We don’t just certify our students - we help you build a future.</p><p>Here's why over <strong>500+</strong> aspiring and experienced artists choose our courses:</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_AaEHmw",
+        "text_Akg3dr"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "custom_class": "about-rt",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 40
+      }
+    },
+    "multicolumn_69nMcj": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_LWfehx": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/eye-icon.svg",
+            "title": "Expert-Led Training",
+            "heading_tag": "h3",
+            "text": "<p>Learn from Jennifer - owner of Lash X Brow Studio, a Multi-Certified Lash Artist, and Certified Trainer with years of hands-on experience and real-world success.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_byDTdF": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/appointment.svg",
+            "title": "Comprehensive & Up-to-Date Curriculum",
+            "heading_tag": "h3",
+            "text": "<p>Whether you're just starting or looking to elevate your skills, our courses cover everything from foundational techniques to the latest trends like airbrush brows and advanced lash styling.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_EEckHR": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/online-access.svg",
+            "title": "Online + In-Person Options",
+            "heading_tag": "h3",
+            "text": "<p>Train on your terms—access high-quality online training at your pace or join one of our immersive in-person sessions for hands-on learning.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "",
+            "make_clickable": false
+          }
+        },
+        "column_R79Vpp": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/shakehands.svg",
+            "title": "Business & Branding Support",
+            "heading_tag": "h3",
+            "text": "<p>We go beyond technique. Our training includes guidance on building your brand, marketing yourself, finding clients, and launching a thriving beauty business.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "scheme-1",
+            "make_clickable": false
+          }
+        },
+        "column_F9cBJc": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/certificate.svg",
+            "title": "Certification & Ongoing Mentorship",
+            "heading_tag": "h3",
+            "text": "<p>Get certified upon completion and enjoy continued support even after your course ends. We’re here to cheer you on as your career grows!</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "scheme-1",
+            "make_clickable": false
+          }
+        },
+        "column_CgWNPC": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/community.svg",
+            "title": "Community & Confidence",
+            "heading_tag": "h3",
+            "text": "<p>Join a supportive community of like-minded beauty pros who want to see you succeed. You’ll leave confident, connected, and ready to shine.</p>",
+            "link_label": "",
+            "link": "",
+            "color_scheme": "scheme-1",
+            "make_clickable": false
+          }
+        }
+      },
+      "block_order": [
+        "column_LWfehx",
+        "column_byDTdF",
+        "column_EEckHR",
+        "column_R79Vpp",
+        "column_F9cBJc",
+        "column_CgWNPC"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "button_label": "",
+        "button_link": "",
+        "button_inline_with_heading": false,
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "column_height": "large",
+        "background_style": "none",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "custom_class": "about-multi",
+        "padding_top": 36,
+        "padding_bottom": 56
+      }
+    },
+    "newsletter_RXzTEg": {
+      "type": "newsletter",
+      "blocks": {
+        "heading_7XCMjU": {
+          "type": "heading",
+          "settings": {
+            "heading": "Become a LXB Studio Insider!",
+            "heading_size": "h0"
+          }
+        },
+        "paragraph_GmWMhc": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Get the latest news, new product notifications, and exclusive promotions conveniently to your inbox!</p>"
+          }
+        },
+        "email_form_R7BBFM": {
+          "type": "email_form",
+          "settings": {}
+        },
+        "text_below_form_7tDnq3": {
+          "type": "text_below_form",
+          "settings": {
+            "text": "<p>By clicking Sign Up you're confirming that you agree with our Terms and Conditions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_7XCMjU",
+        "paragraph_GmWMhc",
+        "email_form_R7BBFM",
+        "text_below_form_7tDnq3"
+      ],
+      "name": "t:sections.newsletter.presets.name",
+      "settings": {
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_mTxn8L",
+    "rich_text_nhaqqj",
+    "rich_text_6bw66B",
+    "multicolumn_qJqHWG",
+    "rich_text_AMe8Qf",
+    "rich_text_QydNqw",
+    "rich_text_Ha33Xa",
+    "multicolumn_69nMcj",
+    "newsletter_RXzTEg"
+  ]
+}
